@@ -7,33 +7,33 @@
    "notes": [
     "Open Beta: Download jetzt öffentlich auf der NPG-Homepage – Fehler bitte per Fehlerbericht und E-Mail melden",
     "Neu: Live-Meter direkt im Spiel – Nexus-Addon NPG Live Bridge 2.5 (Alt+Shift+D oder Symbol in der Nexus-Leiste); läuft auch ohne das Programm, mit Programm kommen Verlauf und Wingman-Vergleich dazu",
-    "Ingame-Ansichten: Schaden, Boons, Erlitten (Klick auf einen Spieler zeigt, welche Skills ihn getroffen haben), Breakbar, Verteidigung und neu „Kompakt“ (deine Boss-DPS groß, Anteil, Platz, Phase, Kampfzeit)",
+    "Ingame-Ansichten: Schaden, Boons, Erlitten (Klick auf einen Spieler zeigt, welche Skills ihn getroffen haben), Verteidigung und neu „Kompakt“ (deine Boss-DPS groß, Anteil, Platz, Phase, Kampfzeit) – Breakbar kommt später",
     "Bis zu 4 Ingame-Fenster mit eigener Ansicht und Position, Bereich Alle Ziele · Boss · Phase, fixierbar (Klicks gehen ins Spiel, kleines Schloss zum Lösen)",
     "Zahnrad im Ingame-Fenster: Schriften (u. a. GW2-Schrift Menomonia), Balkenstile, Zahlenformat, Spalten, Deckkraft, Testmodus und Profil zum Teilen mit der Gruppe",
     "Live-Meter: Design wählbar – „Classic“ oder neu „Waifumania“ (Pastell-Neon, drei Bild-Stufen nach deiner Boss-DPS, Effekte, Stufen-Abzeichen); Standardbilder dabei, eigene Bilder über ⚙",
-    "Live-Meter im Programm ebenfalls mit Erlitten, Breakbar, Verteidigung, Phasen und Erlitten-Details; OBS-Overlay übernimmt das Design",
+    "Live-Meter im Programm ebenfalls mit Erlitten, Verteidigung, Phasen und Erlitten-Details; OBS-Overlay übernimmt das Design",
     "Hinweis: arcdps gibt Kampfdaten an Addons absichtlich einige Sekunden verzögert weiter – das Addon umgeht das nicht"
    ],
    "notes_en": [
     "Open beta: download now public on the NPG homepage – please report bugs via bug report and e-mail",
     "New: live meter directly in the game – Nexus addon NPG Live Bridge 2.5 (Alt+Shift+D or the icon in the Nexus bar); works without the program too, with the program you also get history and the Wingman comparison",
-    "In-game views: damage, boons, damage taken (click a player to see which skills hit them), breakbar, defense and the new “Compact” (your boss DPS in large, share, rank, phase, fight time)",
+    "In-game views: damage, boons, damage taken (click a player to see which skills hit them), defense and the new “Compact” (your boss DPS in large, share, rank, phase, fight time) – breakbar coming later",
     "Up to 4 in-game windows with their own view and position, scope all targets · boss · phase, lockable (clicks go to the game, small lock to unlock)",
     "Gear in the in-game window: fonts (incl. the GW2 font Menomonia), bar styles, number format, columns, opacity, test mode and a profile to share with your group",
     "Live meter: choose the design – “Classic” or the new “Waifumania” (pastel neon, three image stages based on your boss DPS, effects, stage badges); default images included, your own via ⚙",
-    "Live meter in the program also with damage taken, breakbar, defense, phases and damage-taken details; the OBS overlay follows the design",
+    "Live meter in the program also with damage taken, defense, phases and damage-taken details; the OBS overlay follows the design",
     "Note: arcdps deliberately passes combat data to addons with a delay of a few seconds – the addon does not work around this"
    ],
    "runtime": 1,
    "app": {
     "url": "downloads/0.9.5/app-0.9.5.zip",
-    "sha256": "10da659ad283ecedde086ec99ce97ac4144335b44e0e6664682079680447014b",
+    "sha256": "5246d5b01434c7dc512bbd8b74aba28ddbec80a0adc59097459b54e02c4181b8",
     "size": 1941446,
-    "sig": "8f33a175037a9ce5b1198398a9b7e386f83ab6f6f2c18d6ef343afe7b5294de76c13ecf1eb245c1015302b01d88b0eff2e3eb379c898a9825d98f148c5b94d07"
+    "sig": "a9bf43d5e6a041061b3c40750684d2353d78c26cb539547512c07acb3c745fee83cc3012b51697a32b0b869610adb0f89bd606ac943ffc88a407039b57f5a809"
    },
    "full": {
     "url": "downloads/0.9.5/NPG-Log-Analyzer-0.9.5.zip",
-    "sha256": "4f462e40b77206c748e1eb2436bc463638eca65abad9aac538b981c9dc7f8f74",
+    "sha256": "7ed6b694ee6faf939b8de2f5052e0a3ba0ce248d5cd6ff46f221d837a9d337de",
     "size": 15295241
    }
   }
@@ -53,21 +53,21 @@
    "notes": [
     "Open Beta: Download jetzt öffentlich auf der NPG-Homepage – Fehler bitte per Fehlerbericht und E-Mail melden",
     "Neu: Live-Meter direkt im Spiel – Nexus-Addon NPG Live Bridge 2.5 (Alt+Shift+D oder Symbol in der Nexus-Leiste); läuft auch ohne das Programm, mit Programm kommen Verlauf und Wingman-Vergleich dazu",
-    "Ingame-Ansichten: Schaden, Boons, Erlitten (Klick auf einen Spieler zeigt, welche Skills ihn getroffen haben), Breakbar, Verteidigung und neu „Kompakt“ (deine Boss-DPS groß, Anteil, Platz, Phase, Kampfzeit)",
+    "Ingame-Ansichten: Schaden, Boons, Erlitten (Klick auf einen Spieler zeigt, welche Skills ihn getroffen haben), Verteidigung und neu „Kompakt“ (deine Boss-DPS groß, Anteil, Platz, Phase, Kampfzeit) – Breakbar kommt später",
     "Bis zu 4 Ingame-Fenster mit eigener Ansicht und Position, Bereich Alle Ziele · Boss · Phase, fixierbar (Klicks gehen ins Spiel, kleines Schloss zum Lösen)",
     "Zahnrad im Ingame-Fenster: Schriften (u. a. GW2-Schrift Menomonia), Balkenstile, Zahlenformat, Spalten, Deckkraft, Testmodus und Profil zum Teilen mit der Gruppe",
     "Live-Meter: Design wählbar – „Classic“ oder neu „Waifumania“ (Pastell-Neon, drei Bild-Stufen nach deiner Boss-DPS, Effekte, Stufen-Abzeichen); Standardbilder dabei, eigene Bilder über ⚙",
-    "Live-Meter im Programm ebenfalls mit Erlitten, Breakbar, Verteidigung, Phasen und Erlitten-Details; OBS-Overlay übernimmt das Design",
+    "Live-Meter im Programm ebenfalls mit Erlitten, Verteidigung, Phasen und Erlitten-Details; OBS-Overlay übernimmt das Design",
     "Hinweis: arcdps gibt Kampfdaten an Addons absichtlich einige Sekunden verzögert weiter – das Addon umgeht das nicht"
    ],
    "notes_en": [
     "Open beta: download now public on the NPG homepage – please report bugs via bug report and e-mail",
     "New: live meter directly in the game – Nexus addon NPG Live Bridge 2.5 (Alt+Shift+D or the icon in the Nexus bar); works without the program too, with the program you also get history and the Wingman comparison",
-    "In-game views: damage, boons, damage taken (click a player to see which skills hit them), breakbar, defense and the new “Compact” (your boss DPS in large, share, rank, phase, fight time)",
+    "In-game views: damage, boons, damage taken (click a player to see which skills hit them), defense and the new “Compact” (your boss DPS in large, share, rank, phase, fight time) – breakbar coming later",
     "Up to 4 in-game windows with their own view and position, scope all targets · boss · phase, lockable (clicks go to the game, small lock to unlock)",
     "Gear in the in-game window: fonts (incl. the GW2 font Menomonia), bar styles, number format, columns, opacity, test mode and a profile to share with your group",
     "Live meter: choose the design – “Classic” or the new “Waifumania” (pastel neon, three image stages based on your boss DPS, effects, stage badges); default images included, your own via ⚙",
-    "Live meter in the program also with damage taken, breakbar, defense, phases and damage-taken details; the OBS overlay follows the design",
+    "Live meter in the program also with damage taken, defense, phases and damage-taken details; the OBS overlay follows the design",
     "Note: arcdps deliberately passes combat data to addons with a delay of a few seconds – the addon does not work around this"
    ]
   },
@@ -154,5 +154,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T21:09:47"
+ "updated": "2026-11-29T22:43:29"
 }
