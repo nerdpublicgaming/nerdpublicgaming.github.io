@@ -1,50 +1,52 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.2",
-   "label": "0.9.2 Beta",
+   "version": "0.9.3",
+   "label": "0.9.3 Beta",
    "date": "2026-11-29",
    "notes": [
-    "Spieler über den Abend: Spalte „Kurz“ zeigt Tode mit Boss, Zeit und Ursache, fehlendes Food/Utility, Boons und Mechaniken – Klick auf einen Spieler zeigt seine Werte pro Boss",
-    "Anmerkungen pro Boss nach Rolle: Boon-Geber sehen ihre Generation mit Ziel, DPS nur fehlende Boons; Noten werden entschärft, wenn Quickness/Alacrity fehlten",
-    "KI-Einschätzung: vollständige Antwort in drei Kästen (Einschätzung, Tipps, Discord-Text), wird mit dem Abend gespeichert und kommt ins ausführliche PDF",
-    "Neue Kennzahl „Möglich“ (Kill-Zeit ohne Tode und mit Median-DPS), Filter nach Untergruppe",
-    "Ansicht „Einfach“ oder „Profi“ (Umschalter oben in der Seitenleiste)",
-    "Live-Meter: % vom Wingman-Klassen-Median pro Spieler (NM/CM), neues Live-Overlay für OBS",
-    "Englische Ansicht: Skill- und Mechaniknamen aus deutschen Logs übersetzbar (Einstellungen → Übersetzungen)",
-    "Updates werden zusätzlich digital signiert und geprüft"
+    "Neu: Wochenbericht (Seitenleiste → Wochenbericht) – Abende, Bosse, neue Bestzeiten, MVP, Aufsteiger, Baustellen und Fokus der Woche; als PDF und Discord-Text",
+    "Neu: Einrichtungs-Assistent beim ersten Start – findet und prüft den arcdps-Ordner und erklärt das Live-Meter (jederzeit über Einstellungen → Einrichtung erneut starten)"
    ],
    "notes_en": [
-    "Players over the evening: the “Short” column shows deaths with boss, time and cause, missing food/utility, boons and mechanics – click a player to see their values per boss",
-    "Notes per boss by role: boon providers see their generation with target, DPS only missing boons; grades are softened when quickness/alacrity was missing",
-    "AI assessment: complete answer in three boxes (assessment, tips, Discord text), saved with the evening and included in the detailed PDF",
-    "New figure “Possible” (kill time without deaths and with median DPS), filter by subgroup",
-    "“Simple” or “Pro” view (switch at the top of the sidebar)",
-    "Live meter: % of the Wingman class median per player (NM/CM), new live overlay for OBS",
-    "English view: skill and mechanic names from German logs can be translated (Settings → Translations)",
-    "Updates are additionally digitally signed and verified"
+    "New: weekly report (sidebar → Weekly report) – evenings, bosses, new best times, MVP, climbers, problems and focus of the week; as PDF and Discord text",
+    "New: setup assistant on first start – finds and checks the arcdps folder and explains the live meter (any time via Settings → Run setup again)"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.2/app-0.9.2.zip",
-    "sha256": "90dfb50e89f80784a13633c085bc682ccdee7136ce2af2edc0e433f7f11aa98a",
-    "size": 366114,
-    "sig": "3e8cee7f8f390d16c4f3443944ed39937d1f7becfe83981b13cd0eb26db853346181636cfc61a080d15ff01fbcc73d8084173462ba526e97a9bc3ff00a97a905"
+    "url": "downloads/0.9.3/app-0.9.3.zip",
+    "sha256": "c343b31c1f54c524dc834a7ff441aceb203c829d1535ab6b5927aa7699c60962",
+    "size": 388212,
+    "sig": "6b062e3b6234af6597648fc695656630e2f9b29d67cdc4bb27e179cfef1cc98ba29200416bd3238ac4be8aa6a8a4440e63c588f3449b7b490c881e5d42e2e305"
    },
    "full": {
-    "url": "downloads/0.9.2/NPG-Log-Analyzer-0.9.2.zip",
-    "sha256": "6aca001cfb9cc2e9892918cb555f769de72513c60bff56036f42bb9652b289d9",
-    "size": 11659134
+    "url": "downloads/0.9.3/NPG-Log-Analyzer-0.9.3.zip",
+    "sha256": "6b7e86214b767d3b483fcafe82dd221e02dbde59d071b6a2305ee1ad6876b623",
+    "size": 11681515
    }
   }
  },
  "addon": {
   "version": "1.1",
-  "url": "downloads/0.9.2/NPG_LiveBridge.dll",
+  "url": "downloads/0.9.3/NPG_LiveBridge.dll",
   "sha256": "8dbc5f265b639264c17238d5b42eeaf2cb6a683379dac685fc74d7ea6cb9e5b7",
   "size": 75264
  },
  "history": [
+  {
+   "version": "0.9.3",
+   "label": "0.9.3 Beta",
+   "date": "2026-11-29",
+   "channel": "beta",
+   "notes": [
+    "Neu: Wochenbericht (Seitenleiste → Wochenbericht) – Abende, Bosse, neue Bestzeiten, MVP, Aufsteiger, Baustellen und Fokus der Woche; als PDF und Discord-Text",
+    "Neu: Einrichtungs-Assistent beim ersten Start – findet und prüft den arcdps-Ordner und erklärt das Live-Meter (jederzeit über Einstellungen → Einrichtung erneut starten)"
+   ],
+   "notes_en": [
+    "New: weekly report (sidebar → Weekly report) – evenings, bosses, new best times, MVP, climbers, problems and focus of the week; as PDF and Discord text",
+    "New: setup assistant on first start – finds and checks the arcdps folder and explains the live meter (any time via Settings → Run setup again)"
+   ]
+  },
   {
    "version": "0.9.2",
    "label": "0.9.2 Beta",
@@ -114,5 +116,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T00:00:23"
+ "updated": "2026-11-29T01:16:30"
 }
