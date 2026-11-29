@@ -258,3 +258,14 @@ h2{font:700 clamp(26px,3.2vw,36px)/1.1 var(--head);margin:0}
 .g-hero .btn{margin-top:4px}
 @media(max-width:600px){.insta-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.insta-cap{display:none}}
 .ig-hero{padding-bottom:0}.empty-cat a{color:var(--red2)}
+
+/* Log Analyzer auf der Startseite */
+.la-teaser{display:flex;align-items:center;gap:22px 40px;padding:28px clamp(18px,4vw,40px)}
+.la-teaser h2{margin:4px 0 10px}
+.la-teaser p{margin:0 0 10px;max-width:62ch}
+.la-teaser ul{margin:0;padding-left:20px}
+.la-teaser li{margin:3px 0}
+.la-teaser>div{flex:1}
+.la-teaser .btn{flex:none;margin:0 16px}
+.la-teaser .la-kick{max-width:none;font:700 13px var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--red2)}
+@media(max-width:760px){.la-teaser{flex-direction:column;align-items:flex-start}}

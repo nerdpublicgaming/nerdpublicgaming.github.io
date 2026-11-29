@@ -79,6 +79,7 @@ def header(prefix, active=""):
         <div class="dd-groups">{groups}</div>
       </div>
     </div>
+    <a href="{prefix}log-analyzer/index.html"{cur if active == "log-analyzer" else ""}><span class="nav-long">NPG </span>Log Analyzer</a>
     <a class="lock-link" href="{prefix}sc-logs/index.html"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/></svg>SC-Logs</a>
     <a href="{prefix}insta.html"{cur if active == "insta" else ""}><span class="nav-long">Phils </span>Insta<span class="nav-long"> inc. Dog-Pics!</span></a>
     <a href="{prefix}index.html#about">Über mich</a>
