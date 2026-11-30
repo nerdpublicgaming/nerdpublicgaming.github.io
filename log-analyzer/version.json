@@ -1,42 +1,68 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.7",
-   "label": "0.9.7 Beta",
+   "version": "0.9.8",
+   "label": "0.9.8 Beta",
    "date": "2026-11-30",
    "notes": [
-    "Echte Klassen-Icons: Die offiziellen Spezialisierungs-Icons in Klassenfarbe ersetzen die farbigen Punkte – auf Abend, Wochenbericht, Spieler, Bosse und Vergleich; groß im Spielerprofil und auf den Golem-Karten",
-    "Leiste „vs. Klassen-Median“ breiter und dicker, mit Farbverlauf in der Ampelfarbe, deutlichem 100-%-Strich und feiner Markierung bei 75 %",
-    "Ingame-Live-Meter (NPG Live Bridge 2.5.1): Ist das Fenster schmal, rutschen die Bedienelemente in die nächste Zeile statt abgeschnitten zu werden; lange Kampfnamen werden gekürzt",
-    "Aufgeräumt: alte, nicht mehr genutzte Diagramm-Funktion entfernt"
+    "Neu: Knopf „Addon installieren / aktualisieren“ (Einstellungen → Grundlagen und im Einrichtungs-Assistenten) – findet den Guild-Wars-2-Ordner selbst (auch Steam), kopiert die NPG Live Bridge und warnt, wenn das Spiel noch läuft",
+    "NPG Live Bridge 2.7 aktualisiert sich ab jetzt über Nexus selbst – einmal installieren, danach kommen neue Versionen automatisch",
+    "Ingame-Live-Meter: echte Klassen- und Boon-Icons; Boons pro Fenster einzeln ein- und ausblenden (z. B. nur Quickness + Alacrity)",
+    "Ingame-Live-Meter: Liste pro Fenster – Top 5 / Top 10 / alle (deine Zeile bleibt immer sichtbar), nur eigene Gruppe, Name oder Account, eigene Zeile hervorheben, Balkenfarbe nach Klasse, Gruppe oder einheitlich",
+    "Ingame-Live-Meter: Minimal-Modus – Kopf und Bedienleiste erscheinen nur beim Drüberfahren",
+    "Behoben: Das Live-Meter meldete dauerhaft „Neue NPG Live Bridge 2.5.1 verfügbar“"
    ],
    "notes_en": [
-    "Real class icons: the official specialization icons in class colour replace the coloured dots – on evening, weekly report, players, bosses and compare; large in the player profile and on the golem cards",
-    "“vs. class median” bar wider and thicker, with a gradient in the traffic-light colour, a clear 100 % line and a fine mark at 75 %",
-    "In-game live meter (NPG Live Bridge 2.5.1): in a narrow window the controls wrap to the next line instead of being cut off; long fight names are shortened",
-    "Cleanup: removed an old, unused chart function"
+    "New: “Install / update add-on” button (Settings → Basics and in the setup assistant) – finds the Guild Wars 2 folder by itself (Steam too), copies NPG Live Bridge and warns if the game is still running",
+    "NPG Live Bridge 2.7 now updates itself through Nexus – install once, new versions arrive automatically",
+    "In-game live meter: real class and boon icons; show or hide boons one by one per window (e.g. only Quickness + Alacrity)",
+    "In-game live meter: list per window – top 5 / top 10 / all (your row always stays visible), own subgroup only, name or account, highlight your row, bar colour by class, subgroup or uniform",
+    "In-game live meter: minimal mode – header and controls only appear on mouse-over",
+    "Fixed: the live meter kept showing “New NPG Live Bridge 2.5.1 available”"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.7/app-0.9.7.zip",
-    "sha256": "1fbc204a099e015c2e60c432ac86640442eb4774f20e2b28bdba7aa84331d105",
-    "size": 2356838,
-    "sig": "5f6724744152df72a1fa9889e2b34e59ee2ce2dea0c7cdc16413bda82a40600db69fba97f24e4ba33560ef3752e3cee866294b5697bc96f0c1ac9e2b65932401"
+    "url": "downloads/0.9.8/app-0.9.8.zip",
+    "sha256": "ce134e6b82f42c2008cf3fce93aa77d5e77a74ae29da3f5f983219f51930a548",
+    "size": 2367698,
+    "sig": "f14262406f5942fd9baabea4110891d3ac49fd6a8473ad7fc83782ee34bfa6ee3f54c2f012c6f7fd8b0afecb824eab3376a52ba94a79d052694044541d7cd00b"
    },
    "full": {
-    "url": "downloads/0.9.7/NPG-Log-Analyzer-0.9.7.zip",
-    "sha256": "c32129b0eae9ea7987e99b9273a7c5078f068b31afbad9eb9e2923a2471e9de6",
-    "size": 15714964
+    "url": "downloads/0.9.8/NPG-Log-Analyzer-0.9.8.zip",
+    "sha256": "9481d393ac181910c4c29bebeb200b57acfb7298146323a0fc2ef3acae33096a",
+    "size": 15783056
    }
   }
  },
  "addon": {
-  "version": "2.5.1",
-  "url": "downloads/0.9.7/NPG_LiveBridge.dll",
-  "sha256": "3ad92550c6ca01bc713a44db6f55f0487f23e342046905fd131b1cee23da6532",
-  "size": 1184768
+  "version": "2.7",
+  "url": "downloads/0.9.8/NPG_LiveBridge.dll",
+  "sha256": "2c7fbf2cd331bb847a325a8fe915a9bda6aadcf9619245e29d15ef84de224a6c",
+  "size": 1255424
  },
  "history": [
+  {
+   "version": "0.9.8",
+   "label": "0.9.8 Beta",
+   "date": "2026-11-30",
+   "channel": "beta",
+   "notes": [
+    "Neu: Knopf „Addon installieren / aktualisieren“ (Einstellungen → Grundlagen und im Einrichtungs-Assistenten) – findet den Guild-Wars-2-Ordner selbst (auch Steam), kopiert die NPG Live Bridge und warnt, wenn das Spiel noch läuft",
+    "NPG Live Bridge 2.7 aktualisiert sich ab jetzt über Nexus selbst – einmal installieren, danach kommen neue Versionen automatisch",
+    "Ingame-Live-Meter: echte Klassen- und Boon-Icons; Boons pro Fenster einzeln ein- und ausblenden (z. B. nur Quickness + Alacrity)",
+    "Ingame-Live-Meter: Liste pro Fenster – Top 5 / Top 10 / alle (deine Zeile bleibt immer sichtbar), nur eigene Gruppe, Name oder Account, eigene Zeile hervorheben, Balkenfarbe nach Klasse, Gruppe oder einheitlich",
+    "Ingame-Live-Meter: Minimal-Modus – Kopf und Bedienleiste erscheinen nur beim Drüberfahren",
+    "Behoben: Das Live-Meter meldete dauerhaft „Neue NPG Live Bridge 2.5.1 verfügbar“"
+   ],
+   "notes_en": [
+    "New: “Install / update add-on” button (Settings → Basics and in the setup assistant) – finds the Guild Wars 2 folder by itself (Steam too), copies NPG Live Bridge and warns if the game is still running",
+    "NPG Live Bridge 2.7 now updates itself through Nexus – install once, new versions arrive automatically",
+    "In-game live meter: real class and boon icons; show or hide boons one by one per window (e.g. only Quickness + Alacrity)",
+    "In-game live meter: list per window – top 5 / top 10 / all (your row always stays visible), own subgroup only, name or account, highlight your row, bar colour by class, subgroup or uniform",
+    "In-game live meter: minimal mode – header and controls only appear on mouse-over",
+    "Fixed: the live meter kept showing “New NPG Live Bridge 2.5.1 available”"
+   ]
+  },
   {
    "version": "0.9.7",
    "label": "0.9.7 Beta",
@@ -190,5 +216,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T17:27:10"
+ "updated": "2026-11-30T21:29:22"
 }
