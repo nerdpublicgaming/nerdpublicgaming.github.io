@@ -1,50 +1,60 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.6",
-   "label": "0.9.6 Beta",
+   "version": "0.9.7",
+   "label": "0.9.7 Beta",
    "date": "2026-11-30",
    "notes": [
-    "Neues Design „Nachtblau modern“ auf allen Seiten – neue Schriften (Inter, Space Grotesk), Ampelfarben überall gleich (grün ab 100 %, gelb 75–99 %, rot darunter) und ein „?“ mit Erklärung im Seitenkopf",
-    "Abend: „Was war heute los?“ in einem Satz, Kacheln mit Vergleich zum letzten Abend, Boss-Karten mit Balken pro Versuch, Bestzeit und erster Kill, MVP und Ehrenpreis als Karten, Zeitleiste pro Versuch",
-    "Spieler & Abzeichen: Steckbrief mit Klasse, Hauptrolle und Lieblingsboss, Kurve auf den echten Wertebereich gezoomt mit Krone beim Bestwert, noch offene Abzeichen blass mit dem Weg dahin, neues Abzeichen „MVP des Abends“",
-    "Bosse: Bestzeit-Box, Kill-Quote, gezoomte Kill-Zeit-Kurve, neu „Versuche pro Abend“ (wie weit ihr gekommen seid), Phasen als Balken gegen den Median",
-    "Golem-Training: Spec-Karten, Kurve mit Ziel und Ø der letzten 5, Rotation automatisch gegen deinen Bestwert",
-    "Wochenbericht: Bestzeiten in einer Zeile, Tode im Vergleich zur Vorwoche, „Schneller als Median“ – auch im PDF und Discord-Text; Verlauf und Vergleich neu gestaltet",
-    "Einstellungen mit Reitern (Grundlagen · Gruppe · Teilen · Optional · Über & Sprache); Live-Meter zeigt ohne Verbindung Einrichtungs-Schritte und eine Beispiel-Vorschau",
-    "Deutsche Bossnamen werden richtig abgekürzt (z. B. „Sabetha“ statt „SDS“); englische Oberfläche an mehreren Stellen vollständiger übersetzt"
+    "Echte Klassen-Icons: Die offiziellen Spezialisierungs-Icons in Klassenfarbe ersetzen die farbigen Punkte – auf Abend, Wochenbericht, Spieler, Bosse und Vergleich; groß im Spielerprofil und auf den Golem-Karten",
+    "Leiste „vs. Klassen-Median“ breiter und dicker, mit Farbverlauf in der Ampelfarbe, deutlichem 100-%-Strich und feiner Markierung bei 75 %",
+    "Ingame-Live-Meter (NPG Live Bridge 2.5.1): Ist das Fenster schmal, rutschen die Bedienelemente in die nächste Zeile statt abgeschnitten zu werden; lange Kampfnamen werden gekürzt",
+    "Aufgeräumt: alte, nicht mehr genutzte Diagramm-Funktion entfernt"
    ],
    "notes_en": [
-    "New design “Night blue modern” on all pages – new fonts (Inter, Space Grotesk), the same traffic-light colours everywhere (green from 100 %, yellow 75–99 %, red below) and a “?” with explanations in the page header",
-    "Evening: “What happened today?” in one sentence, tiles compared with the last evening, boss cards with a bar per attempt, best time and first kill, MVP and honourable mention as cards, timeline per attempt",
-    "Players & badges: profile with class, main role and favourite boss, curve zoomed to the real value range with a crown at the personal best, badges not yet earned shown faded with how to get them, new badge “MVP of the evening”",
-    "Bosses: best-time box, kill rate, zoomed kill-time curve, new “Attempts per evening” (how far you got), phases as bars against the median",
-    "Golem training: spec cards, curve with goal and average of the last 5, rotation automatically compared with your best",
-    "Weekly report: best times in one line, deaths compared with the previous week, “Faster than median” – also in the PDF and Discord text; history and comparison redesigned",
-    "Settings with tabs (Basics · Group · Sharing · Optional · About & language); without a connection the live meter shows the setup steps and an example preview",
-    "German boss names are shortened correctly (e.g. “Sabetha” instead of “SDS”); English interface translated more completely in several places"
+    "Real class icons: the official specialization icons in class colour replace the coloured dots – on evening, weekly report, players, bosses and compare; large in the player profile and on the golem cards",
+    "“vs. class median” bar wider and thicker, with a gradient in the traffic-light colour, a clear 100 % line and a fine mark at 75 %",
+    "In-game live meter (NPG Live Bridge 2.5.1): in a narrow window the controls wrap to the next line instead of being cut off; long fight names are shortened",
+    "Cleanup: removed an old, unused chart function"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.6/app-0.9.6.zip",
-    "sha256": "f4b6f56a6c92001226c255c9a8bac192bdbc8d83553becf4e9aaed5c4b89fa71",
-    "size": 2119375,
-    "sig": "c33bc190f88f9a66b54ab30ff16dd725d028a0777d6318c56309365806827345e32108a42cf4fecfffc5c4d247bb610c0e91f198fade3d81b61a0df94722ba00"
+    "url": "downloads/0.9.7/app-0.9.7.zip",
+    "sha256": "1fbc204a099e015c2e60c432ac86640442eb4774f20e2b28bdba7aa84331d105",
+    "size": 2356838,
+    "sig": "5f6724744152df72a1fa9889e2b34e59ee2ce2dea0c7cdc16413bda82a40600db69fba97f24e4ba33560ef3752e3cee866294b5697bc96f0c1ac9e2b65932401"
    },
    "full": {
-    "url": "downloads/0.9.6/NPG-Log-Analyzer-0.9.6.zip",
-    "sha256": "af2267ddd79846522279e6c2e278794ac631856346bd9d96e006f40d89212f74",
-    "size": 15473897
+    "url": "downloads/0.9.7/NPG-Log-Analyzer-0.9.7.zip",
+    "sha256": "c32129b0eae9ea7987e99b9273a7c5078f068b31afbad9eb9e2923a2471e9de6",
+    "size": 15714964
    }
   }
  },
  "addon": {
-  "version": "2.5",
-  "url": "downloads/0.9.6/NPG_LiveBridge.dll",
-  "sha256": "afe839c61371b194c7d58ea00e3dc7a50be0044868209b1e33ed9fbc25a5f364",
-  "size": 1182208
+  "version": "2.5.1",
+  "url": "downloads/0.9.7/NPG_LiveBridge.dll",
+  "sha256": "3ad92550c6ca01bc713a44db6f55f0487f23e342046905fd131b1cee23da6532",
+  "size": 1184768
  },
  "history": [
+  {
+   "version": "0.9.7",
+   "label": "0.9.7 Beta",
+   "date": "2026-11-30",
+   "channel": "beta",
+   "notes": [
+    "Echte Klassen-Icons: Die offiziellen Spezialisierungs-Icons in Klassenfarbe ersetzen die farbigen Punkte – auf Abend, Wochenbericht, Spieler, Bosse und Vergleich; groß im Spielerprofil und auf den Golem-Karten",
+    "Leiste „vs. Klassen-Median“ breiter und dicker, mit Farbverlauf in der Ampelfarbe, deutlichem 100-%-Strich und feiner Markierung bei 75 %",
+    "Ingame-Live-Meter (NPG Live Bridge 2.5.1): Ist das Fenster schmal, rutschen die Bedienelemente in die nächste Zeile statt abgeschnitten zu werden; lange Kampfnamen werden gekürzt",
+    "Aufgeräumt: alte, nicht mehr genutzte Diagramm-Funktion entfernt"
+   ],
+   "notes_en": [
+    "Real class icons: the official specialization icons in class colour replace the coloured dots – on evening, weekly report, players, bosses and compare; large in the player profile and on the golem cards",
+    "“vs. class median” bar wider and thicker, with a gradient in the traffic-light colour, a clear 100 % line and a fine mark at 75 %",
+    "In-game live meter (NPG Live Bridge 2.5.1): in a narrow window the controls wrap to the next line instead of being cut off; long fight names are shortened",
+    "Cleanup: removed an old, unused chart function"
+   ]
+  },
   {
    "version": "0.9.6",
    "label": "0.9.6 Beta",
@@ -180,5 +190,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T16:50:25"
+ "updated": "2026-11-30T17:27:10"
 }
