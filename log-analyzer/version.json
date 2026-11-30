@@ -1,46 +1,60 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.8",
-   "label": "0.9.8 Beta",
+   "version": "0.9.9",
+   "label": "0.9.9 Beta",
    "date": "2026-11-30",
    "notes": [
-    "Neu: Knopf „Addon installieren / aktualisieren“ (Einstellungen → Grundlagen und im Einrichtungs-Assistenten) – findet den Guild-Wars-2-Ordner selbst (auch Steam), kopiert die NPG Live Bridge und warnt, wenn das Spiel noch läuft",
-    "NPG Live Bridge 2.7 aktualisiert sich ab jetzt über Nexus selbst – einmal installieren, danach kommen neue Versionen automatisch",
-    "Ingame-Live-Meter: echte Klassen- und Boon-Icons; Boons pro Fenster einzeln ein- und ausblenden (z. B. nur Quickness + Alacrity)",
-    "Ingame-Live-Meter: Liste pro Fenster – Top 5 / Top 10 / alle (deine Zeile bleibt immer sichtbar), nur eigene Gruppe, Name oder Account, eigene Zeile hervorheben, Balkenfarbe nach Klasse, Gruppe oder einheitlich",
-    "Ingame-Live-Meter: Minimal-Modus – Kopf und Bedienleiste erscheinen nur beim Drüberfahren",
-    "Behoben: Das Live-Meter meldete dauerhaft „Neue NPG Live Bridge 2.5.1 verfügbar“"
+    "Ingame-Live-Meter (NPG Live Bridge 2.8): Säulen statt Balken – pro Fenster einstellbar (Zahnrad → Anzeige → Darstellung) für Schaden, Erlitten und Breakbar; Name senkrecht unter der Säule, Wert in der Säule; Top 5/10, eigene Gruppe, Hervorhebung und Balkenfarbe gelten auch hier",
+    "Waifumania mit Säulen: deine Säule zeigt das Bild der aktuellen Stufe – je höher deine DPS, desto mehr ist zu sehen",
+    "Behoben: „Addon installieren / aktualisieren“ konnte nach einem Programm-Update eine sehr alte NPG Live Bridge installieren. Die DLL kommt jetzt mit dem Update mit, und eine neuere installierte Version wird nie überschrieben",
+    "Die Addon-Karte zeigt jetzt, welche Version installiert ist"
    ],
    "notes_en": [
-    "New: “Install / update add-on” button (Settings → Basics and in the setup assistant) – finds the Guild Wars 2 folder by itself (Steam too), copies NPG Live Bridge and warns if the game is still running",
-    "NPG Live Bridge 2.7 now updates itself through Nexus – install once, new versions arrive automatically",
-    "In-game live meter: real class and boon icons; show or hide boons one by one per window (e.g. only Quickness + Alacrity)",
-    "In-game live meter: list per window – top 5 / top 10 / all (your row always stays visible), own subgroup only, name or account, highlight your row, bar colour by class, subgroup or uniform",
-    "In-game live meter: minimal mode – header and controls only appear on mouse-over",
-    "Fixed: the live meter kept showing “New NPG Live Bridge 2.5.1 available”"
+    "In-game live meter (NPG Live Bridge 2.8): columns instead of bars – per window (gear → Display → Layout) for Damage, Taken and Breakbar; name vertical below the column, value inside it; top 5/10, own subgroup, highlight and bar colour work here too",
+    "Waifumania with columns: your column shows the picture of your current stage – the higher your DPS, the more you see",
+    "Fixed: “Install / update add-on” could install a very old NPG Live Bridge after a program update. The DLL now comes with the update, and a newer installed version is never overwritten",
+    "The add-on card now shows which version is installed"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.8/app-0.9.8.zip",
-    "sha256": "ce134e6b82f42c2008cf3fce93aa77d5e77a74ae29da3f5f983219f51930a548",
-    "size": 2367698,
-    "sig": "f14262406f5942fd9baabea4110891d3ac49fd6a8473ad7fc83782ee34bfa6ee3f54c2f012c6f7fd8b0afecb824eab3376a52ba94a79d052694044541d7cd00b"
+    "url": "downloads/0.9.9/app-0.9.9.zip",
+    "sha256": "5e08c9b85fcc19f8c8d6f4af7d72e287223377b210ce5a14f7b5ab0ad92562c5",
+    "size": 3013445,
+    "sig": "e3204961ae7c454ee7e9463d3f573f98b9c20c09a40da18866fa2a58de7f4d6ff40665b3901d6bc2ad68077bbbdefe098ab7a870471d8e0787334d5f321c1e09"
    },
    "full": {
-    "url": "downloads/0.9.8/NPG-Log-Analyzer-0.9.8.zip",
-    "sha256": "9481d393ac181910c4c29bebeb200b57acfb7298146323a0fc2ef3acae33096a",
-    "size": 15783056
+    "url": "downloads/0.9.9/NPG-Log-Analyzer-0.9.9.zip",
+    "sha256": "b9129b3e70e1b62f11f2da103f5eccf34041f1e00f7868eb4df8597bc8986c0b",
+    "size": 16437465
    }
   }
  },
  "addon": {
-  "version": "2.7",
-  "url": "downloads/0.9.8/NPG_LiveBridge.dll",
-  "sha256": "2c7fbf2cd331bb847a325a8fe915a9bda6aadcf9619245e29d15ef84de224a6c",
-  "size": 1255424
+  "version": "2.8",
+  "url": "downloads/0.9.9/NPG_LiveBridge.dll",
+  "sha256": "d2616841cb9ceb5506de7a862ceeafa9de4222040fc7db1d6764a434c6680d24",
+  "size": 1272832
  },
  "history": [
+  {
+   "version": "0.9.9",
+   "label": "0.9.9 Beta",
+   "date": "2026-11-30",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Live-Meter (NPG Live Bridge 2.8): Säulen statt Balken – pro Fenster einstellbar (Zahnrad → Anzeige → Darstellung) für Schaden, Erlitten und Breakbar; Name senkrecht unter der Säule, Wert in der Säule; Top 5/10, eigene Gruppe, Hervorhebung und Balkenfarbe gelten auch hier",
+    "Waifumania mit Säulen: deine Säule zeigt das Bild der aktuellen Stufe – je höher deine DPS, desto mehr ist zu sehen",
+    "Behoben: „Addon installieren / aktualisieren“ konnte nach einem Programm-Update eine sehr alte NPG Live Bridge installieren. Die DLL kommt jetzt mit dem Update mit, und eine neuere installierte Version wird nie überschrieben",
+    "Die Addon-Karte zeigt jetzt, welche Version installiert ist"
+   ],
+   "notes_en": [
+    "In-game live meter (NPG Live Bridge 2.8): columns instead of bars – per window (gear → Display → Layout) for Damage, Taken and Breakbar; name vertical below the column, value inside it; top 5/10, own subgroup, highlight and bar colour work here too",
+    "Waifumania with columns: your column shows the picture of your current stage – the higher your DPS, the more you see",
+    "Fixed: “Install / update add-on” could install a very old NPG Live Bridge after a program update. The DLL now comes with the update, and a newer installed version is never overwritten",
+    "The add-on card now shows which version is installed"
+   ]
+  },
   {
    "version": "0.9.8",
    "label": "0.9.8 Beta",
@@ -216,5 +230,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T21:29:22"
+ "updated": "2026-11-30T22:15:59"
 }
