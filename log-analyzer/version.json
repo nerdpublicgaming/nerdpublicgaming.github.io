@@ -1,50 +1,76 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.5",
-   "label": "0.9.5 Beta",
-   "date": "2026-11-29",
+   "version": "0.9.6",
+   "label": "0.9.6 Beta",
+   "date": "2026-11-30",
    "notes": [
-    "Open Beta: Download jetzt öffentlich auf der NPG-Homepage – Fehler bitte per Fehlerbericht und E-Mail melden",
-    "Neu: Live-Meter direkt im Spiel – Nexus-Addon NPG Live Bridge 2.5 (Alt+Shift+D oder Symbol in der Nexus-Leiste); läuft auch ohne das Programm, mit Programm kommen Verlauf und Wingman-Vergleich dazu",
-    "Ingame-Ansichten: Schaden, Boons, Erlitten (Klick auf einen Spieler zeigt, welche Skills ihn getroffen haben), Verteidigung und neu „Kompakt“ (deine Boss-DPS groß, Anteil, Platz, Phase, Kampfzeit) – Breakbar kommt später",
-    "Bis zu 4 Ingame-Fenster mit eigener Ansicht und Position, Bereich Alle Ziele · Boss · Phase, fixierbar (Klicks gehen ins Spiel, kleines Schloss zum Lösen)",
-    "Zahnrad im Ingame-Fenster: Schriften (u. a. GW2-Schrift Menomonia), Balkenstile, Zahlenformat, Spalten, Deckkraft, Testmodus und Profil zum Teilen mit der Gruppe",
-    "Live-Meter: Design wählbar – „Classic“ oder neu „Waifumania“ (Pastell-Neon, drei Bild-Stufen nach deiner Boss-DPS, Effekte, Stufen-Abzeichen); Standardbilder dabei, eigene Bilder über ⚙",
-    "Live-Meter im Programm ebenfalls mit Erlitten, Verteidigung, Phasen und Erlitten-Details; OBS-Overlay übernimmt das Design",
-    "Hinweis: arcdps gibt Kampfdaten an Addons absichtlich einige Sekunden verzögert weiter – das Addon umgeht das nicht"
+    "Neues Design „Nachtblau modern“ auf allen Seiten – neue Schriften (Inter, Space Grotesk), Ampelfarben überall gleich (grün ab 100 %, gelb 75–99 %, rot darunter) und ein „?“ mit Erklärung im Seitenkopf",
+    "Abend: „Was war heute los?“ in einem Satz, Kacheln mit Vergleich zum letzten Abend, Boss-Karten mit Balken pro Versuch, Bestzeit und erster Kill, MVP und Ehrenpreis als Karten, Zeitleiste pro Versuch",
+    "Spieler & Abzeichen: Steckbrief mit Klasse, Hauptrolle und Lieblingsboss, Kurve auf den echten Wertebereich gezoomt mit Krone beim Bestwert, noch offene Abzeichen blass mit dem Weg dahin, neues Abzeichen „MVP des Abends“",
+    "Bosse: Bestzeit-Box, Kill-Quote, gezoomte Kill-Zeit-Kurve, neu „Versuche pro Abend“ (wie weit ihr gekommen seid), Phasen als Balken gegen den Median",
+    "Golem-Training: Spec-Karten, Kurve mit Ziel und Ø der letzten 5, Rotation automatisch gegen deinen Bestwert",
+    "Wochenbericht: Bestzeiten in einer Zeile, Tode im Vergleich zur Vorwoche, „Schneller als Median“ – auch im PDF und Discord-Text; Verlauf und Vergleich neu gestaltet",
+    "Einstellungen mit Reitern (Grundlagen · Gruppe · Teilen · Optional · Über & Sprache); Live-Meter zeigt ohne Verbindung Einrichtungs-Schritte und eine Beispiel-Vorschau",
+    "Deutsche Bossnamen werden richtig abgekürzt (z. B. „Sabetha“ statt „SDS“); englische Oberfläche an mehreren Stellen vollständiger übersetzt"
    ],
    "notes_en": [
-    "Open beta: download now public on the NPG homepage – please report bugs via bug report and e-mail",
-    "New: live meter directly in the game – Nexus addon NPG Live Bridge 2.5 (Alt+Shift+D or the icon in the Nexus bar); works without the program too, with the program you also get history and the Wingman comparison",
-    "In-game views: damage, boons, damage taken (click a player to see which skills hit them), defense and the new “Compact” (your boss DPS in large, share, rank, phase, fight time) – breakbar coming later",
-    "Up to 4 in-game windows with their own view and position, scope all targets · boss · phase, lockable (clicks go to the game, small lock to unlock)",
-    "Gear in the in-game window: fonts (incl. the GW2 font Menomonia), bar styles, number format, columns, opacity, test mode and a profile to share with your group",
-    "Live meter: choose the design – “Classic” or the new “Waifumania” (pastel neon, three image stages based on your boss DPS, effects, stage badges); default images included, your own via ⚙",
-    "Live meter in the program also with damage taken, defense, phases and damage-taken details; the OBS overlay follows the design",
-    "Note: arcdps deliberately passes combat data to addons with a delay of a few seconds – the addon does not work around this"
+    "New design “Night blue modern” on all pages – new fonts (Inter, Space Grotesk), the same traffic-light colours everywhere (green from 100 %, yellow 75–99 %, red below) and a “?” with explanations in the page header",
+    "Evening: “What happened today?” in one sentence, tiles compared with the last evening, boss cards with a bar per attempt, best time and first kill, MVP and honourable mention as cards, timeline per attempt",
+    "Players & badges: profile with class, main role and favourite boss, curve zoomed to the real value range with a crown at the personal best, badges not yet earned shown faded with how to get them, new badge “MVP of the evening”",
+    "Bosses: best-time box, kill rate, zoomed kill-time curve, new “Attempts per evening” (how far you got), phases as bars against the median",
+    "Golem training: spec cards, curve with goal and average of the last 5, rotation automatically compared with your best",
+    "Weekly report: best times in one line, deaths compared with the previous week, “Faster than median” – also in the PDF and Discord text; history and comparison redesigned",
+    "Settings with tabs (Basics · Group · Sharing · Optional · About & language); without a connection the live meter shows the setup steps and an example preview",
+    "German boss names are shortened correctly (e.g. “Sabetha” instead of “SDS”); English interface translated more completely in several places"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.5/app-0.9.5.zip",
-    "sha256": "5246d5b01434c7dc512bbd8b74aba28ddbec80a0adc59097459b54e02c4181b8",
-    "size": 1941446,
-    "sig": "a9bf43d5e6a041061b3c40750684d2353d78c26cb539547512c07acb3c745fee83cc3012b51697a32b0b869610adb0f89bd606ac943ffc88a407039b57f5a809"
+    "url": "downloads/0.9.6/app-0.9.6.zip",
+    "sha256": "f4b6f56a6c92001226c255c9a8bac192bdbc8d83553becf4e9aaed5c4b89fa71",
+    "size": 2119375,
+    "sig": "c33bc190f88f9a66b54ab30ff16dd725d028a0777d6318c56309365806827345e32108a42cf4fecfffc5c4d247bb610c0e91f198fade3d81b61a0df94722ba00"
    },
    "full": {
-    "url": "downloads/0.9.5/NPG-Log-Analyzer-0.9.5.zip",
-    "sha256": "7ed6b694ee6faf939b8de2f5052e0a3ba0ce248d5cd6ff46f221d837a9d337de",
-    "size": 15295241
+    "url": "downloads/0.9.6/NPG-Log-Analyzer-0.9.6.zip",
+    "sha256": "af2267ddd79846522279e6c2e278794ac631856346bd9d96e006f40d89212f74",
+    "size": 15473897
    }
   }
  },
  "addon": {
   "version": "2.5",
-  "url": "downloads/0.9.5/NPG_LiveBridge.dll",
+  "url": "downloads/0.9.6/NPG_LiveBridge.dll",
   "sha256": "afe839c61371b194c7d58ea00e3dc7a50be0044868209b1e33ed9fbc25a5f364",
   "size": 1182208
  },
  "history": [
+  {
+   "version": "0.9.6",
+   "label": "0.9.6 Beta",
+   "date": "2026-11-30",
+   "channel": "beta",
+   "notes": [
+    "Neues Design „Nachtblau modern“ auf allen Seiten – neue Schriften (Inter, Space Grotesk), Ampelfarben überall gleich (grün ab 100 %, gelb 75–99 %, rot darunter) und ein „?“ mit Erklärung im Seitenkopf",
+    "Abend: „Was war heute los?“ in einem Satz, Kacheln mit Vergleich zum letzten Abend, Boss-Karten mit Balken pro Versuch, Bestzeit und erster Kill, MVP und Ehrenpreis als Karten, Zeitleiste pro Versuch",
+    "Spieler & Abzeichen: Steckbrief mit Klasse, Hauptrolle und Lieblingsboss, Kurve auf den echten Wertebereich gezoomt mit Krone beim Bestwert, noch offene Abzeichen blass mit dem Weg dahin, neues Abzeichen „MVP des Abends“",
+    "Bosse: Bestzeit-Box, Kill-Quote, gezoomte Kill-Zeit-Kurve, neu „Versuche pro Abend“ (wie weit ihr gekommen seid), Phasen als Balken gegen den Median",
+    "Golem-Training: Spec-Karten, Kurve mit Ziel und Ø der letzten 5, Rotation automatisch gegen deinen Bestwert",
+    "Wochenbericht: Bestzeiten in einer Zeile, Tode im Vergleich zur Vorwoche, „Schneller als Median“ – auch im PDF und Discord-Text; Verlauf und Vergleich neu gestaltet",
+    "Einstellungen mit Reitern (Grundlagen · Gruppe · Teilen · Optional · Über & Sprache); Live-Meter zeigt ohne Verbindung Einrichtungs-Schritte und eine Beispiel-Vorschau",
+    "Deutsche Bossnamen werden richtig abgekürzt (z. B. „Sabetha“ statt „SDS“); englische Oberfläche an mehreren Stellen vollständiger übersetzt"
+   ],
+   "notes_en": [
+    "New design “Night blue modern” on all pages – new fonts (Inter, Space Grotesk), the same traffic-light colours everywhere (green from 100 %, yellow 75–99 %, red below) and a “?” with explanations in the page header",
+    "Evening: “What happened today?” in one sentence, tiles compared with the last evening, boss cards with a bar per attempt, best time and first kill, MVP and honourable mention as cards, timeline per attempt",
+    "Players & badges: profile with class, main role and favourite boss, curve zoomed to the real value range with a crown at the personal best, badges not yet earned shown faded with how to get them, new badge “MVP of the evening”",
+    "Bosses: best-time box, kill rate, zoomed kill-time curve, new “Attempts per evening” (how far you got), phases as bars against the median",
+    "Golem training: spec cards, curve with goal and average of the last 5, rotation automatically compared with your best",
+    "Weekly report: best times in one line, deaths compared with the previous week, “Faster than median” – also in the PDF and Discord text; history and comparison redesigned",
+    "Settings with tabs (Basics · Group · Sharing · Optional · About & language); without a connection the live meter shows the setup steps and an example preview",
+    "German boss names are shortened correctly (e.g. “Sabetha” instead of “SDS”); English interface translated more completely in several places"
+   ]
+  },
   {
    "version": "0.9.5",
    "label": "0.9.5 Beta",
@@ -154,5 +180,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T22:43:29"
+ "updated": "2026-11-30T16:50:25"
 }
