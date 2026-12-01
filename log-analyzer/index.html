@@ -71,8 +71,8 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
   <div class="g-hero-in">
     <p class="kick"><span class="l-de">Guild Wars 2 · Werkzeug · Open Beta</span><span class="l-en">Guild Wars 2 · Tool · Open beta</span></p>
     <h1>NPG Log Analyzer</h1>
-    <p class="sub l-en">Analyzes your raid, strike and fractal evenings from your arcdps logs – with Wingman comparison, PDFs and Discord text. Plus a live meter in the game (Nexus addon) and on the second monitor with skill view and boon table, and golem training with personal bests. Runs locally on your PC, without AI. Available in German and English.</p>
-    <p class="sub l-de">Wertet eure Raid-, Strike- und Fraktal-Abende aus deinen arcdps-Logs aus – mit Wingman-Vergleich, PDFs und Discord-Text. Dazu ein Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor mit Skill-Ansicht und Boon-Tabelle und ein Golem-Training mit Bestwerten. Läuft lokal auf deinem PC, ohne KI. Auf Deutsch und Englisch.</p>
+    <p class="sub l-en">Analyzes your raid, strike and fractal evenings from your arcdps logs – with Wingman comparison, PDFs and Discord text. Plans your raid evening with your static, shows a live meter in the game (Nexus addon) and on the second monitor, and tracks your progress over weeks. Runs locally on your PC. Available in German and English.</p>
+    <p class="sub l-de">Wertet eure Raid-, Strike- und Fraktal-Abende aus deinen arcdps-Logs aus – mit Wingman-Vergleich, PDFs und Discord-Text. Plant euren Raid-Abend mit der Static, zeigt ein Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor und verfolgt euren Fortschritt über Wochen. Läuft lokal auf deinem PC. Auf Deutsch und Englisch.</p>
     <div class="la-lang" role="group" aria-label="Sprache / Language"><button data-l="de">Deutsch</button><button data-l="en">English</button></div>
   </div>
 </section>
@@ -82,21 +82,24 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
   <div class="la-box parchment l-de">
     <h2>Was das Programm kann</h2>
     <ul class="la-feat">
-      <li><b>Abend auswerten:</b> alle Versuche, Schaden und Anteil, Entwicklung pro Versuch, Vergleich mit dem GW2-Wingman-Klassen-Median.</li>
-      <li><b>Zwei PDFs + Discord-Text:</b> Einseiter für die Gruppe und ausführlicher Bericht.</li>
-      <li><b>Live-Meter:</b> DPS in Klassenfarben auf dem zweiten Monitor, Klick auf einen Namen zeigt Skills, Kennzahlen und DPS-Kurve.</li>
-      <li><b>Live-Meter im Spiel:</b> Nexus-Addon, läuft auch ohne Programm – Schaden, Boons, Erlitten, Verteidigung, Phasen, bis zu 4 Fenster und die Mini-Ansicht „Kompakt“ (Breakbar kommt später).</li>
-      <li><b>Designs:</b> „Classic“ oder „Waifumania“ mit Bild-Stufen nach deiner Boss-DPS – im Programm, im Spiel und im OBS-Overlay.</li>
-      <li><b>Boon-Tabelle live:</b> Uptime pro Spieler und wer wie viel Quickness, Alacrity &amp; Co. für Gruppe und Squad erzeugt.</li>
+      <li><b>Abend auswerten:</b> alle Versuche pro Boss aus arcdps-Logs oder dps.report-Links, Kill-Zeit gegen Wingman-Median und Top-Log, Kennzahl „Möglich“ (ohne Tode, mit Median-DPS).</li>
+      <li><b>Spieler im Detail:</b> Boss-DPS, % vom Klassen-Median, Note, Tode und Downs mit Ursache, Food/Utility, Boons – dazu Rollen-Check (Quickness/Alacrity pro Gruppe), Phasen, Breakbar, Mechaniken und Positionierung.</li>
+      <li><b>Wipe-Zeitleiste und Skill Timeline:</b> wer ist wann gestorben und was war davor; jeder Cast auf der Zeitachse mit Boons und DPS-Kurve; Vergleich zweier Versuche.</li>
+      <li><b>Ziele und Ehrungen:</b> Gruppen-Ziel und persönliche Ziele für den nächsten Abend, MVP und Ehrenpreis, Abzeichen.</li>
+      <li><b>Langzeit:</b> Spieler-Entwicklung, Bosse mit Bestzeit, Kill-Zeit-Kurve und Fortschritt früher → jetzt, Wochenbericht, Verlauf – umschaltbar auf <b>„Stamm“</b> (nur Kämpfe mit eurer Static).</li>
+      <li><b>Fraktal-CMs:</b> Bestzeit pro CM-Boss, Runs mit Gesamtzeit, Fünfer-Gruppe mit Fraktal-Rollen und Links zu den <a href="../fraktale/index.html">CM-Guides</a>.</li>
+      <li><b>Vorbereitung vor dem Raid:</b> offene Bosse der Woche anklicken, wer ist dabei und welche Rolle heute, Rollen-Check, Aufgaben pro Boss (Pilze, Kanonen, Kiter …) und ein fertiger Discord-Text.</li>
+      <li><b>Live-Meter:</b> im Programm (z.&nbsp;B. zweiter Monitor) und direkt im Spiel über das Nexus-Addon – Schaden, Boons, Erlitten, Verteidigung, Kompakt; bis zu 4 Fenster, Vorlagen, Designs „Classic“ und „Waifumania“, eigene Werte ohne Verzögerung.</li>
+      <li><b>Teilen:</b> zwei PDFs (Einseiter + ausführlich), Discord-Text und Webhook, dps.report-Upload, OBS-Overlays und <a href="../kill-zeiten.html">Kill-Zeiten für die Homepage</a>.</li>
       <li><b>Golem-Training:</b> Bestwert, Trend, Benchmark-Ziel pro Spec und Rotation gegen deinen besten Versuch.</li>
-      <li><b>Langzeit:</b> Spieler-Entwicklung, Abzeichen, Kill-Zeiten pro Boss, Vergleich zweier Logs.</li>
+      <li><b>Komfort:</b> Deutsch und Englisch, Ansicht Einfach/Profi, Windows-Meldung bei neuem Log, Updates im Programm; optional KI-Einschätzung mit eigenem Schlüssel.</li>
     </ul>
 
     <h2 style="margin-top:22px">Installation</h2>
     <ol>
       <li>ZIP herunterladen und <b>komplett entpacken</b> (z.&nbsp;B. nach <code>Dokumente\NPG Log Analyzer</code>).</li>
       <li><code>NPG Log Analyzer.exe</code> starten. Zeigt Windows „Der Computer wurde durch Windows geschützt“: <b>Weitere Informationen → Trotzdem ausführen</b> (das Programm ist nicht signiert).</li>
-      <li>Voraussetzung: Windows 10/11 mit Microsoft Edge, in GW2 <b>arcdps</b> mit Elite Insights (die .html-Auswertungen liegen neben den Logs). Liegt dein arcdps-Ordner woanders: im Programm unter Einstellungen eintragen.</li>
+      <li>Voraussetzung: Windows 10/11 (Microsoft Edge WebView2 ist dort schon dabei), in GW2 <b>arcdps</b> mit Elite Insights (die .html-Auswertungen liegen neben den Logs). Liegt dein arcdps-Ordner woanders: im Programm unter Einstellungen eintragen.</li>
     </ol>
     <h3>Live-Meter einrichten (Nexus-Addon)</h3>
     <ol>
@@ -109,7 +112,7 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
     <p class="la-small">Das Addon liest nur die Kampfdaten, die arcdps an Addons weitergibt (wie andere Meter auch), zeigt sie in seinem Fenster im Spiel und schickt sie sonst nur an das Programm auf deinem PC. Daten gibt es – wie bei arcdps – nur für deinen Squad.</p>
 
     <h3>Updates</h3>
-    <p>Das Programm schaut beim Start hier nach einer neuen Version. Installiert wird erst, wenn du auf <b>„Jetzt aktualisieren“</b> klickst – Einstellungen und Verlauf bleiben erhalten. Startet eine neue Version nicht, holt das Programm automatisch die vorige zurück. Neue Versionen der DLL zeigt das Live-Meter an, die tauschst du selbst.</p>
+    <p>Das Programm schaut beim Start hier nach einer neuen Version. Installiert wird erst, wenn du auf <b>„Jetzt aktualisieren“</b> klickst – Einstellungen und Verlauf bleiben erhalten. Startet eine neue Version nicht, holt das Programm automatisch die vorige zurück. Das Nexus-Addon aktualisiert sich ab Version 2.7 über Nexus selbst.</p>
 
     <h3 id="fehler">Fehler melden</h3>
     <p>Im Programm: <b>Einstellungen → Über &amp; Updates → „Fehlerbericht erstellen“</b>. Es entsteht eine ZIP-Datei auf deinem Desktop (Protokoll, Version, Windows-Version; Schlüssel, Token und Webhooks sind unkenntlich gemacht). Schick sie mir zusammen mit einer kurzen Beschreibung, was du gemacht hast, an <a href="mailto:nerdpublicgaming@gmail.com?subject=NPG%20Log%20Analyzer%20-%20Fehler">nerdpublicgaming@gmail.com</a>.</p>
@@ -118,21 +121,24 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
   <div class="la-box parchment l-en">
     <h2>What the program does</h2>
     <ul class="la-feat">
-      <li><b>Analyze evening:</b> all attempts, damage and share, development per attempt, comparison with the GW2 Wingman class median.</li>
-      <li><b>Two PDFs + Discord text:</b> a one-pager for the group and a detailed report.</li>
-      <li><b>Live meter:</b> DPS in class colors on the second monitor, click a name to see skills, key figures and DPS curve.</li>
-      <li><b>Live meter in game:</b> Nexus addon, works without the program too – damage, boons, damage taken, defense, phases, up to 4 windows and the mini view “Compact” (breakbar coming later).</li>
-      <li><b>Designs:</b> “Classic” or “Waifumania” with image stages based on your boss DPS – in the program, in game and in the OBS overlay.</li>
-      <li><b>Live boon table:</b> uptime per player and who generates how much quickness, alacrity &amp; co. for group and squad.</li>
+      <li><b>Analyze evening:</b> all attempts per boss from arcdps logs or dps.report links, kill time vs. Wingman median and top log, “Possible” figure (no deaths, median DPS).</li>
+      <li><b>Players in detail:</b> boss DPS, % of class median, grade, deaths and downs with cause, food/utility, boons – plus role check (quickness/alacrity per group), phases, breakbar, mechanics and positioning.</li>
+      <li><b>Wipe timeline and skill timeline:</b> who died when and what happened before; every cast on the time axis with boons and DPS curve; comparison of two attempts.</li>
+      <li><b>Goals and honors:</b> group goal and personal goals for the next evening, MVP and honorable mention, badges.</li>
+      <li><b>Long term:</b> player development, bosses with best time, kill time curve and progress before → now, weekly report, history – switchable to <b>“Static”</b> (only fights with your static).</li>
+      <li><b>Fractal CMs:</b> best time per CM boss, runs with total time, five-player group with fractal roles and links to the <a href="../fraktale/index.html">CM guides</a>.</li>
+      <li><b>Raid preparation:</b> click this week's open bosses, who is in and which role today, role check, tasks per boss (mushrooms, cannons, kiters …) and a ready-made Discord text.</li>
+      <li><b>Live meter:</b> in the program (e.g. second monitor) and right in the game via the Nexus addon – damage, boons, damage taken, defense, compact; up to 4 windows, presets, “Classic” and “Waifumania” designs, your own numbers without delay.</li>
+      <li><b>Sharing:</b> two PDFs (one-pager + detailed), Discord text and webhook, dps.report upload, OBS overlays and <a href="../kill-zeiten.html">kill times for the homepage</a>.</li>
       <li><b>Golem training:</b> personal best, trend, benchmark target per spec and rotation vs. your best attempt.</li>
-      <li><b>Long term:</b> player development, badges, kill times per boss, comparison of two logs.</li>
+      <li><b>Comfort:</b> German and English, Simple/Pro view, Windows notification for new logs, in-program updates; optional AI assessment with your own key.</li>
     </ul>
 
     <h2 style="margin-top:22px">Installation</h2>
     <ol>
       <li>Download the ZIP and <b>extract it completely</b> (e.g. to <code>Documents\NPG Log Analyzer</code>).</li>
       <li>Start <code>NPG Log Analyzer.exe</code>. If Windows shows “Windows protected your PC”: <b>More info → Run anyway</b> (the program is not signed).</li>
-      <li>Requirements: Windows 10/11 with Microsoft Edge, in GW2 <b>arcdps</b> with Elite Insights (the .html reports are next to the logs). If your arcdps folder is somewhere else: enter it in the program's settings.</li>
+      <li>Requirements: Windows 10/11 (Microsoft Edge WebView2 is already included), in GW2 <b>arcdps</b> with Elite Insights (the .html reports are next to the logs). If your arcdps folder is somewhere else: enter it in the program's settings.</li>
       <li>Language: follows Windows on first start – switch with <b>DE | EN</b> at the bottom left of the sidebar.</li>
     </ol>
     <h3>Set up the live meter (Nexus addon)</h3>
@@ -146,7 +152,7 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
     <p class="la-small">The addon only reads the combat data that arcdps passes to addons (like other meters), shows it in its in-game window and otherwise only sends it to the program on your PC. Like arcdps, it only has data for your squad.</p>
 
     <h3>Updates</h3>
-    <p>The program checks this page for a new version on start. Nothing is installed until you click <b>“Update now”</b> – settings and history are kept. If a new version doesn't start, the program automatically restores the previous one. The live meter tells you about new DLL versions; you replace the DLL yourself.</p>
+    <p>The program checks this page for a new version on start. Nothing is installed until you click <b>“Update now”</b> – settings and history are kept. If a new version doesn't start, the program automatically restores the previous one. From version 2.7 the Nexus addon updates itself via Nexus.</p>
 
     <h3 id="bug">Report a bug</h3>
     <p>In the program: <b>Settings → About &amp; updates → “Create bug report”</b>. This creates a ZIP file on your desktop (log, version, Windows version; keys, tokens and webhooks are masked). Send it to me with a short description of what you did to <a href="mailto:nerdpublicgaming@gmail.com?subject=NPG%20Log%20Analyzer%20-%20Bug">nerdpublicgaming@gmail.com</a>.</p>
