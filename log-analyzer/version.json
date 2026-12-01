@@ -1,38 +1,84 @@
 {
  "channels": {
   "beta": {
-   "version": "0.10.1",
-   "label": "0.10.1 Beta",
+   "version": "0.10.2",
+   "label": "0.10.2 Beta",
    "date": "2026-12-01",
    "notes": [
-    "Behoben: Das Komplett-Paket 0.10.0 blieb beim Start hängen. Bitte 0.10.1 laden – alles aus 0.10.0 ist enthalten (eigenes WebView2-Fenster, PDFs direkt im Programm, Port nur noch für Addon und OBS, Python 3.14)",
-    "Wer 0.9.x nutzt: Dieses Update gibt es nur als Komplett-Paket von der Homepage. Den alten Programmordner ersetzen – Einstellungen und Verlauf bleiben erhalten"
+    "Neu: Vorbereitung vor dem Raid – offene Bosse der Woche zum Anklicken (Plan für heute), wer ist dabei und welche Rolle heute, Rollen-Check mit Vorschlägen, Aufgaben pro Boss (Pilze, Kanonen, Kiter, Split …) und ein Discord-Text, der sich bei jedem Klick anpasst",
+    "Neu: Unsere Static (Einstellungen → Gruppe) – Mitglieder, Stamm/Ersatz und welche Rollen jemand spielen kann",
+    "Neu: Umschalter „Alle | Stamm“ in allen Bereichen – zeigt nur Kämpfe mit mindestens 6 Leuten aus eurer Static (Fraktale: 3)",
+    "Neu: Fraktal-CMs – Übersicht pro CM-Boss mit Bestzeit, Runs pro Abend mit Gesamtzeit, Fünfer-Gruppe mit Fraktal-Rollen und Links zu den CM-Guides",
+    "Neu: Kill-Zeiten für die Homepage – Bestzeiten mit Aufstellung (Charakter, Klasse, Rolle) als Datei für die eigene Seite exportieren",
+    "Neu: Wipe-Zeitleiste – wer ist wann gestorben und was ist davor passiert (Link „Zeitleiste“ bei jedem Wipe)",
+    "Neu: Fortschritt pro Boss – früher gegen jetzt, Gruppen-DPS pro Abend und Phasen im Vergleich",
+    "Neu: Windows-Meldung bei neuem Log (Einstellungen → Grundlagen, Standard aus) – Klick wertet den Abend aus",
+    "Neu: OBS-Overlay kann sich nach jedem Versuch nur kurz einblenden (Anzeigedauer in den Einstellungen)",
+    "Live-Meter und Addon 2.11: Läuft ein arcdps-Log, endet der Kampf erst mit dem Log – kein Neustart mehr, wenn der Boss wegläuft (z. B. Ankka) oder alle down sind"
    ],
    "notes_en": [
-    "Fixed: the 0.10.0 full package hung on start. Please get 0.10.1 – it includes everything from 0.10.0 (own WebView2 window, PDFs created directly in the program, port only for the add-on and OBS, Python 3.14)",
-    "Using 0.9.x: this update is only available as a full package from the homepage. Replace the old program folder – settings and history are kept"
+    "New: raid preparation – click this week's open bosses to plan tonight, who is in and which role today, role check with suggestions, tasks per boss (mushrooms, cannons, kiters, split …) and a Discord text that updates with every click",
+    "New: our static (Settings → Group) – members, core/backup and which roles someone can play",
+    "New: “All | Static” switch in every section – shows only fights with at least 6 people from your static (fractals: 3)",
+    "New: fractal CMs – overview per CM boss with best time, runs per evening with total time, five-player group with fractal roles and links to the CM guides",
+    "New: kill times for the homepage – export best times with lineup (character, class, role) as a file for your own site",
+    "New: wipe timeline – who died when and what happened before (“Timeline” link on every wipe)",
+    "New: progress per boss – before vs. now, group DPS per evening and phases compared",
+    "New: Windows notification for new logs (Settings → Basics, off by default) – click analyses the evening",
+    "New: the OBS overlay can show up only briefly after each attempt (display time in the settings)",
+    "Live meter and add-on 2.11: while an arcdps log is running, the fight only ends with the log – no restart when the boss runs away (e.g. Ankka) or everyone is down"
    ],
    "runtime": 2,
    "app": {
-    "url": "downloads/0.10.1/app-0.10.1.zip",
-    "sha256": "77043c7505175d80d2041233b928bb85ea6d1fbb86e7d39a9020c8630da1359f",
-    "size": 3072077,
-    "sig": "3cce2e2ba18cf9e1a388068198a110acf334f4c455de2b7b6d4ae180d47d34ff308ce3825a89de50308445c3e420f80816fa2f28452efc0309e1af59d0609d01"
+    "url": "downloads/0.10.2/app-0.10.2.zip",
+    "sha256": "739625b6cb623a25b15ab9ffa59c1650181f1a33ba7e54d45e7813f8a7b7a6d5",
+    "size": 3151745,
+    "sig": "44d1ad17d6bde0acfd433f595e8bb9d732a86719f4ca64efa4c03a5e4209aba190fb2c8f48cb3319b1c37ee68b684cbf721fa0d6784e25f998bec65cec914308"
    },
    "full": {
-    "url": "downloads/0.10.1/NPG-Log-Analyzer-0.10.1.zip",
-    "sha256": "315b8f79127fec749d9c2961030e26b06f9295bfcfe70bfea3acaffa44852f3b",
-    "size": 17785697
+    "url": "downloads/0.10.2/NPG-Log-Analyzer-0.10.2.zip",
+    "sha256": "dc87823e720581cdae09d1d9dcd35b3ed71a961cd85fb3e93c9a7b765b64326f",
+    "size": 17865742
    }
   }
  },
  "addon": {
-  "version": "2.10",
-  "url": "downloads/0.10.1/NPG_LiveBridge.dll",
-  "sha256": "38ec9a4745f9711f0c267e135d350f1335765b0c21a546450e53eab19b979c9a",
-  "size": 1290752
+  "version": "2.11",
+  "url": "downloads/0.10.2/NPG_LiveBridge.dll",
+  "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
+  "size": 1291264
  },
  "history": [
+  {
+   "version": "0.10.2",
+   "label": "0.10.2 Beta",
+   "date": "2026-12-01",
+   "channel": "beta",
+   "notes": [
+    "Neu: Vorbereitung vor dem Raid – offene Bosse der Woche zum Anklicken (Plan für heute), wer ist dabei und welche Rolle heute, Rollen-Check mit Vorschlägen, Aufgaben pro Boss (Pilze, Kanonen, Kiter, Split …) und ein Discord-Text, der sich bei jedem Klick anpasst",
+    "Neu: Unsere Static (Einstellungen → Gruppe) – Mitglieder, Stamm/Ersatz und welche Rollen jemand spielen kann",
+    "Neu: Umschalter „Alle | Stamm“ in allen Bereichen – zeigt nur Kämpfe mit mindestens 6 Leuten aus eurer Static (Fraktale: 3)",
+    "Neu: Fraktal-CMs – Übersicht pro CM-Boss mit Bestzeit, Runs pro Abend mit Gesamtzeit, Fünfer-Gruppe mit Fraktal-Rollen und Links zu den CM-Guides",
+    "Neu: Kill-Zeiten für die Homepage – Bestzeiten mit Aufstellung (Charakter, Klasse, Rolle) als Datei für die eigene Seite exportieren",
+    "Neu: Wipe-Zeitleiste – wer ist wann gestorben und was ist davor passiert (Link „Zeitleiste“ bei jedem Wipe)",
+    "Neu: Fortschritt pro Boss – früher gegen jetzt, Gruppen-DPS pro Abend und Phasen im Vergleich",
+    "Neu: Windows-Meldung bei neuem Log (Einstellungen → Grundlagen, Standard aus) – Klick wertet den Abend aus",
+    "Neu: OBS-Overlay kann sich nach jedem Versuch nur kurz einblenden (Anzeigedauer in den Einstellungen)",
+    "Live-Meter und Addon 2.11: Läuft ein arcdps-Log, endet der Kampf erst mit dem Log – kein Neustart mehr, wenn der Boss wegläuft (z. B. Ankka) oder alle down sind"
+   ],
+   "notes_en": [
+    "New: raid preparation – click this week's open bosses to plan tonight, who is in and which role today, role check with suggestions, tasks per boss (mushrooms, cannons, kiters, split …) and a Discord text that updates with every click",
+    "New: our static (Settings → Group) – members, core/backup and which roles someone can play",
+    "New: “All | Static” switch in every section – shows only fights with at least 6 people from your static (fractals: 3)",
+    "New: fractal CMs – overview per CM boss with best time, runs per evening with total time, five-player group with fractal roles and links to the CM guides",
+    "New: kill times for the homepage – export best times with lineup (character, class, role) as a file for your own site",
+    "New: wipe timeline – who died when and what happened before (“Timeline” link on every wipe)",
+    "New: progress per boss – before vs. now, group DPS per evening and phases compared",
+    "New: Windows notification for new logs (Settings → Basics, off by default) – click analyses the evening",
+    "New: the OBS overlay can show up only briefly after each attempt (display time in the settings)",
+    "Live meter and add-on 2.11: while an arcdps log is running, the fight only ends with the log – no restart when the boss runs away (e.g. Ankka) or everyone is down"
+   ]
+  },
   {
    "version": "0.10.1",
    "label": "0.10.1 Beta",
@@ -330,5 +376,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T20:42:16"
+ "updated": "2026-12-01T22:44:41"
 }
