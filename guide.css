@@ -222,3 +222,20 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 @media(min-width:701px) and (max-width:1170px){.links a,.dd-btn{padding-inline:6px;font-size:14px}.support-link .nav-short{display:none}}
 @media(min-width:701px) and (max-width:940px){.brand span{display:none}.nav{gap:8px}}
 .links .support-link .lk{width:14px;height:14px;flex:none}
+
+/* Kill-Zeiten (kill-zeiten.html, Daten aus data/kill-zeiten.json vom NPG Log Analyzer) */
+.kz-stand{margin:0;color:var(--muted);font-size:14px}
+.kz-load{color:var(--muted)}
+.kz-sec{padding-bottom:0}
+.kz-sec:last-child{padding-bottom:clamp(36px,5vw,72px)}
+.kz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
+.kz-card{padding:18px 20px 12px}
+.kz-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.kz-h h3{margin:0;font:700 21px/1.2 var(--head)}
+.kz-h .open{margin:0;white-space:nowrap}
+.kz-t{width:100%;border-collapse:collapse}
+.kz-t td{padding:9px 0;border-top:1px solid rgba(90,70,48,.25);vertical-align:middle}
+.kz-t small{color:var(--brown2);font-size:13px}
+.kz-time{text-align:right;font:700 22px/1.15 var(--head);color:var(--red2);white-space:nowrap}
+.kz-time small{font:400 12px var(--body)}
+.kz-cm{display:inline-block;padding:0 6px;border:1px solid var(--red2);color:var(--red2);font-size:11px;font-weight:700;vertical-align:2px}

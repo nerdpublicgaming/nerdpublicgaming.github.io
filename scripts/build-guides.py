@@ -4,7 +4,8 @@
 Aufruf (im Hauptordner der Seite):  python scripts/build-guides.py
 Texte ändern: in content/fraktale/<name>.json bearbeiten und das Skript neu starten.
 Neuen Guide einer Kategorie zuordnen: Namen unten in CATS eintragen.
-Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, datenschutz.html und sc-logs/index.html.
+Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, datenschutz.html, insta.html, sc-logs/index.html
+und log-analyzer/index.html und erzeugt kill-zeiten.html (liest data/kill-zeiten.json – die schreibt der NPG Log Analyzer).
 """
 import json, html, os, re
 
@@ -76,6 +77,7 @@ def header(prefix, active=""):
       <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenu">GW2 Guides <span aria-hidden="true">▾</span></button>
       <div class="dd-menu" id="ddMenu">
         <a class="dd-all" href="{prefix}guides/index.html">Alle GW2-Guides</a>
+        <a class="dd-all" href="{prefix}kill-zeiten.html"{cur if active == "kill-zeiten" else ""}>Unsere Kill-Zeiten</a>
         <div class="dd-groups">{groups}</div>
       </div>
     </div>
@@ -399,6 +401,50 @@ def hub(by_cat):
 <section class="band">{SRC_NOTE.format(extra=", Snow Crows und Silverhalf")}</section>'''
     return page("GW2 Guides", "Guild Wars 2 Guides auf Deutsch: Fraktale, Strikes und Raids.", "../", body)
 
+KILL_JS = r"""
+(async () => {
+  const box = document.getElementById("kz");
+  const fmt = (ms) => { const s = Math.round(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+  const day = (d) => new Date(d + "T12:00").toLocaleDateString("de-AT", { day: "2-digit", month: "2-digit", year: "numeric" });
+  const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  let d;
+  try { const r = await fetch("data/kill-zeiten.json", { cache: "no-cache" }); if (!r.ok) throw 0; d = await r.json(); }
+  catch { box.innerHTML = '<p class="empty-cat parchment">Noch keine Kill-Zeiten veröffentlicht – die kommen nach dem nächsten Raid-Abend.</p>'; return; }
+  document.getElementById("kz-stand").textContent = "Stand: " + day(d.updated) + " · " + d.bosses.length + " Bosse";
+  const CATS = [["raid", "Raids"], ["strike", "Strikes"], ["fractal", "Fraktal-CMs"]];
+  let html = "", tabs = "";
+  for (const [c, name] of CATS) {
+    const bs = d.bosses.filter((b) => b.cat === c);
+    if (!bs.length) continue;
+    tabs += `<a href="#kz-${c}">${name} (${bs.length})</a>`;
+    const groups = [];
+    for (const b of bs) { let g = groups.find((x) => x.name === b.group); if (!g) groups.push(g = { name: b.group, guide: b.guide, bs: [] }); g.bs.push(b); if (!g.guide && b.guide) g.guide = b.guide; }
+    html += `<section class="band kz-sec" id="kz-${c}"><div class="sec-head"><h2 class="brush">${name}</h2></div><div class="kz-grid">` + groups.map((g) => `
+      <div class="kz-card parchment"><div class="kz-h"><h3>${esc(g.name || name)}</h3>${g.guide ? `<a class="open" href="${esc(g.guide)}">Guide →</a>` : ""}</div>
+      <table class="kz-t">${g.bs.map((b) => `<tr><td><b>${esc(b.title)}</b>${b.mode === "CM" ? ' <span class="kz-cm">CM</span>' : b.mode === "LCM" ? ' <span class="kz-cm">LCM</span>' : ""}<br><small>${b.kills} Kill${b.kills === 1 ? "" : "s"}</small></td>
+        <td class="kz-time">${fmt(b.best_ms)}<br><small>${day(b.day)}</small></td></tr>`).join("")}</table></div>`).join("") + `</div></section>`;
+  }
+  document.getElementById("kz-tabs").innerHTML = tabs;
+  box.innerHTML = html;
+})();
+"""
+
+def killtimes():
+    body = f'''
+<div class="crumbs band"><a href="index.html">Start</a> › <a href="guides/index.html">GW2 Guides</a> › <span>Kill-Zeiten</span></div>
+<section class="g-hero band">
+  <div class="g-hero-in">
+    <p class="kick">Guild Wars 2 · Unsere Gruppe</p>
+    <h1>Unsere Kill-Zeiten</h1>
+    <p class="sub">Die Bestzeiten unserer Gruppe pro Boss – Raids, Strikes und Fraktal-CMs. Gemessen mit arcdps und ausgewertet mit dem <a href="log-analyzer/index.html">NPG Log Analyzer</a>.</p>
+    <p class="kz-stand" id="kz-stand"></p>
+  </div>
+</section>
+<nav class="toc scroll band cat-tabs" aria-label="Kategorien" id="kz-tabs"></nav>
+<div id="kz"><section class="band"><p class="kz-load">Lade Kill-Zeiten …</p></section></div>
+<script>{KILL_JS}</script>'''
+    return page("Unsere Kill-Zeiten", "Bestzeiten der NerdPublic-Gaming-Gruppe in Guild Wars 2: Raids, Strikes und Fraktal-CMs.", "", body, "kill-zeiten")
+
 def redirect(target):
     return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Weitergeleitet</title>
 <meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{target}"></head>
@@ -407,11 +453,12 @@ def redirect(target):
 
 def sync_headers():
     """Menü in den übrigen Seiten auf den aktuellen Stand bringen."""
-    for f, prefix in [("index.html", ""), ("impressum.html", ""), ("datenschutz.html", ""), ("insta.html", ""), ("sc-logs/index.html", "../")]:
+    for f, prefix, act in [("index.html", "", ""), ("impressum.html", "", ""), ("datenschutz.html", "", ""), ("insta.html", "", "insta"),
+                           ("sc-logs/index.html", "../", ""), ("log-analyzer/index.html", "../", "log-analyzer")]:
         p = os.path.join(ROOT, f)
         if not os.path.exists(p): continue
         t = open(p, encoding="utf-8").read()
-        t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: header(prefix, "insta" if f == "insta.html" else ""), t, count=1, flags=re.S)
+        t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: header(prefix, act), t, count=1, flags=re.S)
         if t2 != t: open(p, "w", encoding="utf-8").write(t2)
 
 if __name__ == "__main__":
@@ -442,5 +489,6 @@ if __name__ == "__main__":
         if c["key"] != "strikes": continue
         for s in ["aetherblade-hideout"]:  # nur Guides, die früher unter Fraktale lagen
             open(os.path.join(ROOT, "fraktale", s + ".html"), "w", encoding="utf-8").write(redirect(f"../{c['key']}/{s}.html"))
+    open(os.path.join(ROOT, "kill-zeiten.html"), "w", encoding="utf-8").write(killtimes())
     sync_headers()
-    print("OK:", ", ".join(f'{c["name"]} {len(by_cat[c["key"]])}' for c in CATS), "+ Übersichten, Menü aktualisiert")
+    print("OK:", ", ".join(f'{c["name"]} {len(by_cat[c["key"]])}' for c in CATS), "+ Übersichten, Kill-Zeiten, Menü aktualisiert")
