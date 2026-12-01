@@ -1,42 +1,80 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.9",
-   "label": "0.9.9 Beta",
-   "date": "2026-11-30",
+   "version": "0.9.10",
+   "label": "0.9.10 Beta",
+   "date": "2026-12-01",
    "notes": [
-    "Ingame-Live-Meter (NPG Live Bridge 2.8): Säulen statt Balken – pro Fenster einstellbar (Zahnrad → Anzeige → Darstellung) für Schaden, Erlitten und Breakbar; Name senkrecht unter der Säule, Wert in der Säule; Top 5/10, eigene Gruppe, Hervorhebung und Balkenfarbe gelten auch hier",
-    "Waifumania mit Säulen: deine Säule zeigt das Bild der aktuellen Stufe – je höher deine DPS, desto mehr ist zu sehen",
-    "Behoben: „Addon installieren / aktualisieren“ konnte nach einem Programm-Update eine sehr alte NPG Live Bridge installieren. Die DLL kommt jetzt mit dem Update mit, und eine neuere installierte Version wird nie überschrieben",
-    "Die Addon-Karte zeigt jetzt, welche Version installiert ist"
+    "Neu: Skill Timeline – Spielernamen in der Boss-Ansicht anklicken (oder auf der Abend-Seite den Spieler aufklappen): jeder Cast mit Icon auf der Zeitachse, Boss-HP, deine DPS-Kurve, Leerlauf und abgebrochene Casts, Quickness/Alacrity/Might/Fury darunter; Klick auf einen Skill zeigt Zeit, Dauer und Boons beim Cast",
+    "Skill Timeline: Opener-Leiste, Skills einzeln ausblendbar, Wechsel zwischen den Versuchen, Zoom bis 16× (Strg + Mausrad, ziehen zum Verschieben, Shift + ziehen für einen Zeitraum); auch auf der Golem-Seite",
+    "Spieler & Abzeichen: neuer Kasten „Letzte Kämpfe“ – Bosse der letzten 3 Abende mit direktem Link zur Skill Timeline",
+    "Neu: Rollen-Check auf der Abend- und Boss-Seite – pro Untergruppe, ob Quickness und Alacrity abgedeckt waren, von wem, und ob ein Geber fehlt oder doppelt ist",
+    "Ingame-Live-Meter (NPG Live Bridge 2.9): Vorlagen per Klick – Streamer, Kommandeur und Minimal (Zahnrad → Profil & Info) mit „Rückgängig“",
+    "NPG Live Bridge 2.9: Boon-Ampel (Quickness, Alacrity, Fury grün ab 90 %, gelb ab 75 %; Might grün ab 20 Stacks), Klick auf den Fensterkopf wechselt DPS → Gesamt → % Anteil, Reihenfolge nach Wert, Gruppe oder Klasse, Fensterrahmen aus/dezent/kräftig",
+    "Live-Meter: Heiler und Tanks bekommen kein rotes „% Median“ mehr",
+    "Quick- und Alac-Supports mit verzerrtem Klassen-Median: statt „nicht gewertet“ steht jetzt „Support – bewertet nach Alacrity/Quickness“",
+    "Behoben: „Median 0,0k unplausibel“ zeigt den echten Wert, im englischen Wochenbericht steht „Week“ statt „KW“"
    ],
    "notes_en": [
-    "In-game live meter (NPG Live Bridge 2.8): columns instead of bars – per window (gear → Display → Layout) for Damage, Taken and Breakbar; name vertical below the column, value inside it; top 5/10, own subgroup, highlight and bar colour work here too",
-    "Waifumania with columns: your column shows the picture of your current stage – the higher your DPS, the more you see",
-    "Fixed: “Install / update add-on” could install a very old NPG Live Bridge after a program update. The DLL now comes with the update, and a newer installed version is never overwritten",
-    "The add-on card now shows which version is installed"
+    "New: skill timeline – click a player name in the boss view (or expand the player on the evening page): every cast with its icon on the time axis, boss HP, your DPS curve, idle time and cancelled casts, Quickness/Alacrity/Might/Fury below; click a skill to see time, duration and boons at the cast",
+    "Skill timeline: opener strip, hide single skills, switch between attempts, zoom up to 16× (Ctrl + mouse wheel, drag to move, Shift + drag for a time range); also on the golem page",
+    "Players & badges: new box “Recent fights” – bosses of the last 3 evenings with a direct link to the skill timeline",
+    "New: role check on the evening and boss pages – per subgroup whether Quickness and Alacrity were covered, by whom, and whether a provider is missing or doubled",
+    "In-game live meter (NPG Live Bridge 2.9): one-click templates – Streamer, Commander and Minimal (gear → Profile & info) with “Undo”",
+    "NPG Live Bridge 2.9: boon traffic light (Quickness, Alacrity, Fury green from 90 %, yellow from 75 %; Might green from 20 stacks), click the window header to switch DPS → total → % share, order by value, group or class, window border off/subtle/strong",
+    "Live meter: healers and tanks no longer get a red “% median”",
+    "Quick and alac supports with a distorted class median: instead of “not rated” it now says “Support – rated by Alacrity/Quickness”",
+    "Fixed: “Median 0.0k implausible” shows the real value, the English weekly report says “Week” instead of “KW”"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.9/app-0.9.9.zip",
-    "sha256": "5e08c9b85fcc19f8c8d6f4af7d72e287223377b210ce5a14f7b5ab0ad92562c5",
-    "size": 3013445,
-    "sig": "e3204961ae7c454ee7e9463d3f573f98b9c20c09a40da18866fa2a58de7f4d6ff40665b3901d6bc2ad68077bbbdefe098ab7a870471d8e0787334d5f321c1e09"
+    "url": "downloads/0.9.10/app-0.9.10.zip",
+    "sha256": "26445329d872429357168e69fb821c38d5389b66895447bdb8f3625552d778e8",
+    "size": 3044441,
+    "sig": "30800eded045728decd84f6312e989c4d54a4dbc30dae12ee6fe5284c5637d85b69b5ed1d083e1aa4531f1da9727c23fb2c9e416337e3eb1ed7fe52f13867805"
    },
    "full": {
-    "url": "downloads/0.9.9/NPG-Log-Analyzer-0.9.9.zip",
-    "sha256": "b9129b3e70e1b62f11f2da103f5eccf34041f1e00f7868eb4df8597bc8986c0b",
-    "size": 16437465
+    "url": "downloads/0.9.10/NPG-Log-Analyzer-0.9.10.zip",
+    "sha256": "b7e4dd37a43d6545533774c69d0e0e3dc0c5c14d323dd477d9648ccc04ec1e69",
+    "size": 16478059
    }
   }
  },
  "addon": {
-  "version": "2.8",
-  "url": "downloads/0.9.9/NPG_LiveBridge.dll",
-  "sha256": "d2616841cb9ceb5506de7a862ceeafa9de4222040fc7db1d6764a434c6680d24",
-  "size": 1272832
+  "version": "2.9",
+  "url": "downloads/0.9.10/NPG_LiveBridge.dll",
+  "sha256": "b0bf2586df3f09b4ffc8ecfa812966a682264661ab278d3b883b2bf5b3a6759f",
+  "size": 1289216
  },
  "history": [
+  {
+   "version": "0.9.10",
+   "label": "0.9.10 Beta",
+   "date": "2026-12-01",
+   "channel": "beta",
+   "notes": [
+    "Neu: Skill Timeline – Spielernamen in der Boss-Ansicht anklicken (oder auf der Abend-Seite den Spieler aufklappen): jeder Cast mit Icon auf der Zeitachse, Boss-HP, deine DPS-Kurve, Leerlauf und abgebrochene Casts, Quickness/Alacrity/Might/Fury darunter; Klick auf einen Skill zeigt Zeit, Dauer und Boons beim Cast",
+    "Skill Timeline: Opener-Leiste, Skills einzeln ausblendbar, Wechsel zwischen den Versuchen, Zoom bis 16× (Strg + Mausrad, ziehen zum Verschieben, Shift + ziehen für einen Zeitraum); auch auf der Golem-Seite",
+    "Spieler & Abzeichen: neuer Kasten „Letzte Kämpfe“ – Bosse der letzten 3 Abende mit direktem Link zur Skill Timeline",
+    "Neu: Rollen-Check auf der Abend- und Boss-Seite – pro Untergruppe, ob Quickness und Alacrity abgedeckt waren, von wem, und ob ein Geber fehlt oder doppelt ist",
+    "Ingame-Live-Meter (NPG Live Bridge 2.9): Vorlagen per Klick – Streamer, Kommandeur und Minimal (Zahnrad → Profil & Info) mit „Rückgängig“",
+    "NPG Live Bridge 2.9: Boon-Ampel (Quickness, Alacrity, Fury grün ab 90 %, gelb ab 75 %; Might grün ab 20 Stacks), Klick auf den Fensterkopf wechselt DPS → Gesamt → % Anteil, Reihenfolge nach Wert, Gruppe oder Klasse, Fensterrahmen aus/dezent/kräftig",
+    "Live-Meter: Heiler und Tanks bekommen kein rotes „% Median“ mehr",
+    "Quick- und Alac-Supports mit verzerrtem Klassen-Median: statt „nicht gewertet“ steht jetzt „Support – bewertet nach Alacrity/Quickness“",
+    "Behoben: „Median 0,0k unplausibel“ zeigt den echten Wert, im englischen Wochenbericht steht „Week“ statt „KW“"
+   ],
+   "notes_en": [
+    "New: skill timeline – click a player name in the boss view (or expand the player on the evening page): every cast with its icon on the time axis, boss HP, your DPS curve, idle time and cancelled casts, Quickness/Alacrity/Might/Fury below; click a skill to see time, duration and boons at the cast",
+    "Skill timeline: opener strip, hide single skills, switch between attempts, zoom up to 16× (Ctrl + mouse wheel, drag to move, Shift + drag for a time range); also on the golem page",
+    "Players & badges: new box “Recent fights” – bosses of the last 3 evenings with a direct link to the skill timeline",
+    "New: role check on the evening and boss pages – per subgroup whether Quickness and Alacrity were covered, by whom, and whether a provider is missing or doubled",
+    "In-game live meter (NPG Live Bridge 2.9): one-click templates – Streamer, Commander and Minimal (gear → Profile & info) with “Undo”",
+    "NPG Live Bridge 2.9: boon traffic light (Quickness, Alacrity, Fury green from 90 %, yellow from 75 %; Might green from 20 stacks), click the window header to switch DPS → total → % share, order by value, group or class, window border off/subtle/strong",
+    "Live meter: healers and tanks no longer get a red “% median”",
+    "Quick and alac supports with a distorted class median: instead of “not rated” it now says “Support – rated by Alacrity/Quickness”",
+    "Fixed: “Median 0.0k implausible” shows the real value, the English weekly report says “Week” instead of “KW”"
+   ]
+  },
   {
    "version": "0.9.9",
    "label": "0.9.9 Beta",
@@ -230,5 +268,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T22:15:59"
+ "updated": "2026-12-01T17:39:24"
 }
