@@ -211,7 +211,7 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 }
 /* langes Guide-Menü: auf niedrigen Bildschirmen scrollbar statt abgeschnitten */
 @media(min-width:701px){.dd-menu{max-height:calc(100vh - 80px);overflow-y:auto}}
-/* Menüpunkt "Unterstütze mich gerne!" (PayPal) */
+/* Menüpunkt "Unterstütze mich gerne!" (StreamElements) */
 .nav-short{display:none}
 .links .support-link{display:inline-flex;align-items:center;gap:6px;color:var(--gold)}
 .links .support-link .lk{fill:#e0464a}
