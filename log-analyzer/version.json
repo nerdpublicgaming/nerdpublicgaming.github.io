@@ -1,44 +1,68 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.12",
-   "label": "0.9.12 Beta",
+   "version": "0.10.0",
+   "label": "0.10.0 Beta",
    "date": "2026-12-01",
    "notes": [
-    "Sicherheit: GW2-API-Keys, KI-Key, Discord-Webhook und dps.report-Token werden jetzt verschlüsselt gespeichert (Windows-Kontoschutz)",
-    "Einstellungen werden sicherer gespeichert – bei einem Absturz gehen sie nicht mehr verloren, eine beschädigte Datei wird aufgehoben",
-    "Lokaler Programm-Server besser gegen fremde Webseiten geschützt",
-    "PDF-Druck läuft jetzt in der Edge-Sandbox",
-    "Schutz vor übergroßen oder kaputten Logs"
+    "Eigenes Programmfenster mit Microsoft WebView2 statt Edge-Fenster – schneller, ohne Browser-Leisten; Fenstergröße und -position werden gemerkt",
+    "PDFs werden jetzt direkt im Programm erzeugt",
+    "Mehr Sicherheit: Die Oberfläche läuft nicht mehr über einen Netzwerk-Port; der lokale Port bleibt nur für das Ingame-Addon und die OBS-Overlays",
+    "Python 3.14 mit aktuellen Sicherheitsupdates",
+    "Wer 0.9.x nutzt: Dieses Update gibt es nur als Komplett-Paket von der Homepage. Den alten Programmordner ersetzen – Einstellungen und Verlauf bleiben erhalten",
+    "Fehlt WebView2 auf einem PC, startet das Programm automatisch wie bisher im Edge-Fenster"
    ],
    "notes_en": [
-    "Security: GW2 API keys, AI key, Discord webhook and dps.report token are now stored encrypted (Windows account protection)",
-    "Settings are saved more safely – a crash no longer loses them, a damaged file is kept aside",
-    "Local program server better protected against other websites",
-    "PDF printing now runs in the Edge sandbox",
-    "Protection against oversized or broken logs"
+    "Own program window with Microsoft WebView2 instead of an Edge window – faster, no browser bars; window size and position are remembered",
+    "PDFs are now created directly in the program",
+    "More security: the interface no longer runs over a network port; the local port is only kept for the in-game add-on and the OBS overlays",
+    "Python 3.14 with current security updates",
+    "Using 0.9.x: this update is only available as a full package from the homepage. Replace the old program folder – settings and history are kept",
+    "If WebView2 is missing on a PC, the program automatically starts in an Edge window as before"
    ],
-   "runtime": 1,
+   "runtime": 2,
    "app": {
-    "url": "downloads/0.9.12/app-0.9.12.zip",
-    "sha256": "5a58b0010a553734bc712c8ccc8ed7773cbcc02bf678d1ed899e5f804c6e46c9",
-    "size": 3053582,
-    "sig": "036cf4dde55bc34b169f601822870443e87389b7c31035532ec98a6fc1a2fc1e899a7a7309d3f526adfe7618cc5d6387a5b650fef74007f6ec105309b257be09"
+    "url": "downloads/0.10.0/app-0.10.0.zip",
+    "sha256": "48cd3f7eb011bde1f1834287cf0b048e6c4c399e5e28853d054aae63849e7732",
+    "size": 3072000,
+    "sig": "56ae2570cb5d2a4a0975763093c4ddb40fe7a0a5c537f668760c773eb5ceeb24c743bc194679a251398942dba75470ef9cf1c656ba74f111324716f57476e40d"
    },
    "full": {
-    "url": "downloads/0.9.12/NPG-Log-Analyzer-0.9.12.zip",
-    "sha256": "6b78eb65738fe4329266f6180b4249c495b78e684dcc3fe1b734ab757fda5adf",
-    "size": 16495646
+    "url": "downloads/0.10.0/NPG-Log-Analyzer-0.10.0.zip",
+    "sha256": "4c02a849c82eb6b7e0035f208dd074bc568b1cce55f851ca49176e3e4433d66f",
+    "size": 17785620
    }
   }
  },
  "addon": {
   "version": "2.10",
-  "url": "downloads/0.9.12/NPG_LiveBridge.dll",
+  "url": "downloads/0.10.0/NPG_LiveBridge.dll",
   "sha256": "38ec9a4745f9711f0c267e135d350f1335765b0c21a546450e53eab19b979c9a",
   "size": 1290752
  },
  "history": [
+  {
+   "version": "0.10.0",
+   "label": "0.10.0 Beta",
+   "date": "2026-12-01",
+   "channel": "beta",
+   "notes": [
+    "Eigenes Programmfenster mit Microsoft WebView2 statt Edge-Fenster – schneller, ohne Browser-Leisten; Fenstergröße und -position werden gemerkt",
+    "PDFs werden jetzt direkt im Programm erzeugt",
+    "Mehr Sicherheit: Die Oberfläche läuft nicht mehr über einen Netzwerk-Port; der lokale Port bleibt nur für das Ingame-Addon und die OBS-Overlays",
+    "Python 3.14 mit aktuellen Sicherheitsupdates",
+    "Wer 0.9.x nutzt: Dieses Update gibt es nur als Komplett-Paket von der Homepage. Den alten Programmordner ersetzen – Einstellungen und Verlauf bleiben erhalten",
+    "Fehlt WebView2 auf einem PC, startet das Programm automatisch wie bisher im Edge-Fenster"
+   ],
+   "notes_en": [
+    "Own program window with Microsoft WebView2 instead of an Edge window – faster, no browser bars; window size and position are remembered",
+    "PDFs are now created directly in the program",
+    "More security: the interface no longer runs over a network port; the local port is only kept for the in-game add-on and the OBS overlays",
+    "Python 3.14 with current security updates",
+    "Using 0.9.x: this update is only available as a full package from the homepage. Replace the old program folder – settings and history are kept",
+    "If WebView2 is missing on a PC, the program automatically starts in an Edge window as before"
+   ]
+  },
   {
    "version": "0.9.12",
    "label": "0.9.12 Beta",
@@ -300,5 +324,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T19:47:56"
+ "updated": "2026-12-01T20:38:25"
 }
