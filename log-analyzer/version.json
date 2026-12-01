@@ -1,52 +1,64 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.10",
-   "label": "0.9.10 Beta",
+   "version": "0.9.11",
+   "label": "0.9.11 Beta",
    "date": "2026-12-01",
    "notes": [
-    "Neu: Skill Timeline – Spielernamen in der Boss-Ansicht anklicken (oder auf der Abend-Seite den Spieler aufklappen): jeder Cast mit Icon auf der Zeitachse, Boss-HP, deine DPS-Kurve, Leerlauf und abgebrochene Casts, Quickness/Alacrity/Might/Fury darunter; Klick auf einen Skill zeigt Zeit, Dauer und Boons beim Cast",
-    "Skill Timeline: Opener-Leiste, Skills einzeln ausblendbar, Wechsel zwischen den Versuchen, Zoom bis 16× (Strg + Mausrad, ziehen zum Verschieben, Shift + ziehen für einen Zeitraum); auch auf der Golem-Seite",
-    "Spieler & Abzeichen: neuer Kasten „Letzte Kämpfe“ – Bosse der letzten 3 Abende mit direktem Link zur Skill Timeline",
-    "Neu: Rollen-Check auf der Abend- und Boss-Seite – pro Untergruppe, ob Quickness und Alacrity abgedeckt waren, von wem, und ob ein Geber fehlt oder doppelt ist",
-    "Ingame-Live-Meter (NPG Live Bridge 2.9): Vorlagen per Klick – Streamer, Kommandeur und Minimal (Zahnrad → Profil & Info) mit „Rückgängig“",
-    "NPG Live Bridge 2.9: Boon-Ampel (Quickness, Alacrity, Fury grün ab 90 %, gelb ab 75 %; Might grün ab 20 Stacks), Klick auf den Fensterkopf wechselt DPS → Gesamt → % Anteil, Reihenfolge nach Wert, Gruppe oder Klasse, Fensterrahmen aus/dezent/kräftig",
-    "Live-Meter: Heiler und Tanks bekommen kein rotes „% Median“ mehr",
-    "Quick- und Alac-Supports mit verzerrtem Klassen-Median: statt „nicht gewertet“ steht jetzt „Support – bewertet nach Alacrity/Quickness“",
-    "Behoben: „Median 0,0k unplausibel“ zeigt den echten Wert, im englischen Wochenbericht steht „Week“ statt „KW“"
+    "Ingame-Live-Meter (NPG Live Bridge 2.10): dein eigener Schaden erscheint jetzt ohne Verzögerung – so schnell wie im arcdps-Fenster. Mitspieler kommen weiter rund 2–3 Sekunden später, weil arcdps ihre Daten absichtlich verzögert an Addons weitergibt; am Kampfende passt alles wieder zusammen",
+    "Abschaltbar unter Zahnrad → Anzeige → „Eigene Werte ohne Verzögerung“ (Standard an)",
+    "„Kauf mir einen Kaffee“ führt jetzt zu meiner Trinkgeld-Seite bei StreamElements",
+    "Im Paket neu: LIZENZ.txt (Freeware-Bedingungen) und THIRD-PARTY-NOTICES.txt (Lizenzen von Python, Dear ImGui, Nexus-API und Schriften)",
+    "Anleitungen aktualisiert: Rollen-Check, Skill Timeline, Vorlagen im Ingame-Fenster und alle Addon-Neuerungen bis 2.10"
    ],
    "notes_en": [
-    "New: skill timeline – click a player name in the boss view (or expand the player on the evening page): every cast with its icon on the time axis, boss HP, your DPS curve, idle time and cancelled casts, Quickness/Alacrity/Might/Fury below; click a skill to see time, duration and boons at the cast",
-    "Skill timeline: opener strip, hide single skills, switch between attempts, zoom up to 16× (Ctrl + mouse wheel, drag to move, Shift + drag for a time range); also on the golem page",
-    "Players & badges: new box “Recent fights” – bosses of the last 3 evenings with a direct link to the skill timeline",
-    "New: role check on the evening and boss pages – per subgroup whether Quickness and Alacrity were covered, by whom, and whether a provider is missing or doubled",
-    "In-game live meter (NPG Live Bridge 2.9): one-click templates – Streamer, Commander and Minimal (gear → Profile & info) with “Undo”",
-    "NPG Live Bridge 2.9: boon traffic light (Quickness, Alacrity, Fury green from 90 %, yellow from 75 %; Might green from 20 stacks), click the window header to switch DPS → total → % share, order by value, group or class, window border off/subtle/strong",
-    "Live meter: healers and tanks no longer get a red “% median”",
-    "Quick and alac supports with a distorted class median: instead of “not rated” it now says “Support – rated by Alacrity/Quickness”",
-    "Fixed: “Median 0.0k implausible” shows the real value, the English weekly report says “Week” instead of “KW”"
+    "In-game live meter (NPG Live Bridge 2.10): your own damage now shows without delay – as fast as in the arcdps window. Other players still arrive about 2–3 seconds later, because arcdps deliberately passes their data to add-ons with a delay; at the end of the fight everything matches again",
+    "Can be switched off under gear → Display → “Own values without delay” (on by default)",
+    "“Buy me a coffee” now opens my tip page on StreamElements",
+    "New in the package: LIZENZ.txt (freeware terms) and THIRD-PARTY-NOTICES.txt (licenses of Python, Dear ImGui, the Nexus API and the fonts)",
+    "Guides updated: role check, skill timeline, templates in the in-game window and all add-on changes up to 2.10"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.10/app-0.9.10.zip",
-    "sha256": "26445329d872429357168e69fb821c38d5389b66895447bdb8f3625552d778e8",
-    "size": 3044441,
-    "sig": "30800eded045728decd84f6312e989c4d54a4dbc30dae12ee6fe5284c5637d85b69b5ed1d083e1aa4531f1da9727c23fb2c9e416337e3eb1ed7fe52f13867805"
+    "url": "downloads/0.9.11/app-0.9.11.zip",
+    "sha256": "ee984dbb4d320e015e8ff8eb262f39033db6f7913ac305d2817372ba9c4a7f25",
+    "size": 3047065,
+    "sig": "f596e873df715ca9859cc26b753c45b13b93f320c8b53157328bc500214173b9a6ccbc0029a278f78159db79db4194586246b37c8484333a579cd552ff35190f"
    },
    "full": {
-    "url": "downloads/0.9.10/NPG-Log-Analyzer-0.9.10.zip",
-    "sha256": "b7e4dd37a43d6545533774c69d0e0e3dc0c5c14d323dd477d9648ccc04ec1e69",
-    "size": 16478059
+    "url": "downloads/0.9.11/NPG-Log-Analyzer-0.9.11.zip",
+    "sha256": "30fc5cd4b2de94e4535cae7b94db713e76f78f08e85abe2800ea204ce2b6faf1",
+    "size": 16489087
    }
   }
  },
  "addon": {
-  "version": "2.9",
-  "url": "downloads/0.9.10/NPG_LiveBridge.dll",
-  "sha256": "b0bf2586df3f09b4ffc8ecfa812966a682264661ab278d3b883b2bf5b3a6759f",
-  "size": 1289216
+  "version": "2.10",
+  "url": "downloads/0.9.11/NPG_LiveBridge.dll",
+  "sha256": "38ec9a4745f9711f0c267e135d350f1335765b0c21a546450e53eab19b979c9a",
+  "size": 1290752
  },
  "history": [
+  {
+   "version": "0.9.11",
+   "label": "0.9.11 Beta",
+   "date": "2026-12-01",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Live-Meter (NPG Live Bridge 2.10): dein eigener Schaden erscheint jetzt ohne Verzögerung – so schnell wie im arcdps-Fenster. Mitspieler kommen weiter rund 2–3 Sekunden später, weil arcdps ihre Daten absichtlich verzögert an Addons weitergibt; am Kampfende passt alles wieder zusammen",
+    "Abschaltbar unter Zahnrad → Anzeige → „Eigene Werte ohne Verzögerung“ (Standard an)",
+    "„Kauf mir einen Kaffee“ führt jetzt zu meiner Trinkgeld-Seite bei StreamElements",
+    "Im Paket neu: LIZENZ.txt (Freeware-Bedingungen) und THIRD-PARTY-NOTICES.txt (Lizenzen von Python, Dear ImGui, Nexus-API und Schriften)",
+    "Anleitungen aktualisiert: Rollen-Check, Skill Timeline, Vorlagen im Ingame-Fenster und alle Addon-Neuerungen bis 2.10"
+   ],
+   "notes_en": [
+    "In-game live meter (NPG Live Bridge 2.10): your own damage now shows without delay – as fast as in the arcdps window. Other players still arrive about 2–3 seconds later, because arcdps deliberately passes their data to add-ons with a delay; at the end of the fight everything matches again",
+    "Can be switched off under gear → Display → “Own values without delay” (on by default)",
+    "“Buy me a coffee” now opens my tip page on StreamElements",
+    "New in the package: LIZENZ.txt (freeware terms) and THIRD-PARTY-NOTICES.txt (licenses of Python, Dear ImGui, the Nexus API and the fonts)",
+    "Guides updated: role check, skill timeline, templates in the in-game window and all add-on changes up to 2.10"
+   ]
+  },
   {
    "version": "0.9.10",
    "label": "0.9.10 Beta",
@@ -268,5 +280,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T17:39:24"
+ "updated": "2026-12-01T18:56:33"
 }
