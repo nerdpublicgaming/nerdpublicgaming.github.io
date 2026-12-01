@@ -1,44 +1,64 @@
 {
  "channels": {
   "beta": {
-   "version": "0.9.11",
-   "label": "0.9.11 Beta",
+   "version": "0.9.12",
+   "label": "0.9.12 Beta",
    "date": "2026-12-01",
    "notes": [
-    "Ingame-Live-Meter (NPG Live Bridge 2.10): dein eigener Schaden erscheint jetzt ohne Verzögerung – so schnell wie im arcdps-Fenster. Mitspieler kommen weiter rund 2–3 Sekunden später, weil arcdps ihre Daten absichtlich verzögert an Addons weitergibt; am Kampfende passt alles wieder zusammen",
-    "Abschaltbar unter Zahnrad → Anzeige → „Eigene Werte ohne Verzögerung“ (Standard an)",
-    "„Kauf mir einen Kaffee“ führt jetzt zu meiner Trinkgeld-Seite bei StreamElements",
-    "Im Paket neu: LIZENZ.txt (Freeware-Bedingungen) und THIRD-PARTY-NOTICES.txt (Lizenzen von Python, Dear ImGui, Nexus-API und Schriften)",
-    "Anleitungen aktualisiert: Rollen-Check, Skill Timeline, Vorlagen im Ingame-Fenster und alle Addon-Neuerungen bis 2.10"
+    "Sicherheit: GW2-API-Keys, KI-Key, Discord-Webhook und dps.report-Token werden jetzt verschlüsselt gespeichert (Windows-Kontoschutz)",
+    "Einstellungen werden sicherer gespeichert – bei einem Absturz gehen sie nicht mehr verloren, eine beschädigte Datei wird aufgehoben",
+    "Lokaler Programm-Server besser gegen fremde Webseiten geschützt",
+    "PDF-Druck läuft jetzt in der Edge-Sandbox",
+    "Schutz vor übergroßen oder kaputten Logs"
    ],
    "notes_en": [
-    "In-game live meter (NPG Live Bridge 2.10): your own damage now shows without delay – as fast as in the arcdps window. Other players still arrive about 2–3 seconds later, because arcdps deliberately passes their data to add-ons with a delay; at the end of the fight everything matches again",
-    "Can be switched off under gear → Display → “Own values without delay” (on by default)",
-    "“Buy me a coffee” now opens my tip page on StreamElements",
-    "New in the package: LIZENZ.txt (freeware terms) and THIRD-PARTY-NOTICES.txt (licenses of Python, Dear ImGui, the Nexus API and the fonts)",
-    "Guides updated: role check, skill timeline, templates in the in-game window and all add-on changes up to 2.10"
+    "Security: GW2 API keys, AI key, Discord webhook and dps.report token are now stored encrypted (Windows account protection)",
+    "Settings are saved more safely – a crash no longer loses them, a damaged file is kept aside",
+    "Local program server better protected against other websites",
+    "PDF printing now runs in the Edge sandbox",
+    "Protection against oversized or broken logs"
    ],
    "runtime": 1,
    "app": {
-    "url": "downloads/0.9.11/app-0.9.11.zip",
-    "sha256": "ee984dbb4d320e015e8ff8eb262f39033db6f7913ac305d2817372ba9c4a7f25",
-    "size": 3047065,
-    "sig": "f596e873df715ca9859cc26b753c45b13b93f320c8b53157328bc500214173b9a6ccbc0029a278f78159db79db4194586246b37c8484333a579cd552ff35190f"
+    "url": "downloads/0.9.12/app-0.9.12.zip",
+    "sha256": "5a58b0010a553734bc712c8ccc8ed7773cbcc02bf678d1ed899e5f804c6e46c9",
+    "size": 3053582,
+    "sig": "036cf4dde55bc34b169f601822870443e87389b7c31035532ec98a6fc1a2fc1e899a7a7309d3f526adfe7618cc5d6387a5b650fef74007f6ec105309b257be09"
    },
    "full": {
-    "url": "downloads/0.9.11/NPG-Log-Analyzer-0.9.11.zip",
-    "sha256": "30fc5cd4b2de94e4535cae7b94db713e76f78f08e85abe2800ea204ce2b6faf1",
-    "size": 16489087
+    "url": "downloads/0.9.12/NPG-Log-Analyzer-0.9.12.zip",
+    "sha256": "6b78eb65738fe4329266f6180b4249c495b78e684dcc3fe1b734ab757fda5adf",
+    "size": 16495646
    }
   }
  },
  "addon": {
   "version": "2.10",
-  "url": "downloads/0.9.11/NPG_LiveBridge.dll",
+  "url": "downloads/0.9.12/NPG_LiveBridge.dll",
   "sha256": "38ec9a4745f9711f0c267e135d350f1335765b0c21a546450e53eab19b979c9a",
   "size": 1290752
  },
  "history": [
+  {
+   "version": "0.9.12",
+   "label": "0.9.12 Beta",
+   "date": "2026-12-01",
+   "channel": "beta",
+   "notes": [
+    "Sicherheit: GW2-API-Keys, KI-Key, Discord-Webhook und dps.report-Token werden jetzt verschlüsselt gespeichert (Windows-Kontoschutz)",
+    "Einstellungen werden sicherer gespeichert – bei einem Absturz gehen sie nicht mehr verloren, eine beschädigte Datei wird aufgehoben",
+    "Lokaler Programm-Server besser gegen fremde Webseiten geschützt",
+    "PDF-Druck läuft jetzt in der Edge-Sandbox",
+    "Schutz vor übergroßen oder kaputten Logs"
+   ],
+   "notes_en": [
+    "Security: GW2 API keys, AI key, Discord webhook and dps.report token are now stored encrypted (Windows account protection)",
+    "Settings are saved more safely – a crash no longer loses them, a damaged file is kept aside",
+    "Local program server better protected against other websites",
+    "PDF printing now runs in the Edge sandbox",
+    "Protection against oversized or broken logs"
+   ]
+  },
   {
    "version": "0.9.11",
    "label": "0.9.11 Beta",
@@ -280,5 +300,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T18:56:33"
+ "updated": "2026-12-01T19:47:56"
 }
