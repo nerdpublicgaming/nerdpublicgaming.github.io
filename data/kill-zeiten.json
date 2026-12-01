@@ -11,7 +11,54 @@
    "best_ms": 198460,
    "day": "2026-11-27",
    "kills": 1,
-   "guide": "raids/wing-1-spirit-vale.html"
+   "guide": "raids/wing-1-spirit-vale.html",
+   "team": [
+    {
+     "name": "Wächter Des Lichts",
+     "prof": "Firebrand",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Murph Manifested",
+     "prof": "Luminary",
+     "role": "Heal-Alac"
+    },
+    {
+     "name": "Myrór",
+     "prof": "Berserker",
+     "role": "Quick-DPS"
+    },
+    {
+     "name": "Sandmans Awakening",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "Aurora Düsentrieb",
+     "prof": "Mechanist",
+     "role": "DPS"
+    },
+    {
+     "name": "Bintou I",
+     "prof": "Virtuoso",
+     "role": "DPS"
+    },
+    {
+     "name": "Laessig",
+     "prof": "Dragonhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Scylla Althea",
+     "prof": "Willbender",
+     "role": "DPS"
+    },
+    {
+     "name": "Tron Holosmith",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "raid",
@@ -21,7 +68,59 @@
    "best_ms": 320388,
    "day": "2026-11-27",
    "kills": 1,
-   "guide": "raids/wing-1-spirit-vale.html"
+   "guide": "raids/wing-1-spirit-vale.html",
+   "team": [
+    {
+     "name": "Wächter Des Lichts",
+     "prof": "Firebrand",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Murph Manifested",
+     "prof": "Luminary",
+     "role": "Heal-Alac"
+    },
+    {
+     "name": "Myrór",
+     "prof": "Berserker",
+     "role": "Quick-DPS"
+    },
+    {
+     "name": "Sandmans Awakening",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "Aurora Düsentrieb",
+     "prof": "Mechanist",
+     "role": "DPS"
+    },
+    {
+     "name": "Bintou I",
+     "prof": "Virtuoso",
+     "role": "DPS"
+    },
+    {
+     "name": "Laessig",
+     "prof": "Dragonhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Mutis The Great",
+     "prof": "Dragonhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Sâlirt",
+     "prof": "Paragon",
+     "role": "DPS"
+    },
+    {
+     "name": "Vasectomy Of Lies",
+     "prof": "Reaper",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "strike",
@@ -31,7 +130,59 @@
    "best_ms": 362830,
    "day": "2026-12-01",
    "kills": 1,
-   "guide": "strikes/xunlai-jade-junkyard.html"
+   "guide": "strikes/xunlai-jade-junkyard.html",
+   "team": [
+    {
+     "name": "Elusive Lynx",
+     "prof": "Ritualist",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Alcina Rustsprocket",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Antielite",
+     "prof": "Paragon",
+     "role": "DPS"
+    },
+    {
+     "name": "Eepy Autoattacker",
+     "prof": "Mechanist",
+     "role": "DPS"
+    },
+    {
+     "name": "Einaric",
+     "prof": "Mirage",
+     "role": "DPS"
+    },
+    {
+     "name": "Grenth N Wonderland",
+     "prof": "Chronomancer",
+     "role": "DPS"
+    },
+    {
+     "name": "Jyttefine",
+     "prof": "Berserker",
+     "role": "DPS"
+    },
+    {
+     "name": "Manamia Yun",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Yüzellibes Polis",
+     "prof": "Antiquary",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "strike",
@@ -41,7 +192,59 @@
    "best_ms": 287976,
    "day": "2026-12-01",
    "kills": 1,
-   "guide": "strikes/cosmic-observatory.html"
+   "guide": "strikes/cosmic-observatory.html",
+   "team": [
+    {
+     "name": "Alizéphyr",
+     "prof": "Tempest",
+     "role": "Heal-Alac"
+    },
+    {
+     "name": "Ryaan Necro",
+     "prof": "Harbinger",
+     "role": "Quick-DPS"
+    },
+    {
+     "name": "Artanael",
+     "prof": "Tempest",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "Corpse Therapíst",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Lenny Lejon",
+     "prof": "Dragonhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Nayshwen",
+     "prof": "Untamed",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "The Dark Kain",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Yuu Kurokami",
+     "prof": "Ritualist",
+     "role": "DPS"
+    },
+    {
+     "name": "Yüzellibes Polis",
+     "prof": "Antiquary",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -51,7 +254,34 @@
    "best_ms": 66056,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/nightmare.html"
+   "guide": "fraktale/nightmare.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -61,7 +291,34 @@
    "best_ms": 73934,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/nightmare.html"
+   "guide": "fraktale/nightmare.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -71,7 +328,34 @@
    "best_ms": 175186,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/nightmare.html"
+   "guide": "fraktale/nightmare.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Ritualist",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -81,7 +365,34 @@
    "best_ms": 156507,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/shattered-observatory.html"
+   "guide": "fraktale/shattered-observatory.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Reaper",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -91,7 +402,34 @@
    "best_ms": 172056,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/shattered-observatory.html"
+   "guide": "fraktale/shattered-observatory.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Ritualist",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -101,7 +439,34 @@
    "best_ms": 174250,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/shattered-observatory.html"
+   "guide": "fraktale/shattered-observatory.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Ritualist",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -111,7 +476,34 @@
    "best_ms": 413580,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/sunqua-peak.html"
+   "guide": "fraktale/sunqua-peak.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Harbinger",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Harbinger",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -121,7 +513,34 @@
    "best_ms": 238126,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/silent-surf.html"
+   "guide": "fraktale/silent-surf.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Harbinger",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Harbinger",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -131,7 +550,34 @@
    "best_ms": 334616,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/lonely-tower.html"
+   "guide": "fraktale/lonely-tower.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Willbender",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Amalgam",
+     "role": "DPS"
+    }
+   ]
   },
   {
    "cat": "fractal",
@@ -141,7 +587,34 @@
    "best_ms": 122014,
    "day": "2026-11-30",
    "kills": 1,
-   "guide": "fraktale/kinfall.html"
+   "guide": "fraktale/kinfall.html",
+   "team": [
+    {
+     "name": "Dip In Dip Out",
+     "prof": "Troubadour",
+     "role": "Heal-Quick"
+    },
+    {
+     "name": "Arwen Banks",
+     "prof": "Chronomancer",
+     "role": "Alac-DPS"
+    },
+    {
+     "name": "I Dívinity",
+     "prof": "Harbinger",
+     "role": "DPS"
+    },
+    {
+     "name": "Kazaharr",
+     "prof": "Amalgam",
+     "role": "DPS"
+    },
+    {
+     "name": "Npg Ingi",
+     "prof": "Harbinger",
+     "role": "DPS"
+    }
+   ]
   }
  ]
 }

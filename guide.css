@@ -239,3 +239,13 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .kz-time{text-align:right;font:700 22px/1.15 var(--head);color:var(--red2);white-space:nowrap}
 .kz-time small{font:400 12px var(--body)}
 .kz-cm{display:inline-block;padding:0 6px;border:1px solid var(--red2);color:var(--red2);font-size:11px;font-weight:700;vertical-align:2px}
+.kz-t tr.kz-team td{border-top:0;padding:0 0 10px}
+.kz-team summary{cursor:pointer;font-size:13px;color:var(--brown2);list-style:none}
+.kz-team summary::-webkit-details-marker{display:none}
+.kz-team summary::before{content:"▸ ";color:var(--red2)}
+.kz-team details[open] summary::before{content:"▾ "}
+.kz-team ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:3px}
+.kz-team li{display:flex;align-items:baseline;gap:6px;font-size:14px;flex-wrap:wrap}
+.kz-prof{color:var(--brown2);font-size:13px}
+.kz-role{margin-left:auto;padding:0 6px;font-size:11px;font-weight:700;border:1px solid currentColor;white-space:nowrap}
+.kz-r-t{color:#7e140f}.kz-r-h{color:#2f6b2f}.kz-r-b{color:#1e4f8a}.kz-r-d{color:var(--brown2)}

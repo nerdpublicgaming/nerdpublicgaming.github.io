@@ -411,6 +411,9 @@ KILL_JS = r"""
   try { const r = await fetch("data/kill-zeiten.json", { cache: "no-cache" }); if (!r.ok) throw 0; d = await r.json(); }
   catch { box.innerHTML = '<p class="empty-cat parchment">Noch keine Kill-Zeiten veröffentlicht – die kommen nach dem nächsten Raid-Abend.</p>'; return; }
   document.getElementById("kz-stand").textContent = "Stand: " + day(d.updated) + " · " + d.bosses.length + " Bosse";
+  const RC = { "Tank": "t", "Heal-Quick": "h", "Heal-Alac": "h", "Quick-DPS": "b", "Alac-DPS": "b", "DPS": "d" };
+  const team = (b) => (b.team || []).length ? `<tr class="kz-team"><td colspan="2"><details><summary>Aufstellung beim Bestzeit-Kill (${b.team.length})</summary><ul>${b.team.map((m) =>
+    `<li><b>${esc(m.name)}</b> <span class="kz-prof">${esc(m.prof)}</span> <span class="kz-role kz-r-${RC[m.role] || "d"}">${esc(m.role)}</span></li>`).join("")}</ul></details></td></tr>` : "";
   const CATS = [["raid", "Raids"], ["strike", "Strikes"], ["fractal", "Fraktal-CMs"]];
   let html = "", tabs = "";
   for (const [c, name] of CATS) {
@@ -422,7 +425,7 @@ KILL_JS = r"""
     html += `<section class="band kz-sec" id="kz-${c}"><div class="sec-head"><h2 class="brush">${name}</h2></div><div class="kz-grid">` + groups.map((g) => `
       <div class="kz-card parchment"><div class="kz-h"><h3>${esc(g.name || name)}</h3>${g.guide ? `<a class="open" href="${esc(g.guide)}">Guide →</a>` : ""}</div>
       <table class="kz-t">${g.bs.map((b) => `<tr><td><b>${esc(b.title)}</b>${b.mode === "CM" ? ' <span class="kz-cm">CM</span>' : b.mode === "LCM" ? ' <span class="kz-cm">LCM</span>' : ""}<br><small>${b.kills} Kill${b.kills === 1 ? "" : "s"}</small></td>
-        <td class="kz-time">${fmt(b.best_ms)}<br><small>${day(b.day)}</small></td></tr>`).join("")}</table></div>`).join("") + `</div></section>`;
+        <td class="kz-time">${fmt(b.best_ms)}<br><small>${day(b.day)}</small></td></tr>${team(b)}`).join("")}</table></div>`).join("") + `</div></section>`;
   }
   document.getElementById("kz-tabs").innerHTML = tabs;
   box.innerHTML = html;
@@ -436,7 +439,7 @@ def killtimes():
   <div class="g-hero-in">
     <p class="kick">Guild Wars 2 · Unsere Gruppe</p>
     <h1>Unsere Kill-Zeiten</h1>
-    <p class="sub">Die Bestzeiten unserer Gruppe pro Boss – Raids, Strikes und Fraktal-CMs. Gemessen mit arcdps und ausgewertet mit dem <a href="log-analyzer/index.html">NPG Log Analyzer</a>.</p>
+    <p class="sub">Die Bestzeiten unserer Gruppe pro Boss – Raids, Strikes und Fraktal-CMs, jeweils mit der Aufstellung beim schnellsten Kill. Gemessen mit arcdps und ausgewertet mit dem <a href="log-analyzer/index.html">NPG Log Analyzer</a>.</p>
     <p class="kz-stand" id="kz-stand"></p>
   </div>
 </section>
