@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "updated": "2026-12-01",
+ "source": "NPG Log Analyzer",
+ "bosses": [
+  {
+   "cat": "raid",
+   "group": "W1 Spirit Vale",
+   "title": "Tal-Wächter",
+   "mode": "NM",
+   "best_ms": 198460,
+   "day": "2026-11-27",
+   "kills": 1,
+   "guide": "raids/wing-1-spirit-vale.html"
+  },
+  {
+   "cat": "raid",
+   "group": "W1 Spirit Vale",
+   "title": "Sabetha die Saboteurin",
+   "mode": "NM",
+   "best_ms": 320388,
+   "day": "2026-11-27",
+   "kills": 1,
+   "guide": "raids/wing-1-spirit-vale.html"
+  },
+  {
+   "cat": "strike",
+   "group": "Xunlai Jade Junkyard",
+   "title": "Ankka",
+   "mode": "NM",
+   "best_ms": 362830,
+   "day": "2026-12-01",
+   "kills": 1,
+   "guide": "strikes/xunlai-jade-junkyard.html"
+  },
+  {
+   "cat": "strike",
+   "group": "Cosmic Observatory",
+   "title": "Dagda",
+   "mode": "NM",
+   "best_ms": 287976,
+   "day": "2026-12-01",
+   "kills": 1,
+   "guide": "strikes/cosmic-observatory.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Nightmare",
+   "title": "MAMA",
+   "mode": "CM",
+   "best_ms": 66056,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/nightmare.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Nightmare",
+   "title": "Siax the Corrupted",
+   "mode": "CM",
+   "best_ms": 73934,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/nightmare.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Nightmare",
+   "title": "Ensolyss of the Endless Torment",
+   "mode": "CM",
+   "best_ms": 175186,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/nightmare.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Shattered Observatory",
+   "title": "Skorvald",
+   "mode": "CM",
+   "best_ms": 156507,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/shattered-observatory.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Shattered Observatory",
+   "title": "Artsariiv",
+   "mode": "CM",
+   "best_ms": 172056,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/shattered-observatory.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Shattered Observatory",
+   "title": "Arkk",
+   "mode": "CM",
+   "best_ms": 174250,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/shattered-observatory.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Sunqua Peak",
+   "title": "Elemental Ai, Keeper of the Peak",
+   "mode": "CM",
+   "best_ms": 413580,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/sunqua-peak.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Silent Surf",
+   "title": "Kanaxai, Scythe of House Aurkus",
+   "mode": "CM",
+   "best_ms": 238126,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/silent-surf.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Lonely Tower",
+   "title": "Eparch 1",
+   "mode": "CM",
+   "best_ms": 334616,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/lonely-tower.html"
+  },
+  {
+   "cat": "fractal",
+   "group": "Kinfall",
+   "title": "Legendary Whispering Shadow",
+   "mode": "CM",
+   "best_ms": 122014,
+   "day": "2026-11-30",
+   "kills": 1,
+   "guide": "fraktale/kinfall.html"
+  }
+ ]
+}
