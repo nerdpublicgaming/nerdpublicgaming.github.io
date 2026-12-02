@@ -1,50 +1,72 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.0",
-   "label": "0.11.0 Beta",
+   "version": "0.11.1",
+   "label": "0.11.1 Beta",
    "date": "2026-12-02",
    "notes": [
-    "Neu: Lost Ark – Auswertung pro Abend aus LOA Logs: Gate-Karten mit allen Versuchen, Bestzeit und „erster Clear“, Rollen-Check pro Party, Boss-HP-Zeitleiste mit Toden, „Was hat Zeit gekostet?“ und Vergleich mit dem Median von lostark.bible (rDPS, DPS, nDPS oder uDPS)",
-    "Neu: Unsere Static (Lost Ark) – Vorschlag aus den Logs, Roster-Abruf, Umschalter „Alle | Static“",
-    "Neu: Spieler & Abzeichen – Steckbrief pro Person, Abzeichen, persönliche Ziele und „Heute verdient“",
-    "Neu: Raids – Wochen-Clears, Clear-Quote, bester Wipe, „Wann sterben wir?“; Wochenbericht mit PDF und Discord-Text, Wochenreset einstellbar",
-    "Neu: Vergleich mit den Besten – Ausrüstung, Gems, Runen, Gravuren, Ark Passive und Ark Grid mit Bildern und Tooltips, Skill-Timeline (zoombar), Opener und „Was vor dem Tod passiert ist“; Umschalter „Vergleich | Nur meins“",
-    "Neu: Vorbereitung für Lost Ark – Gates der Woche wählen, Aufstellung und Partys (ein Support pro Party), Discord-Text",
-    "Neu: Lost-Ark-Bestzeiten für die Homepage exportieren (Einstellungen → Teilen oder Raids)",
-    "Hinweis: Lost Ark ist noch eine Vorschau. Skill-, Item- und Klassennamen samt Icons kommen aus deiner eigenen LOA-Logs-Installation"
+    "Neu: Die Einrichtung fragt zuerst „Was spielst du?“ (Guild Wars 2, Lost Ark oder beides) und führt dann durch die passenden Schritte – mit eigenem Lost-Ark-Teil: LOA Logs finden und prüfen, Region, Item-Level-Spanne und Wochenreset",
+    "Neu: Einstellungen nach Spiel getrennt – es stehen nur die Einstellungen des oben gewählten Spiels und die gemeinsamen da",
+    "Neu: „Spiele in der Seitenleiste“ (Einstellungen → Grundlagen) – auf Wunsch nur Guild Wars 2 oder nur Lost Ark anzeigen",
+    "Lost Ark: Klassen-Icons bei Spielern, Gates, Raids, Wochenbericht, Vorbereitung und Vergleich",
+    "Lost Ark: englische Übersetzung vervollständigt",
+    "Lost Ark: doppelte Karte „Supports pro Party“ entfernt – alles steht im Rollen-Check",
+    "Lost Ark: Mindest-Item-Level als „iLvl 1730+“, die Spielerliste schneidet „Static“ nicht mehr ab"
    ],
    "notes_en": [
-    "New: Lost Ark – evening analysis from LOA Logs: gate cards with every attempt, best time and “first clear”, role check per party, boss HP timeline with deaths, “What cost time?” and comparison with the lostark.bible median (rDPS, DPS, nDPS or uDPS)",
-    "New: our static (Lost Ark) – suggested from your logs, roster lookup, “All | Static” switch",
-    "New: players & badges – profile per person, badges, personal goals and “Earned today”",
-    "New: raids – weekly clears, clear rate, best wipe, “When do we die?”; weekly report with PDF and Discord text, weekly reset adjustable",
-    "New: compare with the best – gear, gems, runes, engravings, Ark Passive and Ark Grid with images and tooltips, skill timeline (zoomable), opener and “What happened before the death”; “Compare | Only mine” switch",
-    "New: Lost Ark preparation – pick this week's gates, lineup and parties (one support per party), Discord text",
-    "New: export Lost Ark best times for the homepage (Settings → Sharing or Raids)",
-    "Note: Lost Ark is still a preview. Skill, item and class names and icons come from your own LOA Logs installation"
+    "New: setup first asks “What do you play?” (Guild Wars 2, Lost Ark or both) and then walks you through the matching steps – including a Lost Ark part: find and check LOA Logs, region, item level range and weekly reset",
+    "New: settings split by game – only the settings of the game selected at the top plus the shared ones are shown",
+    "New: “Games in the sidebar” (Settings → Basics) – show only Guild Wars 2 or only Lost Ark if you like",
+    "Lost Ark: class icons for players, gates, raids, weekly report, preparation and comparison",
+    "Lost Ark: English translation completed",
+    "Lost Ark: removed the duplicate “Supports per party” card – everything is in the role check",
+    "Lost Ark: minimum item level shown as “iLvl 1730+”, the player list no longer cuts off “Static”"
    ],
    "runtime": 2,
    "app": {
-    "url": "downloads/0.11.0/app-0.11.0.zip",
-    "sha256": "4ac6d48f413717e06016c0321006a07c7a83d7f1b68de085c9ee61690bff5bd3",
-    "size": 3314443,
-    "sig": "2ba67c7fe4e0d1b033ddc38105b08ff29ca80b86270af9e912591c868593a1a69b69787ecf7ea534545396c9c53d329fe653eed09ba3435b56dab34439062a0f"
+    "url": "downloads/0.11.1/app-0.11.1.zip",
+    "sha256": "1c98251404af966d3392294ac15b48c196f4cb7a79bf910d34013dfd098eb7bc",
+    "size": 3326015,
+    "sig": "cd53aac8fedeb7a0b8aac1795a5b02326dd835e9f68928edaa8bdb45a1233b4f5e0e20dd4114b020260393ec401483846f44317e3b41742ff40570f44d623408"
    },
    "full": {
-    "url": "downloads/0.11.0/NPG-Log-Analyzer-0.11.0.zip",
-    "sha256": "1a2056bbdb2f735295f2fe4c4d1f91bcb05c7dc30d0fc049bb4bc1464adba01a",
-    "size": 18028902
+    "url": "downloads/0.11.1/NPG-Log-Analyzer-0.11.1.zip",
+    "sha256": "708425aef72728c04de33c18b51348d7750e4b9fc64c9712eb3dda2efe47369a",
+    "size": 18040474
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.0/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.1/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.1",
+   "label": "0.11.1 Beta",
+   "date": "2026-12-02",
+   "channel": "beta",
+   "notes": [
+    "Neu: Die Einrichtung fragt zuerst „Was spielst du?“ (Guild Wars 2, Lost Ark oder beides) und führt dann durch die passenden Schritte – mit eigenem Lost-Ark-Teil: LOA Logs finden und prüfen, Region, Item-Level-Spanne und Wochenreset",
+    "Neu: Einstellungen nach Spiel getrennt – es stehen nur die Einstellungen des oben gewählten Spiels und die gemeinsamen da",
+    "Neu: „Spiele in der Seitenleiste“ (Einstellungen → Grundlagen) – auf Wunsch nur Guild Wars 2 oder nur Lost Ark anzeigen",
+    "Lost Ark: Klassen-Icons bei Spielern, Gates, Raids, Wochenbericht, Vorbereitung und Vergleich",
+    "Lost Ark: englische Übersetzung vervollständigt",
+    "Lost Ark: doppelte Karte „Supports pro Party“ entfernt – alles steht im Rollen-Check",
+    "Lost Ark: Mindest-Item-Level als „iLvl 1730+“, die Spielerliste schneidet „Static“ nicht mehr ab"
+   ],
+   "notes_en": [
+    "New: setup first asks “What do you play?” (Guild Wars 2, Lost Ark or both) and then walks you through the matching steps – including a Lost Ark part: find and check LOA Logs, region, item level range and weekly reset",
+    "New: settings split by game – only the settings of the game selected at the top plus the shared ones are shown",
+    "New: “Games in the sidebar” (Settings → Basics) – show only Guild Wars 2 or only Lost Ark if you like",
+    "Lost Ark: class icons for players, gates, raids, weekly report, preparation and comparison",
+    "Lost Ark: English translation completed",
+    "Lost Ark: removed the duplicate “Supports per party” card – everything is in the role check",
+    "Lost Ark: minimum item level shown as “iLvl 1730+”, the player list no longer cuts off “Static”"
+   ]
+  },
   {
    "version": "0.11.0",
    "label": "0.11.0 Beta",
@@ -398,5 +420,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T20:38:48"
+ "updated": "2026-12-02T21:50:07"
 }
