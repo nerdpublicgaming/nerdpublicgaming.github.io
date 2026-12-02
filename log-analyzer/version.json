@@ -1,54 +1,76 @@
 {
  "channels": {
   "beta": {
-   "version": "0.10.2",
-   "label": "0.10.2 Beta",
-   "date": "2026-12-01",
+   "version": "0.11.0",
+   "label": "0.11.0 Beta",
+   "date": "2026-12-02",
    "notes": [
-    "Neu: Vorbereitung vor dem Raid – offene Bosse der Woche zum Anklicken (Plan für heute), wer ist dabei und welche Rolle heute, Rollen-Check mit Vorschlägen, Aufgaben pro Boss (Pilze, Kanonen, Kiter, Split …) und ein Discord-Text, der sich bei jedem Klick anpasst",
-    "Neu: Unsere Static (Einstellungen → Gruppe) – Mitglieder, Stamm/Ersatz und welche Rollen jemand spielen kann",
-    "Neu: Umschalter „Alle | Stamm“ in allen Bereichen – zeigt nur Kämpfe mit mindestens 6 Leuten aus eurer Static (Fraktale: 3)",
-    "Neu: Fraktal-CMs – Übersicht pro CM-Boss mit Bestzeit, Runs pro Abend mit Gesamtzeit, Fünfer-Gruppe mit Fraktal-Rollen und Links zu den CM-Guides",
-    "Neu: Kill-Zeiten für die Homepage – Bestzeiten mit Aufstellung (Charakter, Klasse, Rolle) als Datei für die eigene Seite exportieren",
-    "Neu: Wipe-Zeitleiste – wer ist wann gestorben und was ist davor passiert (Link „Zeitleiste“ bei jedem Wipe)",
-    "Neu: Fortschritt pro Boss – früher gegen jetzt, Gruppen-DPS pro Abend und Phasen im Vergleich",
-    "Neu: Windows-Meldung bei neuem Log (Einstellungen → Grundlagen, Standard aus) – Klick wertet den Abend aus",
-    "Neu: OBS-Overlay kann sich nach jedem Versuch nur kurz einblenden (Anzeigedauer in den Einstellungen)",
-    "Live-Meter und Addon 2.11: Läuft ein arcdps-Log, endet der Kampf erst mit dem Log – kein Neustart mehr, wenn der Boss wegläuft (z. B. Ankka) oder alle down sind"
+    "Neu: Lost Ark – Auswertung pro Abend aus LOA Logs: Gate-Karten mit allen Versuchen, Bestzeit und „erster Clear“, Rollen-Check pro Party, Boss-HP-Zeitleiste mit Toden, „Was hat Zeit gekostet?“ und Vergleich mit dem Median von lostark.bible (rDPS, DPS, nDPS oder uDPS)",
+    "Neu: Unsere Static (Lost Ark) – Vorschlag aus den Logs, Roster-Abruf, Umschalter „Alle | Static“",
+    "Neu: Spieler & Abzeichen – Steckbrief pro Person, Abzeichen, persönliche Ziele und „Heute verdient“",
+    "Neu: Raids – Wochen-Clears, Clear-Quote, bester Wipe, „Wann sterben wir?“; Wochenbericht mit PDF und Discord-Text, Wochenreset einstellbar",
+    "Neu: Vergleich mit den Besten – Ausrüstung, Gems, Runen, Gravuren, Ark Passive und Ark Grid mit Bildern und Tooltips, Skill-Timeline (zoombar), Opener und „Was vor dem Tod passiert ist“; Umschalter „Vergleich | Nur meins“",
+    "Neu: Vorbereitung für Lost Ark – Gates der Woche wählen, Aufstellung und Partys (ein Support pro Party), Discord-Text",
+    "Neu: Lost-Ark-Bestzeiten für die Homepage exportieren (Einstellungen → Teilen oder Raids)",
+    "Hinweis: Lost Ark ist noch eine Vorschau. Skill-, Item- und Klassennamen samt Icons kommen aus deiner eigenen LOA-Logs-Installation"
    ],
    "notes_en": [
-    "New: raid preparation – click this week's open bosses to plan tonight, who is in and which role today, role check with suggestions, tasks per boss (mushrooms, cannons, kiters, split …) and a Discord text that updates with every click",
-    "New: our static (Settings → Group) – members, core/backup and which roles someone can play",
-    "New: “All | Static” switch in every section – shows only fights with at least 6 people from your static (fractals: 3)",
-    "New: fractal CMs – overview per CM boss with best time, runs per evening with total time, five-player group with fractal roles and links to the CM guides",
-    "New: kill times for the homepage – export best times with lineup (character, class, role) as a file for your own site",
-    "New: wipe timeline – who died when and what happened before (“Timeline” link on every wipe)",
-    "New: progress per boss – before vs. now, group DPS per evening and phases compared",
-    "New: Windows notification for new logs (Settings → Basics, off by default) – click analyses the evening",
-    "New: the OBS overlay can show up only briefly after each attempt (display time in the settings)",
-    "Live meter and add-on 2.11: while an arcdps log is running, the fight only ends with the log – no restart when the boss runs away (e.g. Ankka) or everyone is down"
+    "New: Lost Ark – evening analysis from LOA Logs: gate cards with every attempt, best time and “first clear”, role check per party, boss HP timeline with deaths, “What cost time?” and comparison with the lostark.bible median (rDPS, DPS, nDPS or uDPS)",
+    "New: our static (Lost Ark) – suggested from your logs, roster lookup, “All | Static” switch",
+    "New: players & badges – profile per person, badges, personal goals and “Earned today”",
+    "New: raids – weekly clears, clear rate, best wipe, “When do we die?”; weekly report with PDF and Discord text, weekly reset adjustable",
+    "New: compare with the best – gear, gems, runes, engravings, Ark Passive and Ark Grid with images and tooltips, skill timeline (zoomable), opener and “What happened before the death”; “Compare | Only mine” switch",
+    "New: Lost Ark preparation – pick this week's gates, lineup and parties (one support per party), Discord text",
+    "New: export Lost Ark best times for the homepage (Settings → Sharing or Raids)",
+    "Note: Lost Ark is still a preview. Skill, item and class names and icons come from your own LOA Logs installation"
    ],
    "runtime": 2,
    "app": {
-    "url": "downloads/0.10.2/app-0.10.2.zip",
-    "sha256": "f830b0171fd33d9c4478c18d6c1a66733abdfebb81e712a5b547cb97ee7bc77d",
+    "url": "downloads/0.11.0/app-0.11.0.zip",
+    "sha256": "4ac6d48f413717e06016c0321006a07c7a83d7f1b68de085c9ee61690bff5bd3",
     "size": 3314443,
-    "sig": "21a9c285374784cd300ead26079d49e65656653b1c6b97917925d224218e95c026560c7e9d034c929b878c4c6b99718a563a8776bd44be10fefb64450de16b01"
+    "sig": "2ba67c7fe4e0d1b033ddc38105b08ff29ca80b86270af9e912591c868593a1a69b69787ecf7ea534545396c9c53d329fe653eed09ba3435b56dab34439062a0f"
    },
    "full": {
-    "url": "downloads/0.10.2/NPG-Log-Analyzer-0.10.2.zip",
-    "sha256": "643b01cff61bc82bf04fd9fd7bb988a1e28537f6f16fe89626aa1ea6fc424385",
+    "url": "downloads/0.11.0/NPG-Log-Analyzer-0.11.0.zip",
+    "sha256": "1a2056bbdb2f735295f2fe4c4d1f91bcb05c7dc30d0fc049bb4bc1464adba01a",
     "size": 18028902
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.10.2/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.0/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.0",
+   "label": "0.11.0 Beta",
+   "date": "2026-12-02",
+   "channel": "beta",
+   "notes": [
+    "Neu: Lost Ark – Auswertung pro Abend aus LOA Logs: Gate-Karten mit allen Versuchen, Bestzeit und „erster Clear“, Rollen-Check pro Party, Boss-HP-Zeitleiste mit Toden, „Was hat Zeit gekostet?“ und Vergleich mit dem Median von lostark.bible (rDPS, DPS, nDPS oder uDPS)",
+    "Neu: Unsere Static (Lost Ark) – Vorschlag aus den Logs, Roster-Abruf, Umschalter „Alle | Static“",
+    "Neu: Spieler & Abzeichen – Steckbrief pro Person, Abzeichen, persönliche Ziele und „Heute verdient“",
+    "Neu: Raids – Wochen-Clears, Clear-Quote, bester Wipe, „Wann sterben wir?“; Wochenbericht mit PDF und Discord-Text, Wochenreset einstellbar",
+    "Neu: Vergleich mit den Besten – Ausrüstung, Gems, Runen, Gravuren, Ark Passive und Ark Grid mit Bildern und Tooltips, Skill-Timeline (zoombar), Opener und „Was vor dem Tod passiert ist“; Umschalter „Vergleich | Nur meins“",
+    "Neu: Vorbereitung für Lost Ark – Gates der Woche wählen, Aufstellung und Partys (ein Support pro Party), Discord-Text",
+    "Neu: Lost-Ark-Bestzeiten für die Homepage exportieren (Einstellungen → Teilen oder Raids)",
+    "Hinweis: Lost Ark ist noch eine Vorschau. Skill-, Item- und Klassennamen samt Icons kommen aus deiner eigenen LOA-Logs-Installation"
+   ],
+   "notes_en": [
+    "New: Lost Ark – evening analysis from LOA Logs: gate cards with every attempt, best time and “first clear”, role check per party, boss HP timeline with deaths, “What cost time?” and comparison with the lostark.bible median (rDPS, DPS, nDPS or uDPS)",
+    "New: our static (Lost Ark) – suggested from your logs, roster lookup, “All | Static” switch",
+    "New: players & badges – profile per person, badges, personal goals and “Earned today”",
+    "New: raids – weekly clears, clear rate, best wipe, “When do we die?”; weekly report with PDF and Discord text, weekly reset adjustable",
+    "New: compare with the best – gear, gems, runes, engravings, Ark Passive and Ark Grid with images and tooltips, skill timeline (zoomable), opener and “What happened before the death”; “Compare | Only mine” switch",
+    "New: Lost Ark preparation – pick this week's gates, lineup and parties (one support per party), Discord text",
+    "New: export Lost Ark best times for the homepage (Settings → Sharing or Raids)",
+    "Note: Lost Ark is still a preview. Skill, item and class names and icons come from your own LOA Logs installation"
+   ]
+  },
   {
    "version": "0.10.2",
    "label": "0.10.2 Beta",
@@ -376,5 +398,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T20:33:34"
+ "updated": "2026-12-02T20:38:48"
 }
