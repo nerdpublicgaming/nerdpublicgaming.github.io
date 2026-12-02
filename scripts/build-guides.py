@@ -5,7 +5,8 @@ Aufruf (im Hauptordner der Seite):  python scripts/build-guides.py
 Texte ändern: in content/fraktale/<name>.json bearbeiten und das Skript neu starten.
 Neuen Guide einer Kategorie zuordnen: Namen unten in CATS eintragen.
 Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, datenschutz.html, insta.html, sc-logs/index.html
-und log-analyzer/index.html und erzeugt kill-zeiten.html (liest data/kill-zeiten.json – die schreibt der NPG Log Analyzer).
+und log-analyzer/index.html und erzeugt kill-zeiten.html (liest data/kill-zeiten.json – die schreibt der NPG Log Analyzer)
+sowie loa-kill-zeiten.html für Lost Ark (liest data/loa-kill-zeiten.json, ebenfalls vom NPG Log Analyzer).
 """
 import json, html, os, re
 
@@ -74,11 +75,18 @@ def header(prefix, active=""):
     <a href="{prefix}index.html#videos">Videos</a>
     <a href="{prefix}index.html#clips">Clips</a>
     <div class="dd">
-      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenu">GW2 Guides <span aria-hidden="true">▾</span></button>
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenu">Guild Wars 2 <span aria-hidden="true">▾</span></button>
       <div class="dd-menu" id="ddMenu">
-        <a class="dd-all" href="{prefix}guides/index.html">Alle GW2-Guides</a>
+        <a class="dd-all" href="{prefix}guides/index.html"{cur if active == "gw2-guides" else ""}>Guides</a>
         <a class="dd-all" href="{prefix}kill-zeiten.html"{cur if active == "kill-zeiten" else ""}>Unsere Kill-Zeiten</a>
         <div class="dd-groups">{groups}</div>
+      </div>
+    </div>
+    <div class="dd dd-loa">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenuLoa">Lost Ark <span aria-hidden="true">▾</span></button>
+      <div class="dd-menu" id="ddMenuLoa">
+        <a class="dd-all" href="{prefix}lost-ark/index.html"{cur if active == "loa-guides" else ""}>Lost-Ark-Guides</a>
+        <a class="dd-all" href="{prefix}loa-kill-zeiten.html"{cur if active == "loa-kill-zeiten" else ""}>Unsere Raid-Zeiten</a>
       </div>
     </div>
     <a href="{prefix}log-analyzer/index.html"{cur if active == "log-analyzer" else ""}><span class="nav-long">NPG </span>Log Analyzer</a>
@@ -89,14 +97,17 @@ def header(prefix, active=""):
   </nav>
 </header>'''
 
-def footer(prefix):
+FINE_GW2 = "Guild Wars 2 ist eine Marke von ArenaNet, LLC. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu ArenaNet oder NCSOFT."
+FINE_LOA = "Lost Ark ist eine Marke von Smilegate RPG. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu Smilegate oder Amazon Games."
+
+def footer(prefix, fine=FINE_GW2):
     return f'''<footer class="foot band">
   <p>© <span class="year">2026</span> NerdPublic Gaming · <a href="{prefix}impressum.html">Impressum</a> · <a href="{prefix}datenschutz.html">Datenschutz</a></p>
-  <p class="fine">Guild Wars 2 ist eine Marke von ArenaNet, LLC. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu ArenaNet oder NCSOFT.</p>
+  <p class="fine">{fine}</p>
 </footer>
 <script src="{prefix}nav.js"></script>'''
 
-def page(title, desc, prefix, body, active=""):
+def page(title, desc, prefix, body, active="", fine=FINE_GW2):
     return f'''<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -113,7 +124,7 @@ def page(title, desc, prefix, body, active=""):
 <main>
 {body}
 </main>
-{footer(prefix)}
+{footer(prefix, fine)}
 </body>
 </html>
 '''
@@ -399,7 +410,7 @@ def hub(by_cat):
 <nav class="toc scroll band cat-tabs" aria-label="Kategorien">{tabs}</nav>
 {secs}
 <section class="band">{SRC_NOTE.format(extra=", Snow Crows und Silverhalf")}</section>'''
-    return page("GW2 Guides", "Guild Wars 2 Guides auf Deutsch: Fraktale, Strikes und Raids.", "../", body)
+    return page("GW2 Guides", "Guild Wars 2 Guides auf Deutsch: Fraktale, Strikes und Raids.", "../", body, "gw2-guides")
 
 KILL_JS = r"""
 (async () => {
@@ -448,6 +459,73 @@ def killtimes():
 <script>{KILL_JS}</script>'''
     return page("Unsere Kill-Zeiten", "Bestzeiten der NerdPublic-Gaming-Gruppe in Guild Wars 2: Raids, Strikes und Fraktal-CMs.", "", body, "kill-zeiten")
 
+LOA_KILL_JS = r"""
+(async () => {
+  const box = document.getElementById("kz");
+  const fmt = (ms) => { const s = Math.round(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+  const day = (d) => new Date(d + "T12:00").toLocaleDateString("de-AT", { day: "2-digit", month: "2-digit", year: "numeric" });
+  const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  let d;
+  try { const r = await fetch("data/loa-kill-zeiten.json", { cache: "no-cache" }); if (!r.ok) throw 0; d = await r.json(); }
+  catch { box.innerHTML = '<section class="band"><p class="empty-cat parchment">Noch keine Lost-Ark-Zeiten veröffentlicht – die kommen nach dem nächsten Raid-Abend.</p></section>'; return; }
+  document.getElementById("kz-stand").textContent = "Stand: " + day(d.updated) + " · " + d.gates.length + " Gates";
+  const team = (g) => (g.team || []).length ? `<tr class="kz-team"><td colspan="2"><details><summary>Aufstellung beim Bestzeit-Clear (${g.team.length})</summary><ul>${g.team.map((m) =>
+    `<li><b>${esc(m.name)}</b> <span class="kz-prof">${esc(m.cls)}</span> <span class="kz-role kz-r-${m.role === "Support" ? "h" : "d"}">${esc(m.role)}</span></li>`).join("")}</ul></details></td></tr>` : "";
+  const cats = [];
+  for (const g of d.gates) { if (!cats.includes(g.category)) cats.push(g.category); }
+  let html = "", tabs = "";
+  for (const c of cats) {
+    const gs = d.gates.filter((g) => g.category === c), id = "kz-" + c.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    tabs += `<a href="#${id}">${esc(c)} (${gs.length})</a>`;
+    const groups = [];
+    for (const g of gs) { const k = g.raid + " · " + g.difficulty; let x = groups.find((y) => y.k === k); if (!x) groups.push(x = { k, raid: g.raid, diff: g.difficulty, gs: [] }); x.gs.push(g); }
+    html += `<section class="band kz-sec" id="${id}"><div class="sec-head"><h2 class="brush">${esc(c)}</h2></div><div class="kz-grid">` + groups.map((x) => `
+      <div class="kz-card parchment"><div class="kz-h"><h3>${esc(x.raid)}</h3><span class="kz-cm">${esc(x.diff)}</span></div>
+      <table class="kz-t">${x.gs.map((g) => `<tr><td><b>${esc(g.gate)}</b> · ${esc(g.boss)}<br><small>${g.clears} Clear${g.clears === 1 ? "" : "s"}</small></td>
+        <td class="kz-time">${fmt(g.best_ms)}<br><small>${day(g.day)}</small></td></tr>${team(g)}`).join("")}</table></div>`).join("") + `</div></section>`;
+  }
+  document.getElementById("kz-tabs").innerHTML = tabs;
+  box.innerHTML = html;
+})();
+"""
+
+def loa_killtimes():
+    body = f'''
+<div class="crumbs band"><a href="index.html">Start</a> › <a href="lost-ark/index.html">Lost Ark</a> › <span>Raid-Zeiten</span></div>
+<section class="g-hero band">
+  <div class="g-hero-in">
+    <p class="kick">Lost Ark · Unsere Gruppe</p>
+    <h1>Unsere Raid-Zeiten</h1>
+    <p class="sub">Die Bestzeiten unserer Gruppe pro Gate – jeweils mit der Aufstellung beim schnellsten Clear. Gemessen mit LOA Logs und ausgewertet mit dem <a href="log-analyzer/index.html">NPG Log Analyzer</a>.</p>
+    <p class="kz-stand" id="kz-stand"></p>
+  </div>
+</section>
+<nav class="toc scroll band cat-tabs" aria-label="Kategorien" id="kz-tabs"></nav>
+<div id="kz"><section class="band"><p class="kz-load">Lade Lost-Ark-Zeiten …</p></section></div>
+<script>{LOA_KILL_JS}</script>'''
+    return page("Unsere Raid-Zeiten – Lost Ark", "Bestzeiten der NerdPublic-Gaming-Gruppe in Lost Ark: Raids und Gates mit Aufstellung.", "", body, "loa-kill-zeiten", FINE_LOA)
+
+def loa_hub():
+    """Lost-Ark-Bereich: Guides (folgen) + Verweis auf die Raid-Zeiten."""
+    body = f'''
+<div class="crumbs band"><a href="../index.html">Start</a> › <span>Lost Ark</span></div>
+<section class="g-hero band">
+  <div class="g-hero-in">
+    <p class="kick">Lost Ark</p>
+    <h1>Lost-Ark-Guides</h1>
+    <p class="sub">Guides zu Lost Ark auf Deutsch – die ersten sind in Arbeit. Bis dahin: unsere Bestzeiten pro Raid und Gate.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="sec-head"><h2 class="brush">Guides</h2></div>
+  <p class="cat-intro">Hier erscheinen bald die ersten Lost-Ark-Guides.</p>
+</section>
+<section class="band">
+  <div class="sec-head"><h2 class="brush">Unsere Raid-Zeiten</h2><a class="more" href="../loa-kill-zeiten.html">Zu den Raid-Zeiten →</a></div>
+  <p class="cat-intro">Die Bestzeiten unserer Gruppe pro Gate – mit der Aufstellung beim schnellsten Clear.</p>
+</section>'''
+    return page("Lost-Ark-Guides", "Lost Ark Guides auf Deutsch und die Raid-Bestzeiten der NerdPublic-Gaming-Gruppe.", "../", body, "loa-guides", FINE_LOA)
+
 def redirect(target):
     return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Weitergeleitet</title>
 <meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{target}"></head>
@@ -493,5 +571,8 @@ if __name__ == "__main__":
         for s in ["aetherblade-hideout"]:  # nur Guides, die früher unter Fraktale lagen
             open(os.path.join(ROOT, "fraktale", s + ".html"), "w", encoding="utf-8").write(redirect(f"../{c['key']}/{s}.html"))
     open(os.path.join(ROOT, "kill-zeiten.html"), "w", encoding="utf-8").write(killtimes())
+    open(os.path.join(ROOT, "loa-kill-zeiten.html"), "w", encoding="utf-8").write(loa_killtimes())
+    os.makedirs(os.path.join(ROOT, "lost-ark"), exist_ok=True)
+    open(os.path.join(ROOT, "lost-ark", "index.html"), "w", encoding="utf-8").write(loa_hub())
     sync_headers()
-    print("OK:", ", ".join(f'{c["name"]} {len(by_cat[c["key"]])}' for c in CATS), "+ Übersichten, Kill-Zeiten, Menü aktualisiert")
+    print("OK:", ", ".join(f'{c["name"]} {len(by_cat[c["key"]])}' for c in CATS), "+ Übersichten, Kill-Zeiten (GW2), Lost Ark (Guides + Raid-Zeiten), Menü aktualisiert")

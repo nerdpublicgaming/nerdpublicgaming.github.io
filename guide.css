@@ -249,3 +249,5 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .kz-prof{color:var(--brown2);font-size:13px}
 .kz-role{margin-left:auto;padding:0 6px;font-size:11px;font-weight:700;border:1px solid currentColor;white-space:nowrap}
 .kz-r-t{color:#7e140f}.kz-r-h{color:#2f6b2f}.kz-r-b{color:#1e4f8a}.kz-r-d{color:var(--brown2)}
+/* Lost-Ark-Menü: nur zwei Einträge – schmal */
+@media(min-width:701px){.dd-loa .dd-menu{min-width:240px}}
