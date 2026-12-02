@@ -1,48 +1,52 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.1",
-   "label": "0.11.1 Beta",
+   "version": "0.11.2",
+   "label": "0.11.2 Beta",
    "date": "2026-12-02",
    "notes": [
-    "Neu: Die Einrichtung fragt zuerst „Was spielst du?“ (Guild Wars 2, Lost Ark oder beides) und führt dann durch die passenden Schritte – mit eigenem Lost-Ark-Teil: LOA Logs finden und prüfen, Region, Item-Level-Spanne und Wochenreset",
-    "Neu: Einstellungen nach Spiel getrennt – es stehen nur die Einstellungen des oben gewählten Spiels und die gemeinsamen da",
-    "Neu: „Spiele in der Seitenleiste“ (Einstellungen → Grundlagen) – auf Wunsch nur Guild Wars 2 oder nur Lost Ark anzeigen",
-    "Lost Ark: Klassen-Icons bei Spielern, Gates, Raids, Wochenbericht, Vorbereitung und Vergleich",
-    "Lost Ark: englische Übersetzung vervollständigt",
-    "Lost Ark: doppelte Karte „Supports pro Party“ entfernt – alles steht im Rollen-Check",
-    "Lost Ark: Mindest-Item-Level als „iLvl 1730+“, die Spielerliste schneidet „Static“ nicht mehr ab"
+    "Lost Ark: Jede Gate-Karte zeigt, mit welchem Charakter du dabei warst – Klasse, Spec, DPS oder Support und dein % vom Median; im Gate ist deine Zeile markiert",
+    "Lost Ark: Tagesauswahl schreibt richtig „Kämpfe“"
    ],
    "notes_en": [
-    "New: setup first asks “What do you play?” (Guild Wars 2, Lost Ark or both) and then walks you through the matching steps – including a Lost Ark part: find and check LOA Logs, region, item level range and weekly reset",
-    "New: settings split by game – only the settings of the game selected at the top plus the shared ones are shown",
-    "New: “Games in the sidebar” (Settings → Basics) – show only Guild Wars 2 or only Lost Ark if you like",
-    "Lost Ark: class icons for players, gates, raids, weekly report, preparation and comparison",
-    "Lost Ark: English translation completed",
-    "Lost Ark: removed the duplicate “Supports per party” card – everything is in the role check",
-    "Lost Ark: minimum item level shown as “iLvl 1730+”, the player list no longer cuts off “Static”"
+    "Lost Ark: every gate card shows which character you played – class, spec, DPS or support and your % of median; your row is highlighted in the gate",
+    "Lost Ark: day list now says “fights” correctly"
    ],
    "runtime": 2,
    "app": {
-    "url": "downloads/0.11.1/app-0.11.1.zip",
-    "sha256": "5217ffca920402c156cc9979130bc25793bd613a38299ff8fbac0304940f2de9",
+    "url": "downloads/0.11.2/app-0.11.2.zip",
+    "sha256": "85afde1ca57a50c65b0eaa0af9246395ec0706784fbc3e2d6fcb4726dcb85420",
     "size": 3326688,
-    "sig": "664e54a06d1a6d324a92a63e574b2b9075d1ae67216522b88cc6f504611b446a554b4953e240b36821e743e0bcad9aacfb5308983a18b406b515d6cdaed9fa07"
+    "sig": "ebc2423cf8c1d38c32b337716928b0fa4a0ef511febe19d3f1c79afa611f91a9f34282d895bea34bd6a973b10b92ffe82f0049a219f6879f4a6a723468b88601"
    },
    "full": {
-    "url": "downloads/0.11.1/NPG-Log-Analyzer-0.11.1.zip",
-    "sha256": "c2ab67363b3cf8b349fd09b98febe1e57a3391d0c2a23957201e99aaf4d2270a",
+    "url": "downloads/0.11.2/NPG-Log-Analyzer-0.11.2.zip",
+    "sha256": "de3bf4e51016f4584e145691f55b6712e3f9fe987ebd7192348600cee026afb4",
     "size": 18041147
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.1/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.2/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.2",
+   "label": "0.11.2 Beta",
+   "date": "2026-12-02",
+   "channel": "beta",
+   "notes": [
+    "Lost Ark: Jede Gate-Karte zeigt, mit welchem Charakter du dabei warst – Klasse, Spec, DPS oder Support und dein % vom Median; im Gate ist deine Zeile markiert",
+    "Lost Ark: Tagesauswahl schreibt richtig „Kämpfe“"
+   ],
+   "notes_en": [
+    "Lost Ark: every gate card shows which character you played – class, spec, DPS or support and your % of median; your row is highlighted in the gate",
+    "Lost Ark: day list now says “fights” correctly"
+   ]
+  },
   {
    "version": "0.11.1",
    "label": "0.11.1 Beta",
@@ -420,5 +424,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T22:10:38"
+ "updated": "2026-12-02T22:19:52"
 }
