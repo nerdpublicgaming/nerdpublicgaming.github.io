@@ -31,14 +31,14 @@
    "runtime": 2,
    "app": {
     "url": "downloads/0.10.2/app-0.10.2.zip",
-    "sha256": "739625b6cb623a25b15ab9ffa59c1650181f1a33ba7e54d45e7813f8a7b7a6d5",
-    "size": 3151745,
-    "sig": "44d1ad17d6bde0acfd433f595e8bb9d732a86719f4ca64efa4c03a5e4209aba190fb2c8f48cb3319b1c37ee68b684cbf721fa0d6784e25f998bec65cec914308"
+    "sha256": "f830b0171fd33d9c4478c18d6c1a66733abdfebb81e712a5b547cb97ee7bc77d",
+    "size": 3314443,
+    "sig": "21a9c285374784cd300ead26079d49e65656653b1c6b97917925d224218e95c026560c7e9d034c929b878c4c6b99718a563a8776bd44be10fefb64450de16b01"
    },
    "full": {
     "url": "downloads/0.10.2/NPG-Log-Analyzer-0.10.2.zip",
-    "sha256": "dc87823e720581cdae09d1d9dcd35b3ed71a961cd85fb3e93c9a7b765b64326f",
-    "size": 17865742
+    "sha256": "643b01cff61bc82bf04fd9fd7bb988a1e28537f6f16fe89626aa1ea6fc424385",
+    "size": 18028902
    }
   }
  },
@@ -376,5 +376,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T22:44:41"
+ "updated": "2026-12-02T20:33:34"
 }
