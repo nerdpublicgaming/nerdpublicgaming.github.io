@@ -1,0 +1,47 @@
+name: Lost-Ark-Vergleichswerte aktualisieren
+
+# Holt jeden Tag kurz nach dem Lost-Ark-Reset (10:00 UTC) die Klassen-Mediane von lostark.bible
+# (Erlaubnis per Discord, 02.12.2026) und legt sie als loa-median.json in den Zweig „loa-daten“.
+# Der Zweig enthält immer nur die neueste Datei (wird jedes Mal ersetzt) – main und die Homepage
+# bleiben unberührt. Der NPG Log Analyzer lädt die Datei von
+# https://raw.githubusercontent.com/nerdpublicgaming/nerdpublicgaming.github.io/loa-daten/loa-median.json
+# Schlägt ein Lauf fehl, bleibt die letzte gute Datei stehen.
+on:
+  schedule:
+    - cron: '23 10 * * *'    # täglich 10:23 UTC (11:23 Uhr Winterzeit) – GitHub kann sich etwas verspäten
+  workflow_dispatch:          # manuell: Actions -> "Lost-Ark-Vergleichswerte aktualisieren" -> "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: loa-median
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Werte von lostark.bible holen
+        run: python scripts/loa-bible.py out/loa-median.json --pause 1.5
+
+      - name: In den Zweig loa-daten legen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b loa-daten
+          git config user.name  "loa-bot"
+          git config user.email "loa-bot@users.noreply.github.com"
+          printf '%s\n' "Automatisch erzeugt (.github/workflows/loa-median.yml im Zweig main) – nicht von Hand ändern." > LIES-MICH.txt
+          git add loa-median.json LIES-MICH.txt
+          git commit -q -m "Lost-Ark-Vergleichswerte $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" loa-daten
+          echo "Fertig: $(du -k loa-median.json | cut -f1) KB"
