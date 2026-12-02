@@ -1,0 +1,112 @@
+{
+ "v": 1,
+ "updated": "2026-12-02",
+ "source": "NPG Log Analyzer",
+ "game": "Lost Ark",
+ "gates": [
+  {
+   "category": "Shadow Raid",
+   "raid": "Belgardin",
+   "gate": "G1",
+   "difficulty": "Normal",
+   "boss": "Belgardin, Arbiter of Death",
+   "best_ms": 569912,
+   "day": "2026-11-28",
+   "clears": 1,
+   "team": [
+    {
+     "name": "Carlcarnage",
+     "cls": "Paladin",
+     "role": "Support"
+    },
+    {
+     "name": "Mysticcatsa",
+     "cls": "Artist",
+     "role": "Support"
+    },
+    {
+     "name": "Aeroyuffie",
+     "cls": "Aeromancer",
+     "role": "DPS"
+    },
+    {
+     "name": "Beldína",
+     "cls": "Deathblade",
+     "role": "DPS"
+    },
+    {
+     "name": "Glendessa",
+     "cls": "Glaivier",
+     "role": "DPS"
+    },
+    {
+     "name": "Ribuuh",
+     "cls": "Gunlancer",
+     "role": "DPS"
+    },
+    {
+     "name": "Suepeidigo",
+     "cls": "Shadowhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Theodorblack",
+     "cls": "Berserker",
+     "role": "DPS"
+    }
+   ]
+  },
+  {
+   "category": "Shadow Raid",
+   "raid": "Belgardin",
+   "gate": "G2",
+   "difficulty": "Normal",
+   "boss": "Phaetus An Kragma",
+   "best_ms": 650626,
+   "day": "2026-11-28",
+   "clears": 1,
+   "team": [
+    {
+     "name": "Carlcarnage",
+     "cls": "Paladin",
+     "role": "Support"
+    },
+    {
+     "name": "Mysticcatsa",
+     "cls": "Artist",
+     "role": "Support"
+    },
+    {
+     "name": "Aeroyuffie",
+     "cls": "Aeromancer",
+     "role": "DPS"
+    },
+    {
+     "name": "Beldína",
+     "cls": "Deathblade",
+     "role": "DPS"
+    },
+    {
+     "name": "Glendessa",
+     "cls": "Glaivier",
+     "role": "DPS"
+    },
+    {
+     "name": "Ribuuh",
+     "cls": "Gunlancer",
+     "role": "DPS"
+    },
+    {
+     "name": "Suepeidigo",
+     "cls": "Shadowhunter",
+     "role": "DPS"
+    },
+    {
+     "name": "Theodorblack",
+     "cls": "Berserker",
+     "role": "DPS"
+    }
+   ]
+  }
+ ]
+}
