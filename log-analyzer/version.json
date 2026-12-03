@@ -1,38 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.2",
-   "label": "0.11.2 Beta",
-   "date": "2026-12-02",
+   "version": "0.11.3",
+   "label": "0.11.3 Beta",
+   "date": "2026-12-03",
    "notes": [
-    "Lost Ark: Jede Gate-Karte zeigt, mit welchem Charakter du dabei warst – Klasse, Spec, DPS oder Support und dein % vom Median; im Gate ist deine Zeile markiert",
-    "Lost Ark: Tagesauswahl schreibt richtig „Kämpfe“"
+    "Neu: „Mein Roster“ (Einstellungen → Gruppe) – deine Lost-Ark-Charaktere von lostark.bible holen; „Du“ ist dann immer dein eigener Charakter, auch in Logs, die jemand anderes aufgezeichnet hat (die Gate-Karte zeigt „Aufgezeichnet von …“)",
+    "Neu: Lost Ark → Charaktere – alle deine Charaktere nebeneinander und ihre Entwicklung Woche für Woche: % vom Median, Tode, iLvl, Kampfkraft, Clear-Zeiten sowie Abzeichen und Ziele pro Charakter",
+    "Neu: Log-Archiv für beide Spiele (Lost Ark → Archiv, Guild Wars 2 → Archiv) – jeder Kampf wird in einen eigenen Ordner kopiert; Abende und Auswertungen bleiben, auch wenn du LOA Logs oder Logs im arcdps-Ordner löschst (Einstellungen → Grundlagen, .zevtc-Dateien auf Wunsch)",
+    "Neu: Charakter-Auswahl auf der Raids-Seite und bei „Tag auswerten“; auf der Raids-Seite gibt es unter „Alle Abende“ jetzt auch „Details / Vergleich“",
+    "Neu: Filter „Raids / Guardians / Sonstiges“ auf der Raids-Seite, im Archiv und bei den Charakteren",
+    "Neu: Verlauf nachholen – Tage, die du nie ausgewertet hast, kommen in den Verlauf (Lost Ark automatisch, Guild Wars 2 per Knopf), damit „Erster Clear“, Bestzeiten und Abzeichen stimmen",
+    "Neu: „Vorherige Version wiederherstellen“ (Einstellungen → Über & Updates) – nach einem Update mit einem Klick zurück zur vorigen Version und wieder vor",
+    "Behoben: manche Einstellungen gingen beim Speichern verloren, ein Fehler beim Lesen von Datumsangaben, Schrift der Archiv-Schalter, viele fehlende englische Texte, Datumsachse im Raids-Diagramm auf Englisch, Klassen-Icon Guardian Knight"
    ],
    "notes_en": [
-    "Lost Ark: every gate card shows which character you played – class, spec, DPS or support and your % of median; your row is highlighted in the gate",
-    "Lost Ark: day list now says “fights” correctly"
+    "New: “My roster” (Settings → Group) – fetch your Lost Ark characters from lostark.bible; “You” is then always your own character, even in logs recorded by someone else (the gate card shows “Recorded by …”)",
+    "New: Lost Ark → Characters – all your characters side by side and how they develop week by week: % of median, deaths, iLvl, combat power, clear times plus badges and goals per character",
+    "New: log archive for both games (Lost Ark → Archive, Guild Wars 2 → Archive) – every fight is copied to a folder of its own; evenings and analyses stay even if you delete LOA Logs or logs in the arcdps folder (Settings → Basics, .zevtc files optional)",
+    "New: character selection on the raids page and in “Analyze day”; the raids page now also has “Details / compare” under “All evenings”",
+    "New: filter “Raids / Guardians / Other” on the raids page, in the archive and on the characters page",
+    "New: catch up history – days you never analyzed are added to the history (Lost Ark automatically, Guild Wars 2 by button) so “first clear”, best times and badges are correct",
+    "New: “Restore previous version” (Settings → About & updates) – after an update, go back to the previous version with one click and forward again",
+    "Fixed: some settings got lost when saving, an error when reading dates, text of the archive switches, many missing English texts, date axis in the raids chart in English, class icon Guardian Knight"
    ],
    "runtime": 2,
+   "src": "cad80ba69438e197cc06f18495d55d730b1a3fd8c92e8d9d29ec06d9380a5255",
    "app": {
-    "url": "downloads/0.11.2/app-0.11.2.zip",
-    "sha256": "85afde1ca57a50c65b0eaa0af9246395ec0706784fbc3e2d6fcb4726dcb85420",
-    "size": 3326688,
-    "sig": "ebc2423cf8c1d38c32b337716928b0fa4a0ef511febe19d3f1c79afa611f91a9f34282d895bea34bd6a973b10b92ffe82f0049a219f6879f4a6a723468b88601"
+    "url": "downloads/0.11.3/app-0.11.3.zip",
+    "sha256": "a34b21c2a272f21d228cd766030c272cd30493b5539b5deb57217fb0bea3e222",
+    "size": 3390972,
+    "sig": "b583161737ef7fcd91dfca28fb94431d7227a7ec9d33b60d71beb31d6d7418a426278552cf6b75c4dbc7bb4bab51c1d1dcc304db1b30ec9d5c6a58aa6ec3de07"
    },
    "full": {
-    "url": "downloads/0.11.2/NPG-Log-Analyzer-0.11.2.zip",
-    "sha256": "de3bf4e51016f4584e145691f55b6712e3f9fe987ebd7192348600cee026afb4",
-    "size": 18041147
+    "url": "downloads/0.11.3/NPG-Log-Analyzer-0.11.3.zip",
+    "sha256": "4b88b5f4a1456447860b425c9c25b384f92ea3079286e61e22bec99e71611229",
+    "size": 18105557
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.2/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.3/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.3",
+   "label": "0.11.3 Beta",
+   "date": "2026-12-03",
+   "channel": "beta",
+   "notes": [
+    "Neu: „Mein Roster“ (Einstellungen → Gruppe) – deine Lost-Ark-Charaktere von lostark.bible holen; „Du“ ist dann immer dein eigener Charakter, auch in Logs, die jemand anderes aufgezeichnet hat (die Gate-Karte zeigt „Aufgezeichnet von …“)",
+    "Neu: Lost Ark → Charaktere – alle deine Charaktere nebeneinander und ihre Entwicklung Woche für Woche: % vom Median, Tode, iLvl, Kampfkraft, Clear-Zeiten sowie Abzeichen und Ziele pro Charakter",
+    "Neu: Log-Archiv für beide Spiele (Lost Ark → Archiv, Guild Wars 2 → Archiv) – jeder Kampf wird in einen eigenen Ordner kopiert; Abende und Auswertungen bleiben, auch wenn du LOA Logs oder Logs im arcdps-Ordner löschst (Einstellungen → Grundlagen, .zevtc-Dateien auf Wunsch)",
+    "Neu: Charakter-Auswahl auf der Raids-Seite und bei „Tag auswerten“; auf der Raids-Seite gibt es unter „Alle Abende“ jetzt auch „Details / Vergleich“",
+    "Neu: Filter „Raids / Guardians / Sonstiges“ auf der Raids-Seite, im Archiv und bei den Charakteren",
+    "Neu: Verlauf nachholen – Tage, die du nie ausgewertet hast, kommen in den Verlauf (Lost Ark automatisch, Guild Wars 2 per Knopf), damit „Erster Clear“, Bestzeiten und Abzeichen stimmen",
+    "Neu: „Vorherige Version wiederherstellen“ (Einstellungen → Über & Updates) – nach einem Update mit einem Klick zurück zur vorigen Version und wieder vor",
+    "Behoben: manche Einstellungen gingen beim Speichern verloren, ein Fehler beim Lesen von Datumsangaben, Schrift der Archiv-Schalter, viele fehlende englische Texte, Datumsachse im Raids-Diagramm auf Englisch, Klassen-Icon Guardian Knight"
+   ],
+   "notes_en": [
+    "New: “My roster” (Settings → Group) – fetch your Lost Ark characters from lostark.bible; “You” is then always your own character, even in logs recorded by someone else (the gate card shows “Recorded by …”)",
+    "New: Lost Ark → Characters – all your characters side by side and how they develop week by week: % of median, deaths, iLvl, combat power, clear times plus badges and goals per character",
+    "New: log archive for both games (Lost Ark → Archive, Guild Wars 2 → Archive) – every fight is copied to a folder of its own; evenings and analyses stay even if you delete LOA Logs or logs in the arcdps folder (Settings → Basics, .zevtc files optional)",
+    "New: character selection on the raids page and in “Analyze day”; the raids page now also has “Details / compare” under “All evenings”",
+    "New: filter “Raids / Guardians / Other” on the raids page, in the archive and on the characters page",
+    "New: catch up history – days you never analyzed are added to the history (Lost Ark automatically, Guild Wars 2 by button) so “first clear”, best times and badges are correct",
+    "New: “Restore previous version” (Settings → About & updates) – after an update, go back to the previous version with one click and forward again",
+    "Fixed: some settings got lost when saving, an error when reading dates, text of the archive switches, many missing English texts, date axis in the raids chart in English, class icon Guardian Knight"
+   ]
+  },
   {
    "version": "0.11.2",
    "label": "0.11.2 Beta",
@@ -424,5 +463,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T22:19:52"
+ "updated": "2026-12-03T22:11:32"
 }
