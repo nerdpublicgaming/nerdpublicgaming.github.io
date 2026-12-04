@@ -1,8 +1,12 @@
 {
-  "updated": "2026-12-03T18:00:36.178Z",
+  "updated": "2026-12-04T20:40:28.480Z",
   "live": {
-    "isLive": false,
-    "lastSeen": "2026-11-29T20:10:50.071Z"
+    "isLive": true,
+    "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Building addons and Software for MMOS! WUHUUU!",
+    "game": "Guild Wars 2",
+    "viewers": 3,
+    "startedAt": "2026-12-04T19:00:14Z",
+    "lastSeen": "2026-12-04T20:40:29.578Z"
   },
   "videos": [
     {
@@ -30,7 +34,7 @@
       "id": "Lz7jGb75cb8",
       "title": "Das BESTE Addon für Guild Wars 2! Pie UI Tutorial",
       "published": "2026-10-17T15:20:30+00:00",
-      "views": 202,
+      "views": 207,
       "thumb": "data/thumbs/yt-Lz7jGb75cb8.jpg"
     },
     {
