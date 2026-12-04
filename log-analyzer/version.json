@@ -1,51 +1,73 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.3",
-   "label": "0.11.3 Beta",
-   "date": "2026-12-03",
+   "version": "0.11.4",
+   "label": "0.11.4 Beta",
+   "date": "2026-12-05",
    "notes": [
-    "Neu: „Mein Roster“ (Einstellungen → Gruppe) – deine Lost-Ark-Charaktere von lostark.bible holen; „Du“ ist dann immer dein eigener Charakter, auch in Logs, die jemand anderes aufgezeichnet hat (die Gate-Karte zeigt „Aufgezeichnet von …“)",
-    "Neu: Lost Ark → Charaktere – alle deine Charaktere nebeneinander und ihre Entwicklung Woche für Woche: % vom Median, Tode, iLvl, Kampfkraft, Clear-Zeiten sowie Abzeichen und Ziele pro Charakter",
-    "Neu: Log-Archiv für beide Spiele (Lost Ark → Archiv, Guild Wars 2 → Archiv) – jeder Kampf wird in einen eigenen Ordner kopiert; Abende und Auswertungen bleiben, auch wenn du LOA Logs oder Logs im arcdps-Ordner löschst (Einstellungen → Grundlagen, .zevtc-Dateien auf Wunsch)",
-    "Neu: Charakter-Auswahl auf der Raids-Seite und bei „Tag auswerten“; auf der Raids-Seite gibt es unter „Alle Abende“ jetzt auch „Details / Vergleich“",
-    "Neu: Filter „Raids / Guardians / Sonstiges“ auf der Raids-Seite, im Archiv und bei den Charakteren",
-    "Neu: Verlauf nachholen – Tage, die du nie ausgewertet hast, kommen in den Verlauf (Lost Ark automatisch, Guild Wars 2 per Knopf), damit „Erster Clear“, Bestzeiten und Abzeichen stimmen",
-    "Neu: „Vorherige Version wiederherstellen“ (Einstellungen → Über & Updates) – nach einem Update mit einem Klick zurück zur vorigen Version und wieder vor",
-    "Behoben: manche Einstellungen gingen beim Speichern verloren, ein Fehler beim Lesen von Datumsangaben, Schrift der Archiv-Schalter, viele fehlende englische Texte, Datumsachse im Raids-Diagramm auf Englisch, Klassen-Icon Guardian Knight"
+    "Neu: Elite Insights eingebaut – .zevtc-Logs werden automatisch umgewandelt, ohne extra Programm (Einstellungen → Grundlagen; einstellbar: wie viele Logs gleichzeitig, Auslastung, zurückhalten solange Guild Wars 2 läuft; „Alte Logs umwandeln“ für ältere Logs; braucht .NET 10)",
+    "Neu: Lexikon (Seitenleiste unten) – alle Fachbegriffe für Guild Wars 2, Lost Ark und das Programm erklärt; ein „?“ neben Tabellenköpfen zeigt die Erklärung direkt an",
+    "Neu: Guild Wars 2 „Meine Accounts“ (Einstellungen → Gruppe) – erkennt deine Accounts aus deinen Logs oder holt sie samt Charakteren über deinen API-Schlüssel; „Du“ steht dann in Spielerliste, Abend auswerten und Wochenbericht",
+    "Neu: Charakter-Auswahl bei Guild Wars 2 – im Spielerprofil und bei „Abend auswerten“ nur die Bosse mit einem Charakter; die Kacheln vergleichen dann mit dem letzten Abend dieses Charakters",
+    "Neu: Lost Ark Raid-Auswahl bei Charakteren und im Spielerprofil – Kurve und Werte nur für einen Raid oder „Alle Raids einzeln“ (eine Linie pro Raid)",
+    "Neu: Wochenbericht – Gates bzw. Bosse aufklappbar mit allen Abenden der Woche, Sprung zu „Tag/Abend auswerten“, Verlauf und Archiv; Spielernamen öffnen das Profil; Lost Ark gewichtet pro Gate und zeigt die Werte pro Raid",
+    "Behoben: „1 Tod“/„1 Versuch“ statt „1 Tode“/„1 Versuche“, fehlende englische Texte (u. a. Ziel-Zeile „pro Versuch“)"
    ],
    "notes_en": [
-    "New: “My roster” (Settings → Group) – fetch your Lost Ark characters from lostark.bible; “You” is then always your own character, even in logs recorded by someone else (the gate card shows “Recorded by …”)",
-    "New: Lost Ark → Characters – all your characters side by side and how they develop week by week: % of median, deaths, iLvl, combat power, clear times plus badges and goals per character",
-    "New: log archive for both games (Lost Ark → Archive, Guild Wars 2 → Archive) – every fight is copied to a folder of its own; evenings and analyses stay even if you delete LOA Logs or logs in the arcdps folder (Settings → Basics, .zevtc files optional)",
-    "New: character selection on the raids page and in “Analyze day”; the raids page now also has “Details / compare” under “All evenings”",
-    "New: filter “Raids / Guardians / Other” on the raids page, in the archive and on the characters page",
-    "New: catch up history – days you never analyzed are added to the history (Lost Ark automatically, Guild Wars 2 by button) so “first clear”, best times and badges are correct",
-    "New: “Restore previous version” (Settings → About & updates) – after an update, go back to the previous version with one click and forward again",
-    "Fixed: some settings got lost when saving, an error when reading dates, text of the archive switches, many missing English texts, date axis in the raids chart in English, class icon Guardian Knight"
+    "New: Elite Insights built in – .zevtc logs are converted automatically, no extra program needed (Settings → Basics; adjustable: how many logs at once, load, hold back while Guild Wars 2 is running; “Convert old logs” for older logs; needs .NET 10)",
+    "New: Glossary (bottom of the sidebar) – all technical terms for Guild Wars 2, Lost Ark and the program explained; a “?” next to table headers shows the explanation right there",
+    "New: Guild Wars 2 “My accounts” (Settings → Group) – detects your accounts from your logs or fetches them with their characters via your API key; “You” is then shown in the player list, evening analysis and weekly report",
+    "New: character selection for Guild Wars 2 – in the player profile and in “Analyze evening” only the bosses with one character; the tiles then compare with the last evening of that character",
+    "New: Lost Ark raid selection for characters and in the player profile – curve and values for one raid only or “All raids separately” (one line per raid)",
+    "New: weekly report – gates or bosses expand to every evening of the week, jump to “Analyze day/evening”, history and archive; player names open the profile; Lost Ark weights per gate and shows values per raid",
+    "Fixed: “1 death”/“1 attempt” grammar, missing English texts (including the goal line “per attempt”)"
    ],
    "runtime": 2,
-   "src": "cad80ba69438e197cc06f18495d55d730b1a3fd8c92e8d9d29ec06d9380a5255",
+   "src": "4f4e7fb1063b33f787c65714caa16ce4da18db6ecc8c7dd2027784a550f1935b",
    "app": {
-    "url": "downloads/0.11.3/app-0.11.3.zip",
-    "sha256": "a34b21c2a272f21d228cd766030c272cd30493b5539b5deb57217fb0bea3e222",
-    "size": 3390972,
-    "sig": "b583161737ef7fcd91dfca28fb94431d7227a7ec9d33b60d71beb31d6d7418a426278552cf6b75c4dbc7bb4bab51c1d1dcc304db1b30ec9d5c6a58aa6ec3de07"
+    "url": "downloads/0.11.4/app-0.11.4.zip",
+    "sha256": "51836e0e90bd258679c53d2b37c220cedf45db14b69cd54ec76b71de99e4a3d6",
+    "size": 3441616,
+    "sig": "3ca4413d2580023c738efb9e4f62c1f494640897a845d68736fb4125a8214db1726dbc13d433755f2a950346913539bb1ae5a81318e63fac25443dd20250d10d"
    },
    "full": {
-    "url": "downloads/0.11.3/NPG-Log-Analyzer-0.11.3.zip",
-    "sha256": "4b88b5f4a1456447860b425c9c25b384f92ea3079286e61e22bec99e71611229",
-    "size": 18105557
+    "url": "downloads/0.11.4/NPG-Log-Analyzer-0.11.4.zip",
+    "sha256": "f116ddd4be12b5ad58088fd801521f36cc0dd3ff1a5b8118e48da5629c883bff",
+    "size": 18156285
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.3/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.4/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.4",
+   "label": "0.11.4 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Neu: Elite Insights eingebaut – .zevtc-Logs werden automatisch umgewandelt, ohne extra Programm (Einstellungen → Grundlagen; einstellbar: wie viele Logs gleichzeitig, Auslastung, zurückhalten solange Guild Wars 2 läuft; „Alte Logs umwandeln“ für ältere Logs; braucht .NET 10)",
+    "Neu: Lexikon (Seitenleiste unten) – alle Fachbegriffe für Guild Wars 2, Lost Ark und das Programm erklärt; ein „?“ neben Tabellenköpfen zeigt die Erklärung direkt an",
+    "Neu: Guild Wars 2 „Meine Accounts“ (Einstellungen → Gruppe) – erkennt deine Accounts aus deinen Logs oder holt sie samt Charakteren über deinen API-Schlüssel; „Du“ steht dann in Spielerliste, Abend auswerten und Wochenbericht",
+    "Neu: Charakter-Auswahl bei Guild Wars 2 – im Spielerprofil und bei „Abend auswerten“ nur die Bosse mit einem Charakter; die Kacheln vergleichen dann mit dem letzten Abend dieses Charakters",
+    "Neu: Lost Ark Raid-Auswahl bei Charakteren und im Spielerprofil – Kurve und Werte nur für einen Raid oder „Alle Raids einzeln“ (eine Linie pro Raid)",
+    "Neu: Wochenbericht – Gates bzw. Bosse aufklappbar mit allen Abenden der Woche, Sprung zu „Tag/Abend auswerten“, Verlauf und Archiv; Spielernamen öffnen das Profil; Lost Ark gewichtet pro Gate und zeigt die Werte pro Raid",
+    "Behoben: „1 Tod“/„1 Versuch“ statt „1 Tode“/„1 Versuche“, fehlende englische Texte (u. a. Ziel-Zeile „pro Versuch“)"
+   ],
+   "notes_en": [
+    "New: Elite Insights built in – .zevtc logs are converted automatically, no extra program needed (Settings → Basics; adjustable: how many logs at once, load, hold back while Guild Wars 2 is running; “Convert old logs” for older logs; needs .NET 10)",
+    "New: Glossary (bottom of the sidebar) – all technical terms for Guild Wars 2, Lost Ark and the program explained; a “?” next to table headers shows the explanation right there",
+    "New: Guild Wars 2 “My accounts” (Settings → Group) – detects your accounts from your logs or fetches them with their characters via your API key; “You” is then shown in the player list, evening analysis and weekly report",
+    "New: character selection for Guild Wars 2 – in the player profile and in “Analyze evening” only the bosses with one character; the tiles then compare with the last evening of that character",
+    "New: Lost Ark raid selection for characters and in the player profile – curve and values for one raid only or “All raids separately” (one line per raid)",
+    "New: weekly report – gates or bosses expand to every evening of the week, jump to “Analyze day/evening”, history and archive; player names open the profile; Lost Ark weights per gate and shows values per raid",
+    "Fixed: “1 death”/“1 attempt” grammar, missing English texts (including the goal line “per attempt”)"
+   ]
+  },
   {
    "version": "0.11.3",
    "label": "0.11.3 Beta",
@@ -463,5 +485,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T22:11:32"
+ "updated": "2026-12-05T00:37:11"
 }
