@@ -26,13 +26,13 @@
    "src": "4f4e7fb1063b33f787c65714caa16ce4da18db6ecc8c7dd2027784a550f1935b",
    "app": {
     "url": "downloads/0.11.4/app-0.11.4.zip",
-    "sha256": "51836e0e90bd258679c53d2b37c220cedf45db14b69cd54ec76b71de99e4a3d6",
+    "sha256": "7a7a3d9aa0fa59687194e03079b40c98abd862a28acf794295231447f2577001",
     "size": 3441616,
-    "sig": "3ca4413d2580023c738efb9e4f62c1f494640897a845d68736fb4125a8214db1726dbc13d433755f2a950346913539bb1ae5a81318e63fac25443dd20250d10d"
+    "sig": "956c4dd4e87a17ae51416dcbdfaab0802ff84bfbbe3cf11d6fb2db21dde4ea6f0d1826f3ff75bb48624bc7dad5ca9cd30ecf38bfcd0d1a50040726b70ef1c802"
    },
    "full": {
     "url": "downloads/0.11.4/NPG-Log-Analyzer-0.11.4.zip",
-    "sha256": "f116ddd4be12b5ad58088fd801521f36cc0dd3ff1a5b8118e48da5629c883bff",
+    "sha256": "5171f6703378d46694658af43c24cb70475dd108601391cffd0cdd9fb7c84a0e",
     "size": 18156285
    }
   }
@@ -485,5 +485,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T00:37:11"
+ "updated": "2026-12-05T00:37:52"
 }
