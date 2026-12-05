@@ -1,49 +1,49 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.4",
-   "label": "0.11.4 Beta",
+   "version": "0.11.5",
+   "label": "0.11.5 Beta",
    "date": "2026-12-05",
    "notes": [
-    "Neu: Elite Insights eingebaut – .zevtc-Logs werden automatisch umgewandelt, ohne extra Programm (Einstellungen → Grundlagen; einstellbar: wie viele Logs gleichzeitig, Auslastung, zurückhalten solange Guild Wars 2 läuft; „Alte Logs umwandeln“ für ältere Logs; braucht .NET 10)",
-    "Neu: Lexikon (Seitenleiste unten) – alle Fachbegriffe für Guild Wars 2, Lost Ark und das Programm erklärt; ein „?“ neben Tabellenköpfen zeigt die Erklärung direkt an",
-    "Neu: Guild Wars 2 „Meine Accounts“ (Einstellungen → Gruppe) – erkennt deine Accounts aus deinen Logs oder holt sie samt Charakteren über deinen API-Schlüssel; „Du“ steht dann in Spielerliste, Abend auswerten und Wochenbericht",
-    "Neu: Charakter-Auswahl bei Guild Wars 2 – im Spielerprofil und bei „Abend auswerten“ nur die Bosse mit einem Charakter; die Kacheln vergleichen dann mit dem letzten Abend dieses Charakters",
-    "Neu: Lost Ark Raid-Auswahl bei Charakteren und im Spielerprofil – Kurve und Werte nur für einen Raid oder „Alle Raids einzeln“ (eine Linie pro Raid)",
-    "Neu: Wochenbericht – Gates bzw. Bosse aufklappbar mit allen Abenden der Woche, Sprung zu „Tag/Abend auswerten“, Verlauf und Archiv; Spielernamen öffnen das Profil; Lost Ark gewichtet pro Gate und zeigt die Werte pro Raid",
-    "Behoben: „1 Tod“/„1 Versuch“ statt „1 Tode“/„1 Versuche“, fehlende englische Texte (u. a. Ziel-Zeile „pro Versuch“)"
+    "Behoben: Der Guild-Wars-2-Spielordner (Einstellungen → Grundlagen → Live-Meter-Addon) wurde beim Speichern nicht übernommen – z. B. bei einer Installation auf Laufwerk D: sprang das Feld wieder auf leer und meldete „nicht gefunden“. Jetzt merkt sich das Programm den Ordner beim Speichern und sobald „Prüfen“ ihn findet"
    ],
    "notes_en": [
-    "New: Elite Insights built in – .zevtc logs are converted automatically, no extra program needed (Settings → Basics; adjustable: how many logs at once, load, hold back while Guild Wars 2 is running; “Convert old logs” for older logs; needs .NET 10)",
-    "New: Glossary (bottom of the sidebar) – all technical terms for Guild Wars 2, Lost Ark and the program explained; a “?” next to table headers shows the explanation right there",
-    "New: Guild Wars 2 “My accounts” (Settings → Group) – detects your accounts from your logs or fetches them with their characters via your API key; “You” is then shown in the player list, evening analysis and weekly report",
-    "New: character selection for Guild Wars 2 – in the player profile and in “Analyze evening” only the bosses with one character; the tiles then compare with the last evening of that character",
-    "New: Lost Ark raid selection for characters and in the player profile – curve and values for one raid only or “All raids separately” (one line per raid)",
-    "New: weekly report – gates or bosses expand to every evening of the week, jump to “Analyze day/evening”, history and archive; player names open the profile; Lost Ark weights per gate and shows values per raid",
-    "Fixed: “1 death”/“1 attempt” grammar, missing English texts (including the goal line “per attempt”)"
+    "Fixed: the Guild Wars 2 game folder (Settings → Basics → Live meter addon) was not kept when saving – e.g. with an installation on drive D: the field went blank again and said “not found”. The program now remembers the folder when saving and as soon as “Check” finds it"
    ],
    "runtime": 2,
-   "src": "4f4e7fb1063b33f787c65714caa16ce4da18db6ecc8c7dd2027784a550f1935b",
+   "src": "9653940a92c6221e8a92ceac8c18421a69b15a90c0a2f0ae6c4ea327b8b446d1",
    "app": {
-    "url": "downloads/0.11.4/app-0.11.4.zip",
-    "sha256": "7a7a3d9aa0fa59687194e03079b40c98abd862a28acf794295231447f2577001",
-    "size": 3441616,
-    "sig": "956c4dd4e87a17ae51416dcbdfaab0802ff84bfbbe3cf11d6fb2db21dde4ea6f0d1826f3ff75bb48624bc7dad5ca9cd30ecf38bfcd0d1a50040726b70ef1c802"
+    "url": "downloads/0.11.5/app-0.11.5.zip",
+    "sha256": "fed8c753654ba118f425b4473e94eb6dec5155b7b433b39ad6d48b5680b4a8c5",
+    "size": 3441815,
+    "sig": "b46eb47091fe559dae55b216c09ee3b755d1635b8f8cf710b59b21bb0d6eab3f231ae9f5326801e904e1bf8f1cf773b51250e3ce0a540cea12578a8d9d57400a"
    },
    "full": {
-    "url": "downloads/0.11.4/NPG-Log-Analyzer-0.11.4.zip",
-    "sha256": "5171f6703378d46694658af43c24cb70475dd108601391cffd0cdd9fb7c84a0e",
-    "size": 18156285
+    "url": "downloads/0.11.5/NPG-Log-Analyzer-0.11.5.zip",
+    "sha256": "6a3ce53343fcc75db785622517805609d090e18bc042d395de9e43fb6e54fcb7",
+    "size": 18156484
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.4/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.5/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.5",
+   "label": "0.11.5 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Behoben: Der Guild-Wars-2-Spielordner (Einstellungen → Grundlagen → Live-Meter-Addon) wurde beim Speichern nicht übernommen – z. B. bei einer Installation auf Laufwerk D: sprang das Feld wieder auf leer und meldete „nicht gefunden“. Jetzt merkt sich das Programm den Ordner beim Speichern und sobald „Prüfen“ ihn findet"
+   ],
+   "notes_en": [
+    "Fixed: the Guild Wars 2 game folder (Settings → Basics → Live meter addon) was not kept when saving – e.g. with an installation on drive D: the field went blank again and said “not found”. The program now remembers the folder when saving and as soon as “Check” finds it"
+   ]
+  },
   {
    "version": "0.11.4",
    "label": "0.11.4 Beta",
@@ -485,5 +485,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T00:37:52"
+ "updated": "2026-12-05T01:05:47"
 }
