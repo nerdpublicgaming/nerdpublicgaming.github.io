@@ -1,51 +1,49 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.7",
-   "label": "0.11.7 Beta",
+   "version": "0.11.8",
+   "label": "0.11.8 Beta",
    "date": "2026-12-05",
    "notes": [
-    "Neu: Ingame-Meter im Stil von „Details!“ (Addon 2.15.1, kommt über Nexus) – neues Standard-Design „Details-Stil“ mit Titelleiste und Icon-Knöpfen, großes Optionsfenster mit Suche, 60 Schriften, Profile und Vorlagen (Classic und Waifumania bleiben wählbar)",
-    "Neu im Ingame-Meter: „Gesamt“ über mehrere Kämpfe, Trash-Kämpfe zusammengefasst und ein großes Spieler-Fenster per Klick auf eine Zeile (Skills, Ziele, Phasen, Schadenskurve, erlittener Schaden, Vergleich mit gleicher Klasse)",
-    "Neu: Tode & Recap – jeder Down und Tod mit Ursache, Klick zeigt die letzten 10 Sekunden mit Lebenskurve und Treffern; dazu „Erlitten nach Skill“: welche Boss-Angriffe die Gruppe am meisten treffen (im Spiel und im Live-Meter des Programms)",
-    "Neu: Ingame-Fenster aneinander andocken, Abstand zwischen den Balken einstellbar, Tabellen passen sich schmalen Fenstern an, Farbrad für die Fensterfarbe",
-    "Neu: Gegner-Skills haben jetzt Namen statt „Skill #…“ – über die GW2-API, eine eingebaute Liste aus Elite Insights und aus euren eigenen Berichten",
-    "Neu: Design „Fairy“ im Ingame-Meter – Pastell-Hintergrund, leuchtender Rahmen mit Flügeln, Schmetterlinge an den Balken und Glitzer, Helligkeit einstellbar (Zahnrad → Optionen → Designs & Schriften)",
-    "Neu: Golem-Training nach Klasse und Build – Builds werden erkannt und verglichen, eigene Namen und Ziele pro Build",
-    "Neu: Hinweis im Ingame-Fenster, wenn arcdps nicht gefunden wird"
+    "Behoben: Einstellungen → Live-Meter-Addon meldete fälschlich „Die mitgelieferte DLL (2.15) ist älter als 2.15.1 – bitte das Komplett-Paket laden“. Das Programm las nur die ersten zwei Stellen der Addon-Version; jetzt wird die volle Version (z. B. 2.15.1) erkannt und angezeigt. Steht dort „Installiert ist 2.15“, setzt „Addon aktualisieren“ (bei geschlossenem Spiel) die 2.15.1 ein"
    ],
    "notes_en": [
-    "New: in-game meter in the style of “Details!” (addon 2.15.1, arrives via Nexus) – new default design “Details style” with title bar and icon buttons, large options window with search, 60 fonts, profiles and presets (Classic and Waifumania are still available)",
-    "New in the in-game meter: “Total” across several fights, trash fights grouped together and a large player window by clicking a row (skills, targets, phases, damage curve, damage taken, comparison with the same class)",
-    "New: deaths & recap – every down and death with its cause, click to see the last 10 seconds with health curve and hits; plus “Taken by skill”: which boss attacks hit the group the most (in game and in the program's live meter)",
-    "New: dock in-game windows to each other, adjustable spacing between bars, tables adapt to narrow windows, colour wheel for the window colour",
-    "New: enemy skills now have names instead of “Skill #…” – via the GW2 API, a built-in list from Elite Insights and from your own reports",
-    "New: “Fairy” design for the in-game meter – pastel background, glowing frame with wings, butterflies on the bars and glitter, adjustable brightness (gear → Options → Designs & fonts)",
-    "New: golem training by class and build – builds are recognised and compared, with your own names and targets per build",
-    "New: notice in the in-game window when arcdps is not found"
+    "Fixed: Settings → Live meter addon wrongly said “The bundled DLL (2.15) is older than 2.15.1 – please download the full package”. The program only read the first two digits of the addon version; it now recognises and shows the full version (e.g. 2.15.1). If it says “Installed is 2.15”, “Update addon” (with the game closed) puts 2.15.1 in place"
    ],
    "runtime": 2,
-   "src": "e61df9288a208e936c4082ad256514e6b2398a0ea02308706a61600794b36a66",
+   "src": "0adc4654c0b02a988c33e814b58509fe1d32da102445df66fa3d26f473444f84",
    "app": {
-    "url": "downloads/0.11.7/app-0.11.7.zip",
-    "sha256": "aec2585c1eafcb06dc7091445d5a95b98892afa3fc457586f937e3324a555479",
-    "size": 5125416,
-    "sig": "7b3023906455986366d8f96076f9c2e8ebd76fc0f4ac0a41fb2e623258e9623cb56900b06885a63b8d7952d0afcacf02b96f6c9128fdec340e890a3fbbd9ae07"
+    "url": "downloads/0.11.8/app-0.11.8.zip",
+    "sha256": "7eb43cca73257f254bb2c47c7c32ed146b3b53f6bbca9b91bbed197c22968c55",
+    "size": 5125900,
+    "sig": "33f7bb296e38acfc4c93a37f6b5a31baa4221b83819ac0e96bd862ab865f172ba500dfe62101065f4a10eab99df8b93757f20b8b7b75abdcd780a6c57fc56403"
    },
    "full": {
-    "url": "downloads/0.11.7/NPG-Log-Analyzer-0.11.7.zip",
-    "sha256": "2dde23f34d8e6ac446a324ffa56e36bcb6587acb9fcd720b64a9d9cd31cc47e8",
-    "size": 21287555
+    "url": "downloads/0.11.8/NPG-Log-Analyzer-0.11.8.zip",
+    "sha256": "edfd182ad91e8c636b21235e3d8f1bfd18de05e2698441615c693481cdd0617c",
+    "size": 21288039
    }
   }
  },
  "addon": {
   "version": "2.15.1",
-  "url": "downloads/0.11.7/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.8/NPG_LiveBridge.dll",
   "sha256": "bd8fcf57e381f6cc75963bcfd266a160505198022da5a03b16d6daf5bbd46d73",
   "size": 4144128
  },
  "history": [
+  {
+   "version": "0.11.8",
+   "label": "0.11.8 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Behoben: Einstellungen → Live-Meter-Addon meldete fälschlich „Die mitgelieferte DLL (2.15) ist älter als 2.15.1 – bitte das Komplett-Paket laden“. Das Programm las nur die ersten zwei Stellen der Addon-Version; jetzt wird die volle Version (z. B. 2.15.1) erkannt und angezeigt. Steht dort „Installiert ist 2.15“, setzt „Addon aktualisieren“ (bei geschlossenem Spiel) die 2.15.1 ein"
+   ],
+   "notes_en": [
+    "Fixed: Settings → Live meter addon wrongly said “The bundled DLL (2.15) is older than 2.15.1 – please download the full package”. The program only read the first two digits of the addon version; it now recognises and shows the full version (e.g. 2.15.1). If it says “Installed is 2.15”, “Update addon” (with the game closed) puts 2.15.1 in place"
+   ]
+  },
   {
    "version": "0.11.7",
    "label": "0.11.7 Beta",
@@ -551,5 +549,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T20:33:36"
+ "updated": "2026-12-05T20:43:19"
 }
