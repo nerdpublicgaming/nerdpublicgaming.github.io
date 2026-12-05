@@ -1,37 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.8",
-   "label": "0.11.8 Beta",
+   "version": "0.11.9",
+   "label": "0.11.9 Beta",
    "date": "2026-12-05",
    "notes": [
-    "Behoben: Einstellungen → Live-Meter-Addon meldete fälschlich „Die mitgelieferte DLL (2.15) ist älter als 2.15.1 – bitte das Komplett-Paket laden“. Das Programm las nur die ersten zwei Stellen der Addon-Version; jetzt wird die volle Version (z. B. 2.15.1) erkannt und angezeigt. Steht dort „Installiert ist 2.15“, setzt „Addon aktualisieren“ (bei geschlossenem Spiel) die 2.15.1 ein"
+    "Behoben: Logs wurden nicht automatisch umgewandelt, obwohl der Schalter an war – das Umwandeln im Hintergrund startete erst nach einem Klick auf „Alte Logs umwandeln“ und war nach jedem Neustart wieder aus. Jetzt läuft es ab dem Programmstart",
+    "Behoben: Wer die Spielsprache von Guild Wars 2 wechselt, bekommt von arcdps neue Ordnernamen (z. B. „Standard Kitty Golem“ statt des deutschen Namens) – Golem-Logs wurden dann teils nicht gefunden oder landeten als falscher Abend in der Liste. Jetzt erkennt das Programm die Logs in jeder Spielsprache",
+    "Neu: Elite Insights wandelt auch ältere Logs von selbst um – unter Einstellungen → Grundlagen → „Automatisch umwandeln“ wählbar: nur neue, letzte 7 Tage, letzte 30 Tage (Standard) oder alle. „Alte Logs umwandeln“ braucht es nur noch für ältere",
+    "Neu: Option „Nur umwandeln, wenn der PC nicht benutzt wird“ – startet erst nach 2 Minuten ohne Maus und Tastatur und pausiert, sobald du weiterarbeitest",
+    "Neu: Fortschritt in der Seitenleiste – unten steht, wie viele Logs Elite Insights gerade umwandelt",
+    "Neu: Die Golem-Seite liest neue Golem-Logs von selbst ein, die Abendliste aktualisiert sich nach jeder Umwandlung",
+    "Neu: Datum wechseln bei „Abend auswerten“ bzw. „Tag auswerten“ wertet sofort aus – ohne „Analysieren“",
+    "Neu: Beginnt im Live-Modus ein neuer Abend bzw. Tag, öffnet ihn das Programm automatisch (abschaltbar)"
    ],
    "notes_en": [
-    "Fixed: Settings → Live meter addon wrongly said “The bundled DLL (2.15) is older than 2.15.1 – please download the full package”. The program only read the first two digits of the addon version; it now recognises and shows the full version (e.g. 2.15.1). If it says “Installed is 2.15”, “Update addon” (with the game closed) puts 2.15.1 in place"
+    "Fixed: logs were not converted automatically although the switch was on – background conversion only started after clicking “Convert old logs” and was off again after every restart. It now runs from program start",
+    "Fixed: switching the Guild Wars 2 game language makes arcdps use new folder names – golem logs were then sometimes not found or showed up as a wrong evening in the list. The program now recognises the logs in every game language",
+    "New: Elite Insights also converts older logs by itself – choose under Settings → Basics → “Convert automatically”: new only, last 7 days, last 30 days (default) or all. “Convert old logs” is now only needed for anything older",
+    "New: option “Only convert while the PC is not in use” – starts only after 2 minutes without mouse and keyboard and pauses as soon as you carry on working",
+    "New: progress in the sidebar – shows how many logs Elite Insights is converting right now",
+    "New: the golem page loads new golem logs by itself, and the evening list refreshes after every conversion",
+    "New: changing the date in “Analyze evening” or “Analyze day” analyses it straight away – no need to click “Analyze”",
+    "New: when a new evening or day starts in live mode, the program opens it automatically (can be turned off)"
    ],
    "runtime": 2,
-   "src": "0adc4654c0b02a988c33e814b58509fe1d32da102445df66fa3d26f473444f84",
+   "src": "8dc7c36f37cef034776dca1309e03a398928e88e9175cab3a16095ba6bfb6b0b",
    "app": {
-    "url": "downloads/0.11.8/app-0.11.8.zip",
-    "sha256": "7eb43cca73257f254bb2c47c7c32ed146b3b53f6bbca9b91bbed197c22968c55",
-    "size": 5125900,
-    "sig": "33f7bb296e38acfc4c93a37f6b5a31baa4221b83819ac0e96bd862ab865f172ba500dfe62101065f4a10eab99df8b93757f20b8b7b75abdcd780a6c57fc56403"
+    "url": "downloads/0.11.9/app-0.11.9.zip",
+    "sha256": "baa60e6a56f809affacb6ad8303db8fedb8583d8d333ea6e234ec437fa9ba482",
+    "size": 5132938,
+    "sig": "594b92c3050a534e2f9ebb181eef23bb3c370c3a4ee6873f5b7d62a97145d7df0dd10d6238d1bcd3cfb2dcf925eaf2c09bb97c6b1b4e7969942be1addbe30107"
    },
    "full": {
-    "url": "downloads/0.11.8/NPG-Log-Analyzer-0.11.8.zip",
-    "sha256": "edfd182ad91e8c636b21235e3d8f1bfd18de05e2698441615c693481cdd0617c",
-    "size": 21288039
+    "url": "downloads/0.11.9/NPG-Log-Analyzer-0.11.9.zip",
+    "sha256": "5982899d543dd1c0c6fa958d22c7127571885b23ca19f0010bcd2caacec3ec76",
+    "size": 21295077
    }
   }
  },
  "addon": {
   "version": "2.15.1",
-  "url": "downloads/0.11.8/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.9/NPG_LiveBridge.dll",
   "sha256": "bd8fcf57e381f6cc75963bcfd266a160505198022da5a03b16d6daf5bbd46d73",
   "size": 4144128
  },
  "history": [
+  {
+   "version": "0.11.9",
+   "label": "0.11.9 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Behoben: Logs wurden nicht automatisch umgewandelt, obwohl der Schalter an war – das Umwandeln im Hintergrund startete erst nach einem Klick auf „Alte Logs umwandeln“ und war nach jedem Neustart wieder aus. Jetzt läuft es ab dem Programmstart",
+    "Behoben: Wer die Spielsprache von Guild Wars 2 wechselt, bekommt von arcdps neue Ordnernamen (z. B. „Standard Kitty Golem“ statt des deutschen Namens) – Golem-Logs wurden dann teils nicht gefunden oder landeten als falscher Abend in der Liste. Jetzt erkennt das Programm die Logs in jeder Spielsprache",
+    "Neu: Elite Insights wandelt auch ältere Logs von selbst um – unter Einstellungen → Grundlagen → „Automatisch umwandeln“ wählbar: nur neue, letzte 7 Tage, letzte 30 Tage (Standard) oder alle. „Alte Logs umwandeln“ braucht es nur noch für ältere",
+    "Neu: Option „Nur umwandeln, wenn der PC nicht benutzt wird“ – startet erst nach 2 Minuten ohne Maus und Tastatur und pausiert, sobald du weiterarbeitest",
+    "Neu: Fortschritt in der Seitenleiste – unten steht, wie viele Logs Elite Insights gerade umwandelt",
+    "Neu: Die Golem-Seite liest neue Golem-Logs von selbst ein, die Abendliste aktualisiert sich nach jeder Umwandlung",
+    "Neu: Datum wechseln bei „Abend auswerten“ bzw. „Tag auswerten“ wertet sofort aus – ohne „Analysieren“",
+    "Neu: Beginnt im Live-Modus ein neuer Abend bzw. Tag, öffnet ihn das Programm automatisch (abschaltbar)"
+   ],
+   "notes_en": [
+    "Fixed: logs were not converted automatically although the switch was on – background conversion only started after clicking “Convert old logs” and was off again after every restart. It now runs from program start",
+    "Fixed: switching the Guild Wars 2 game language makes arcdps use new folder names – golem logs were then sometimes not found or showed up as a wrong evening in the list. The program now recognises the logs in every game language",
+    "New: Elite Insights also converts older logs by itself – choose under Settings → Basics → “Convert automatically”: new only, last 7 days, last 30 days (default) or all. “Convert old logs” is now only needed for anything older",
+    "New: option “Only convert while the PC is not in use” – starts only after 2 minutes without mouse and keyboard and pauses as soon as you carry on working",
+    "New: progress in the sidebar – shows how many logs Elite Insights is converting right now",
+    "New: the golem page loads new golem logs by itself, and the evening list refreshes after every conversion",
+    "New: changing the date in “Analyze evening” or “Analyze day” analyses it straight away – no need to click “Analyze”",
+    "New: when a new evening or day starts in live mode, the program opens it automatically (can be turned off)"
+   ]
+  },
   {
    "version": "0.11.8",
    "label": "0.11.8 Beta",
@@ -549,5 +589,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T20:43:19"
+ "updated": "2026-12-05T21:21:17"
 }
