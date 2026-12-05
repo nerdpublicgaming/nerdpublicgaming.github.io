@@ -1,51 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.6",
-   "label": "0.11.6 Beta",
+   "version": "0.11.7",
+   "label": "0.11.7 Beta",
    "date": "2026-12-05",
    "notes": [
-    "Neu: Combat Replay – jeden Guild-Wars-2-Versuch direkt im Programm abspielen, wie bei dps.report, nur übersichtlicher: Karte mit Spielern, Boss und Boss-Angriffen, Live-Schaden-Tabelle, Spielerkarten mit Leben, Boons und Skills, Boss-Leben und Breakbar mit Sprungknöpfen zu Phasen und Breakbars, Skill-Leiste, Zeitleiste mit Zoom und Hinweisen, Mechanik-Treffer blinken auf der Karte (Einstieg: „▶ Replay“ unter den Boss-Kacheln, in „Alle Versuche“ und im Archiv)",
-    "Neu im Replay: Tode und Mechaniken anspringen, Spieler-Fokus mit Reichweiten-Kreisen, Geist (euer bester Kill zum Vergleich darübergelegt), Todes-Karte aller Versuche eines Bosses und Ausschnitte als GIF oder Video speichern (Ordner unter Einstellungen → Grundlagen → „Replay-Clips“)",
-    "Neu: Demo-Modus mit Beispieldaten und geführter Tour – das Programm ausprobieren, auch ohne eigene Logs (Einrichtung, Seitenleiste „Tour starten“, Einstellungen → Über)",
-    "Neu: „Was ist neu?“ nach jedem Update – die Versionsnummer anklicken zeigt alle Änderungen",
-    "Neu: Fehler melden – erstellt ein ZIP mit allem Nötigen (Namen auf Wunsch unkenntlich) und öffnet eine E-Mail an uns (Seitenleiste, Einstellungen → Über)",
-    "Neu: Hilfe statt leerer Seiten – das Programm prüft, warum nichts angezeigt wird, und sagt, was zu tun ist",
-    "Neu: Live-Modus für beide Spiele standardmäßig an, beim Start wird der neueste Abend bzw. Tag automatisch ausgewertet (abschaltbar unter Einstellungen → Grundlagen)",
-    "Verbessert: Elite Insights – verständliche Fehlermeldungen, kaputte Logs werden übersprungen statt immer wieder versucht, fehlendes .NET 10 wird erkannt und kann per Knopf installiert werden, Hinweis bei Windows „Überwachter Ordnerzugriff“"
+    "Neu: Ingame-Meter im Stil von „Details!“ (Addon 2.15.1, kommt über Nexus) – neues Standard-Design „Details-Stil“ mit Titelleiste und Icon-Knöpfen, großes Optionsfenster mit Suche, 60 Schriften, Profile und Vorlagen (Classic und Waifumania bleiben wählbar)",
+    "Neu im Ingame-Meter: „Gesamt“ über mehrere Kämpfe, Trash-Kämpfe zusammengefasst und ein großes Spieler-Fenster per Klick auf eine Zeile (Skills, Ziele, Phasen, Schadenskurve, erlittener Schaden, Vergleich mit gleicher Klasse)",
+    "Neu: Tode & Recap – jeder Down und Tod mit Ursache, Klick zeigt die letzten 10 Sekunden mit Lebenskurve und Treffern; dazu „Erlitten nach Skill“: welche Boss-Angriffe die Gruppe am meisten treffen (im Spiel und im Live-Meter des Programms)",
+    "Neu: Ingame-Fenster aneinander andocken, Abstand zwischen den Balken einstellbar, Tabellen passen sich schmalen Fenstern an, Farbrad für die Fensterfarbe",
+    "Neu: Gegner-Skills haben jetzt Namen statt „Skill #…“ – über die GW2-API, eine eingebaute Liste aus Elite Insights und aus euren eigenen Berichten",
+    "Neu: Design „Fairy“ im Ingame-Meter – Pastell-Hintergrund, leuchtender Rahmen mit Flügeln, Schmetterlinge an den Balken und Glitzer, Helligkeit einstellbar (Zahnrad → Optionen → Designs & Schriften)",
+    "Neu: Golem-Training nach Klasse und Build – Builds werden erkannt und verglichen, eigene Namen und Ziele pro Build",
+    "Neu: Hinweis im Ingame-Fenster, wenn arcdps nicht gefunden wird"
    ],
    "notes_en": [
-    "New: Combat Replay – play back every Guild Wars 2 attempt right in the program, like dps.report but clearer: map with players, boss and boss attacks, live damage table, player cards with health, boons and skills, boss health and breakbar with jump buttons to phases and breakbars, skill bar, timeline with zoom and hints, mechanic hits flash on the map (open it with “▶ Replay” below the boss tiles, in “All attempts” and in the archive)",
-    "New in the replay: jump to deaths and mechanics, player focus with range circles, ghost (your best kill laid over it for comparison), death map of all attempts on a boss and save clips as GIF or video (folder under Settings → Basics → “Replay clips”)",
-    "New: demo mode with sample data and a guided tour – try the program even without your own logs (setup, sidebar “Start tour”, Settings → About)",
-    "New: “What's new?” after every update – click the version number to see all changes",
-    "New: report a bug – creates a ZIP with everything needed (names hidden if you like) and opens an e-mail to us (sidebar, Settings → About)",
-    "New: help instead of empty pages – the program checks why nothing is shown and tells you what to do",
-    "New: live mode on by default for both games, the newest evening or day is analyzed automatically at start (can be switched off under Settings → Basics)",
-    "Improved: Elite Insights – clear error messages, broken logs are skipped instead of retried over and over, missing .NET 10 is detected and can be installed with one click, hint for Windows “Controlled folder access”"
+    "New: in-game meter in the style of “Details!” (addon 2.15.1, arrives via Nexus) – new default design “Details style” with title bar and icon buttons, large options window with search, 60 fonts, profiles and presets (Classic and Waifumania are still available)",
+    "New in the in-game meter: “Total” across several fights, trash fights grouped together and a large player window by clicking a row (skills, targets, phases, damage curve, damage taken, comparison with the same class)",
+    "New: deaths & recap – every down and death with its cause, click to see the last 10 seconds with health curve and hits; plus “Taken by skill”: which boss attacks hit the group the most (in game and in the program's live meter)",
+    "New: dock in-game windows to each other, adjustable spacing between bars, tables adapt to narrow windows, colour wheel for the window colour",
+    "New: enemy skills now have names instead of “Skill #…” – via the GW2 API, a built-in list from Elite Insights and from your own reports",
+    "New: “Fairy” design for the in-game meter – pastel background, glowing frame with wings, butterflies on the bars and glitter, adjustable brightness (gear → Options → Designs & fonts)",
+    "New: golem training by class and build – builds are recognised and compared, with your own names and targets per build",
+    "New: notice in the in-game window when arcdps is not found"
    ],
    "runtime": 2,
-   "src": "26be16a27613b73dad395072bf0542ca093fd04a9595e35e472822fb3f15d261",
+   "src": "e61df9288a208e936c4082ad256514e6b2398a0ea02308706a61600794b36a66",
    "app": {
-    "url": "downloads/0.11.6/app-0.11.6.zip",
-    "sha256": "8fa80a2ba32045068e92c1b7dec0db2ae19c9fe13097757c4955c9a8410d9332",
-    "size": 3593302,
-    "sig": "c9fdee8c1fa33e97d2f954c3ef27883c23c955eb08f58efd7afd0f23cf7ddc23fb3d2fda35768c03301cc1a7161734fb5f882fa8d49bc8a2653bbd9c147c7504"
+    "url": "downloads/0.11.7/app-0.11.7.zip",
+    "sha256": "aec2585c1eafcb06dc7091445d5a95b98892afa3fc457586f937e3324a555479",
+    "size": 5125416,
+    "sig": "7b3023906455986366d8f96076f9c2e8ebd76fc0f4ac0a41fb2e623258e9623cb56900b06885a63b8d7952d0afcacf02b96f6c9128fdec340e890a3fbbd9ae07"
    },
    "full": {
-    "url": "downloads/0.11.6/NPG-Log-Analyzer-0.11.6.zip",
-    "sha256": "a688d91034bfbb5aab835b5e97941c550b5a5aaa7d9995c945ec9184160c0d38",
-    "size": 18308181
+    "url": "downloads/0.11.7/NPG-Log-Analyzer-0.11.7.zip",
+    "sha256": "2dde23f34d8e6ac446a324ffa56e36bcb6587acb9fcd720b64a9d9cd31cc47e8",
+    "size": 21287555
    }
   }
  },
  "addon": {
-  "version": "2.11",
-  "url": "downloads/0.11.6/NPG_LiveBridge.dll",
-  "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
-  "size": 1291264
+  "version": "2.15.1",
+  "url": "downloads/0.11.7/NPG_LiveBridge.dll",
+  "sha256": "bd8fcf57e381f6cc75963bcfd266a160505198022da5a03b16d6daf5bbd46d73",
+  "size": 4144128
  },
  "history": [
+  {
+   "version": "0.11.7",
+   "label": "0.11.7 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Neu: Ingame-Meter im Stil von „Details!“ (Addon 2.15.1, kommt über Nexus) – neues Standard-Design „Details-Stil“ mit Titelleiste und Icon-Knöpfen, großes Optionsfenster mit Suche, 60 Schriften, Profile und Vorlagen (Classic und Waifumania bleiben wählbar)",
+    "Neu im Ingame-Meter: „Gesamt“ über mehrere Kämpfe, Trash-Kämpfe zusammengefasst und ein großes Spieler-Fenster per Klick auf eine Zeile (Skills, Ziele, Phasen, Schadenskurve, erlittener Schaden, Vergleich mit gleicher Klasse)",
+    "Neu: Tode & Recap – jeder Down und Tod mit Ursache, Klick zeigt die letzten 10 Sekunden mit Lebenskurve und Treffern; dazu „Erlitten nach Skill“: welche Boss-Angriffe die Gruppe am meisten treffen (im Spiel und im Live-Meter des Programms)",
+    "Neu: Ingame-Fenster aneinander andocken, Abstand zwischen den Balken einstellbar, Tabellen passen sich schmalen Fenstern an, Farbrad für die Fensterfarbe",
+    "Neu: Gegner-Skills haben jetzt Namen statt „Skill #…“ – über die GW2-API, eine eingebaute Liste aus Elite Insights und aus euren eigenen Berichten",
+    "Neu: Design „Fairy“ im Ingame-Meter – Pastell-Hintergrund, leuchtender Rahmen mit Flügeln, Schmetterlinge an den Balken und Glitzer, Helligkeit einstellbar (Zahnrad → Optionen → Designs & Schriften)",
+    "Neu: Golem-Training nach Klasse und Build – Builds werden erkannt und verglichen, eigene Namen und Ziele pro Build",
+    "Neu: Hinweis im Ingame-Fenster, wenn arcdps nicht gefunden wird"
+   ],
+   "notes_en": [
+    "New: in-game meter in the style of “Details!” (addon 2.15.1, arrives via Nexus) – new default design “Details style” with title bar and icon buttons, large options window with search, 60 fonts, profiles and presets (Classic and Waifumania are still available)",
+    "New in the in-game meter: “Total” across several fights, trash fights grouped together and a large player window by clicking a row (skills, targets, phases, damage curve, damage taken, comparison with the same class)",
+    "New: deaths & recap – every down and death with its cause, click to see the last 10 seconds with health curve and hits; plus “Taken by skill”: which boss attacks hit the group the most (in game and in the program's live meter)",
+    "New: dock in-game windows to each other, adjustable spacing between bars, tables adapt to narrow windows, colour wheel for the window colour",
+    "New: enemy skills now have names instead of “Skill #…” – via the GW2 API, a built-in list from Elite Insights and from your own reports",
+    "New: “Fairy” design for the in-game meter – pastel background, glowing frame with wings, butterflies on the bars and glitter, adjustable brightness (gear → Options → Designs & fonts)",
+    "New: golem training by class and build – builds are recognised and compared, with your own names and targets per build",
+    "New: notice in the in-game window when arcdps is not found"
+   ]
+  },
   {
    "version": "0.11.6",
    "label": "0.11.6 Beta",
@@ -525,5 +551,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:04:04"
+ "updated": "2026-12-05T20:33:36"
 }
