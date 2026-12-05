@@ -1,37 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.5",
-   "label": "0.11.5 Beta",
+   "version": "0.11.6",
+   "label": "0.11.6 Beta",
    "date": "2026-12-05",
    "notes": [
-    "Behoben: Der Guild-Wars-2-Spielordner (Einstellungen → Grundlagen → Live-Meter-Addon) wurde beim Speichern nicht übernommen – z. B. bei einer Installation auf Laufwerk D: sprang das Feld wieder auf leer und meldete „nicht gefunden“. Jetzt merkt sich das Programm den Ordner beim Speichern und sobald „Prüfen“ ihn findet"
+    "Neu: Combat Replay – jeden Guild-Wars-2-Versuch direkt im Programm abspielen, wie bei dps.report, nur übersichtlicher: Karte mit Spielern, Boss und Boss-Angriffen, Live-Schaden-Tabelle, Spielerkarten mit Leben, Boons und Skills, Boss-Leben und Breakbar mit Sprungknöpfen zu Phasen und Breakbars, Skill-Leiste, Zeitleiste mit Zoom und Hinweisen, Mechanik-Treffer blinken auf der Karte (Einstieg: „▶ Replay“ unter den Boss-Kacheln, in „Alle Versuche“ und im Archiv)",
+    "Neu im Replay: Tode und Mechaniken anspringen, Spieler-Fokus mit Reichweiten-Kreisen, Geist (euer bester Kill zum Vergleich darübergelegt), Todes-Karte aller Versuche eines Bosses und Ausschnitte als GIF oder Video speichern (Ordner unter Einstellungen → Grundlagen → „Replay-Clips“)",
+    "Neu: Demo-Modus mit Beispieldaten und geführter Tour – das Programm ausprobieren, auch ohne eigene Logs (Einrichtung, Seitenleiste „Tour starten“, Einstellungen → Über)",
+    "Neu: „Was ist neu?“ nach jedem Update – die Versionsnummer anklicken zeigt alle Änderungen",
+    "Neu: Fehler melden – erstellt ein ZIP mit allem Nötigen (Namen auf Wunsch unkenntlich) und öffnet eine E-Mail an uns (Seitenleiste, Einstellungen → Über)",
+    "Neu: Hilfe statt leerer Seiten – das Programm prüft, warum nichts angezeigt wird, und sagt, was zu tun ist",
+    "Neu: Live-Modus für beide Spiele standardmäßig an, beim Start wird der neueste Abend bzw. Tag automatisch ausgewertet (abschaltbar unter Einstellungen → Grundlagen)",
+    "Verbessert: Elite Insights – verständliche Fehlermeldungen, kaputte Logs werden übersprungen statt immer wieder versucht, fehlendes .NET 10 wird erkannt und kann per Knopf installiert werden, Hinweis bei Windows „Überwachter Ordnerzugriff“"
    ],
    "notes_en": [
-    "Fixed: the Guild Wars 2 game folder (Settings → Basics → Live meter addon) was not kept when saving – e.g. with an installation on drive D: the field went blank again and said “not found”. The program now remembers the folder when saving and as soon as “Check” finds it"
+    "New: Combat Replay – play back every Guild Wars 2 attempt right in the program, like dps.report but clearer: map with players, boss and boss attacks, live damage table, player cards with health, boons and skills, boss health and breakbar with jump buttons to phases and breakbars, skill bar, timeline with zoom and hints, mechanic hits flash on the map (open it with “▶ Replay” below the boss tiles, in “All attempts” and in the archive)",
+    "New in the replay: jump to deaths and mechanics, player focus with range circles, ghost (your best kill laid over it for comparison), death map of all attempts on a boss and save clips as GIF or video (folder under Settings → Basics → “Replay clips”)",
+    "New: demo mode with sample data and a guided tour – try the program even without your own logs (setup, sidebar “Start tour”, Settings → About)",
+    "New: “What's new?” after every update – click the version number to see all changes",
+    "New: report a bug – creates a ZIP with everything needed (names hidden if you like) and opens an e-mail to us (sidebar, Settings → About)",
+    "New: help instead of empty pages – the program checks why nothing is shown and tells you what to do",
+    "New: live mode on by default for both games, the newest evening or day is analyzed automatically at start (can be switched off under Settings → Basics)",
+    "Improved: Elite Insights – clear error messages, broken logs are skipped instead of retried over and over, missing .NET 10 is detected and can be installed with one click, hint for Windows “Controlled folder access”"
    ],
    "runtime": 2,
-   "src": "9653940a92c6221e8a92ceac8c18421a69b15a90c0a2f0ae6c4ea327b8b446d1",
+   "src": "26be16a27613b73dad395072bf0542ca093fd04a9595e35e472822fb3f15d261",
    "app": {
-    "url": "downloads/0.11.5/app-0.11.5.zip",
-    "sha256": "fed8c753654ba118f425b4473e94eb6dec5155b7b433b39ad6d48b5680b4a8c5",
-    "size": 3441815,
-    "sig": "b46eb47091fe559dae55b216c09ee3b755d1635b8f8cf710b59b21bb0d6eab3f231ae9f5326801e904e1bf8f1cf773b51250e3ce0a540cea12578a8d9d57400a"
+    "url": "downloads/0.11.6/app-0.11.6.zip",
+    "sha256": "8fa80a2ba32045068e92c1b7dec0db2ae19c9fe13097757c4955c9a8410d9332",
+    "size": 3593302,
+    "sig": "c9fdee8c1fa33e97d2f954c3ef27883c23c955eb08f58efd7afd0f23cf7ddc23fb3d2fda35768c03301cc1a7161734fb5f882fa8d49bc8a2653bbd9c147c7504"
    },
    "full": {
-    "url": "downloads/0.11.5/NPG-Log-Analyzer-0.11.5.zip",
-    "sha256": "6a3ce53343fcc75db785622517805609d090e18bc042d395de9e43fb6e54fcb7",
-    "size": 18156484
+    "url": "downloads/0.11.6/NPG-Log-Analyzer-0.11.6.zip",
+    "sha256": "a688d91034bfbb5aab835b5e97941c550b5a5aaa7d9995c945ec9184160c0d38",
+    "size": 18308181
    }
   }
  },
  "addon": {
   "version": "2.11",
-  "url": "downloads/0.11.5/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.6/NPG_LiveBridge.dll",
   "sha256": "4aea5370a5c78f63456c5fa4136afc4d894dc6f47cf7984de369b51120876f6b",
   "size": 1291264
  },
  "history": [
+  {
+   "version": "0.11.6",
+   "label": "0.11.6 Beta",
+   "date": "2026-12-05",
+   "channel": "beta",
+   "notes": [
+    "Neu: Combat Replay – jeden Guild-Wars-2-Versuch direkt im Programm abspielen, wie bei dps.report, nur übersichtlicher: Karte mit Spielern, Boss und Boss-Angriffen, Live-Schaden-Tabelle, Spielerkarten mit Leben, Boons und Skills, Boss-Leben und Breakbar mit Sprungknöpfen zu Phasen und Breakbars, Skill-Leiste, Zeitleiste mit Zoom und Hinweisen, Mechanik-Treffer blinken auf der Karte (Einstieg: „▶ Replay“ unter den Boss-Kacheln, in „Alle Versuche“ und im Archiv)",
+    "Neu im Replay: Tode und Mechaniken anspringen, Spieler-Fokus mit Reichweiten-Kreisen, Geist (euer bester Kill zum Vergleich darübergelegt), Todes-Karte aller Versuche eines Bosses und Ausschnitte als GIF oder Video speichern (Ordner unter Einstellungen → Grundlagen → „Replay-Clips“)",
+    "Neu: Demo-Modus mit Beispieldaten und geführter Tour – das Programm ausprobieren, auch ohne eigene Logs (Einrichtung, Seitenleiste „Tour starten“, Einstellungen → Über)",
+    "Neu: „Was ist neu?“ nach jedem Update – die Versionsnummer anklicken zeigt alle Änderungen",
+    "Neu: Fehler melden – erstellt ein ZIP mit allem Nötigen (Namen auf Wunsch unkenntlich) und öffnet eine E-Mail an uns (Seitenleiste, Einstellungen → Über)",
+    "Neu: Hilfe statt leerer Seiten – das Programm prüft, warum nichts angezeigt wird, und sagt, was zu tun ist",
+    "Neu: Live-Modus für beide Spiele standardmäßig an, beim Start wird der neueste Abend bzw. Tag automatisch ausgewertet (abschaltbar unter Einstellungen → Grundlagen)",
+    "Verbessert: Elite Insights – verständliche Fehlermeldungen, kaputte Logs werden übersprungen statt immer wieder versucht, fehlendes .NET 10 wird erkannt und kann per Knopf installiert werden, Hinweis bei Windows „Überwachter Ordnerzugriff“"
+   ],
+   "notes_en": [
+    "New: Combat Replay – play back every Guild Wars 2 attempt right in the program, like dps.report but clearer: map with players, boss and boss attacks, live damage table, player cards with health, boons and skills, boss health and breakbar with jump buttons to phases and breakbars, skill bar, timeline with zoom and hints, mechanic hits flash on the map (open it with “▶ Replay” below the boss tiles, in “All attempts” and in the archive)",
+    "New in the replay: jump to deaths and mechanics, player focus with range circles, ghost (your best kill laid over it for comparison), death map of all attempts on a boss and save clips as GIF or video (folder under Settings → Basics → “Replay clips”)",
+    "New: demo mode with sample data and a guided tour – try the program even without your own logs (setup, sidebar “Start tour”, Settings → About)",
+    "New: “What's new?” after every update – click the version number to see all changes",
+    "New: report a bug – creates a ZIP with everything needed (names hidden if you like) and opens an e-mail to us (sidebar, Settings → About)",
+    "New: help instead of empty pages – the program checks why nothing is shown and tells you what to do",
+    "New: live mode on by default for both games, the newest evening or day is analyzed automatically at start (can be switched off under Settings → Basics)",
+    "Improved: Elite Insights – clear error messages, broken logs are skipped instead of retried over and over, missing .NET 10 is detected and can be installed with one click, hint for Windows “Controlled folder access”"
+   ]
+  },
   {
    "version": "0.11.5",
    "label": "0.11.5 Beta",
@@ -485,5 +525,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T01:05:47"
+ "updated": "2026-12-05T14:04:04"
 }
