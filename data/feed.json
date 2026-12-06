@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-05T23:54:54.086Z",
+  "updated": "2026-12-06T01:36:22.516Z",
   "live": {
     "isLive": false,
     "lastSeen": "2026-12-04T23:38:40.382Z"
   },
   "videos": [
+    {
+      "id": "fi0Fcd7zzmw",
+      "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Building addons and Software for MM",
+      "published": "2026-12-06T00:01:02+00:00",
+      "views": 0,
+      "thumb": "data/thumbs/yt-fi0Fcd7zzmw.jpg"
+    },
+    {
+      "id": "7zxmnOtpN8g",
+      "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Building addons and Software for MM",
+      "published": "2026-12-05T23:53:52+00:00",
+      "views": 0,
+      "thumb": "data/thumbs/yt-7zxmnOtpN8g.jpg"
+    },
     {
       "id": "bknXmkaqCLk",
       "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Ich muss raid leaden OMG!",
@@ -46,20 +60,6 @@
       "published": "2026-10-09T22:41:39+00:00",
       "views": 83,
       "thumb": "data/thumbs/yt-hGNI68697wg.jpg"
-    },
-    {
-      "id": "ofgHML7sNdY",
-      "title": "[ger/eng] No Caps, Just Progress 👑 | Endless Summer Ring Vorbereitung!",
-      "published": "2026-10-04T20:31:54+00:00",
-      "views": 84,
-      "thumb": "data/thumbs/yt-ofgHML7sNdY.jpg"
-    },
-    {
-      "id": "FGdnvshdhz4",
-      "title": "[ger/eng] No Caps, Just Progress 👑 | Regalia & Raid Night!",
-      "published": "2026-09-19T19:55:22+00:00",
-      "views": 75,
-      "thumb": "data/thumbs/yt-FGdnvshdhz4.jpg"
     }
   ],
   "clips": []
