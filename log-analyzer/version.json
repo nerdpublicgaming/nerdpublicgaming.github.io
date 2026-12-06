@@ -1,37 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.11",
-   "label": "0.11.11 Beta",
+   "version": "0.11.12",
+   "label": "0.11.12 Beta",
    "date": "2026-12-06",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.20): Beschreibung und Lademeldung in Nexus jetzt auf Englisch – Vorbereitung für den Eintrag in der offiziellen Nexus-Addon-Library (Strg + O → Addon Library). Sonst keine Änderung."
+    "Ingame-Meter (NPG Live Bridge 2.21): die Streamer-Leiste zeigt Skill-Icons jetzt auch ohne laufendes Programm – das Addon holt sie dann direkt von der offiziellen GW2-API (einmal pro Skill, danach gemerkt)",
+    "Behoben im Ingame-Meter: der Hinweis „arcdps nicht gefunden“ konnte erscheinen, obwohl arcdps lief"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.20): description and load message in Nexus are now in English – preparation for the listing in the official Nexus addon library (Ctrl + O → Addon Library). No other changes."
+    "In-game meter (NPG Live Bridge 2.21): the streamer bar now shows skill icons even without the program running – the add-on then loads them directly from the official GW2 API (once per skill, then remembered)",
+    "Fixed in the in-game meter: the hint “arcdps not found” could appear although arcdps was running"
    ],
    "runtime": 2,
-   "src": "23558bb4657e7b96891f360cba9189e05c0f9ff8bb211cc152792d3edf6de8c8",
+   "src": "9dd2acb7d8e320a17387229c4c7683a430243541a4bb9ef03ec38f1112af903f",
    "app": {
-    "url": "downloads/0.11.11/app-0.11.11.zip",
-    "sha256": "665f1a31eb602a37e5fc081778bc0262b62b69af0dffd47d08772b6aed8f26f1",
-    "size": 5446467,
-    "sig": "6e2f2e25ea10fd32de3de52768d7f822d43cc740d21336b9f77c6d565f2733e128996ec2e3cf8b4b3f1bf995c27e87379aaba63198c696b68968e153536ad80b"
+    "url": "downloads/0.11.12/app-0.11.12.zip",
+    "sha256": "39271ee35061336414c7703484d7475d7e35dcd1667da41b9aace018eb5f9b51",
+    "size": 5448479,
+    "sig": "5fdacadcfad28a70a5d3712f89c4784c665ef7118670a576e9396553869d67ab189d59a165286bd5b7acfbe879e915eaa0141d20278c06507723d116c0026e04"
    },
    "full": {
-    "url": "downloads/0.11.11/NPG-Log-Analyzer-0.11.11.zip",
-    "sha256": "a4d94b0fd84acbfa6db18f188f2a5802397da707ae09c5fe5a3580d2fb7fc303",
-    "size": 21751146
+    "url": "downloads/0.11.12/NPG-Log-Analyzer-0.11.12.zip",
+    "sha256": "ccf527222b5a41ac9ef57e16e5a5ab146137215987b7ecf18d77075819b71e2c",
+    "size": 21755164
    }
   }
  },
  "addon": {
-  "version": "2.20",
-  "url": "downloads/0.11.11/NPG_LiveBridge.dll",
-  "sha256": "dcbaef8c9ed5d2ca04c96265041c4544f3ba627bf0c78d53dd9cb5c1ca3f6cf6",
-  "size": 4426752
+  "version": "2.21",
+  "url": "downloads/0.11.12/NPG_LiveBridge.dll",
+  "sha256": "e563083c8ca13b2a067e27c3ad4ec28e8eca05a16e011c2077c9bdc5ff993938",
+  "size": 4437504
  },
  "history": [
+  {
+   "version": "0.11.12",
+   "label": "0.11.12 Beta",
+   "date": "2026-12-06",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Meter (NPG Live Bridge 2.21): die Streamer-Leiste zeigt Skill-Icons jetzt auch ohne laufendes Programm – das Addon holt sie dann direkt von der offiziellen GW2-API (einmal pro Skill, danach gemerkt)",
+    "Behoben im Ingame-Meter: der Hinweis „arcdps nicht gefunden“ konnte erscheinen, obwohl arcdps lief"
+   ],
+   "notes_en": [
+    "In-game meter (NPG Live Bridge 2.21): the streamer bar now shows skill icons even without the program running – the add-on then loads them directly from the official GW2 API (once per skill, then remembered)",
+    "Fixed in the in-game meter: the hint “arcdps not found” could appear although arcdps was running"
+   ]
+  },
   {
    "version": "0.11.11",
    "label": "0.11.11 Beta",
@@ -587,5 +603,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:14:30"
+ "updated": "2026-12-06T16:43:11"
 }
