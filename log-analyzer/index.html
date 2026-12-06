@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NPG Log Analyzer – NerdPublic Gaming</title>
-<meta name="description" content="NPG Log Analyzer: kostenlose Abend-Auswertung deiner Guild-Wars-2-Logs mit Wingman-Vergleich, Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor, Golem-Training – Open Beta.">
+<meta name="description" content="NPG Log Analyzer: kostenlose Abend-Auswertung deiner Guild-Wars-2- und Lost-Ark-Logs – Wingman- bzw. lostark.bible-Vergleich, Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor, Golem-Training – Open Beta.">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../style.css">
@@ -63,6 +63,7 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
       <div class="dd-menu" id="ddMenuLoa">
         <a class="dd-all" href="../lost-ark/index.html">Lost-Ark-Guides</a>
         <a class="dd-all" href="../loa-kill-zeiten.html">Unsere Raid-Zeiten</a>
+        <div class="dd-group"><a class="dd-head" href="../lost-ark/index.html">Raids</a><a href="../lost-ark/serca.html">Shadow Raid · Serca</a><a href="../lost-ark/belgardin.html">Shadow Raid · Belgardin</a></div>
       </div>
     </div>
     <a href="../log-analyzer/index.html" aria-current="page"><span class="nav-long">NPG </span>Log Analyzer</a>
@@ -76,10 +77,10 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
 <div class="crumbs band"><a href="../index.html">Start</a> › <span>NPG Log Analyzer</span></div>
 <section class="g-hero band">
   <div class="g-hero-in">
-    <p class="kick"><span class="l-de">Guild Wars 2 · Werkzeug · Open Beta</span><span class="l-en">Guild Wars 2 · Tool · Open beta</span></p>
+    <p class="kick"><span class="l-de">Guild Wars 2 · Lost Ark · Werkzeug · Open Beta</span><span class="l-en">Guild Wars 2 · Lost Ark · Tool · Open beta</span></p>
     <h1>NPG Log Analyzer</h1>
-    <p class="sub l-en">Analyzes your raid, strike and fractal evenings from your arcdps logs – with Wingman comparison, PDFs and Discord text. Plans your raid evening with your static, shows a live meter in the game (Nexus addon) and on the second monitor, and tracks your progress over weeks. Runs locally on your PC. Available in German and English.</p>
-    <p class="sub l-de">Wertet eure Raid-, Strike- und Fraktal-Abende aus deinen arcdps-Logs aus – mit Wingman-Vergleich, PDFs und Discord-Text. Plant euren Raid-Abend mit der Static, zeigt ein Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor und verfolgt euren Fortschritt über Wochen. Läuft lokal auf deinem PC. Auf Deutsch und Englisch.</p>
+    <p class="sub l-en">Analyzes your raid, strike and fractal evenings from your arcdps logs – with Wingman comparison, PDFs and Discord text. Plans your raid evening with your static, shows a live meter in the game (Nexus addon) and on the second monitor, and tracks your progress over weeks. For Lost Ark it analyzes your raid days from LOA Logs with comparison values from lostark.bible. Runs locally on your PC. Available in German and English.</p>
+    <p class="sub l-de">Wertet eure Raid-, Strike- und Fraktal-Abende aus deinen arcdps-Logs aus – mit Wingman-Vergleich, PDFs und Discord-Text. Plant euren Raid-Abend mit der Static, zeigt ein Live-Meter im Spiel (Nexus-Addon) und auf dem zweiten Monitor und verfolgt euren Fortschritt über Wochen. Für Lost Ark wertet es eure Raid-Tage aus LOA Logs aus – mit Vergleichswerten von lostark.bible. Läuft lokal auf deinem PC. Auf Deutsch und Englisch.</p>
     <div class="la-lang" role="group" aria-label="Sprache / Language"><button data-l="de">Deutsch</button><button data-l="en">English</button></div>
   </div>
 </section>
@@ -101,6 +102,25 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
       <li><b>Golem-Training:</b> Bestwert, Trend, Benchmark-Ziel pro Spec und Rotation gegen deinen besten Versuch.</li>
       <li><b>Komfort:</b> Deutsch und Englisch, Ansicht Einfach/Profi, Windows-Meldung bei neuem Log, Updates im Programm; optional KI-Einschätzung mit eigenem Schlüssel.</li>
     </ul>
+
+    <h2 style="margin-top:22px" id="lost-ark">Lost Ark</h2>
+    <p>Lost Ark ist ein eigener Bereich im Programm (Umschalter oben in der Seitenleiste). Die Kampfdaten kommen aus <a href="https://github.com/snoww/loa-logs" target="_blank" rel="noopener">LOA Logs</a>, die Vergleichswerte von <a href="https://lostark.bible" target="_blank" rel="noopener">lostark.bible</a>.</p>
+    <ul class="la-feat">
+      <li><b>Tag auswerten:</b> pro Gate Versuche, Clear oder Wipe, Bestzeit und erster Clear; jeder Spieler in % vom Spec-Median (rDPS, DPS, nDPS oder uDPS), Supports nach Beitrag und Uptimes.</li>
+      <li><b>Rollen-Check und Zeitleiste:</b> ein Support pro Party?, Boss-HP mit Toden, „Was hat Zeit gekostet?“, MVP, Top 3 und Ziele für das nächste Mal.</li>
+      <li><b>Mehr aus den Daten:</b> Skill-Auswertung (Crit, Back/Front Attack, Casts), Schaden pro Combat Power, Clear-Rate pro Gate und persönliche Tipps.</li>
+      <li><b>Vergleich:</b> mit den Besten deiner Spec, mit deiner eigenen Bestleistung oder zwei beliebige Kämpfe aus dem Archiv („A gegen B“).</li>
+      <li><b>Langzeit:</b> Charaktere mit iLvl und Leistung pro Woche, Spieler &amp; Abzeichen, Raids mit Wochen-Clears und Clear-Quote, Wochenbericht als PDF und Discord-Text.</li>
+      <li><b>Static und Vorbereitung:</b> „Mein Roster“, eure Static, Gates der Woche mit Aufstellung und Partys, <a href="../loa-kill-zeiten.html">Raid-Zeiten für die Homepage</a>.</li>
+      <li><b>Live:</b> Windows-Meldung bei neuem Kampf (Clear, Bestzeit, Boss-HP beim Wipe), automatische Auswertung und OBS-Overlay.</li>
+      <li><b>Archiv:</b> jeder Kampf wird zusätzlich im Programm gesichert – er bleibt, auch wenn du in LOA Logs aufräumst.</li>
+    </ul>
+    <h3>Voraussetzungen für Lost Ark</h3>
+    <ol>
+      <li><b>LOA Logs</b> installieren und beim Spielen mitlaufen lassen. Der NPG Log Analyzer liest dessen Datenbank nur (als Kopie) und verändert dort nichts. Die Einrichtung im Programm sucht den Ordner selbst.</li>
+      <li>Spieldaten wie Skill-Namen, Icons und Raid-Namen kommen aus <b>deiner eigenen LOA-Logs-Installation</b> – sie werden nicht mit dem Programm ausgeliefert.</li>
+      <li>Die Vergleichswerte stellt <a href="https://lostark.bible" target="_blank" rel="noopener">lostark.bible</a> bereit (mit Erlaubnis); sie werden täglich über diese Homepage aktualisiert. Danke an das Team von lostark.bible!</li>
+    </ol>
 
     <h2 style="margin-top:22px">Installation</h2>
     <ol>
@@ -141,6 +161,25 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
       <li><b>Comfort:</b> German and English, Simple/Pro view, Windows notification for new logs, in-program updates; optional AI assessment with your own key.</li>
     </ul>
 
+    <h2 style="margin-top:22px" id="lost-ark-en">Lost Ark</h2>
+    <p>Lost Ark is its own section in the program (switch at the top of the sidebar). Combat data comes from <a href="https://github.com/snoww/loa-logs" target="_blank" rel="noopener">LOA Logs</a>, comparison values from <a href="https://lostark.bible" target="_blank" rel="noopener">lostark.bible</a>.</p>
+    <ul class="la-feat">
+      <li><b>Analyze day:</b> per gate attempts, clear or wipe, best time and first clear; every player in % of the spec median (rDPS, DPS, nDPS or uDPS), supports by contribution and uptimes.</li>
+      <li><b>Role check and timeline:</b> one support per party?, boss HP with deaths, “What cost time?”, MVP, top 3 and goals for next time.</li>
+      <li><b>More from the data:</b> skill analysis (crit, back/front attack, casts), damage per combat power, clear rate per gate and personal tips.</li>
+      <li><b>Comparison:</b> with the best of your spec, with your own personal best or any two fights from the archive (“A vs B”).</li>
+      <li><b>Long term:</b> characters with iLvl and performance per week, players &amp; badges, raids with weekly clears and clear rate, weekly report as PDF and Discord text.</li>
+      <li><b>Static and preparation:</b> “My roster”, your static, this week's gates with line-up and parties, <a href="../loa-kill-zeiten.html">raid times for the homepage</a>.</li>
+      <li><b>Live:</b> Windows notification for new fights (clear, best time, boss HP on a wipe), automatic analysis and OBS overlay.</li>
+      <li><b>Archive:</b> every fight is also stored by the program – it stays even if you clean up LOA Logs.</li>
+    </ul>
+    <h3>Requirements for Lost Ark</h3>
+    <ol>
+      <li>Install <b>LOA Logs</b> and let it run while you play. NPG Log Analyzer only reads its database (as a copy) and never changes anything there. The setup in the program finds the folder by itself.</li>
+      <li>Game data such as skill names, icons and raid names come from <b>your own LOA Logs installation</b> – they are not shipped with the program.</li>
+      <li>Comparison values are provided by <a href="https://lostark.bible" target="_blank" rel="noopener">lostark.bible</a> (with permission) and updated daily via this homepage. Thanks to the lostark.bible team!</li>
+    </ol>
+
     <h2 style="margin-top:22px">Installation</h2>
     <ol>
       <li>Download the ZIP and <b>extract it completely</b> (e.g. to <code>Documents\NPG Log Analyzer</code>).</li>
@@ -177,10 +216,10 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
       <p class="la-small" id="la-sizes"></p>
       <details class="la-small"><summary><span class="l-de">Prüfsummen</span><span class="l-en">Checksums</span> (SHA-256)</summary><p class="la-sha" id="la-sha"></p></details>
       <div class="la-note la-small"><span class="l-de">Open Beta: kostenlos, aber es kann noch hier und da haken. Bitte <a href="#fehler">Fehler melden</a> – danke fürs Ausprobieren!</span><span class="l-en">Open beta: free, but things may still break here and there. Please <a href="#bug">report bugs</a> – thanks for trying it!</span></div>
-      <p class="la-small l-de">Lost Ark ist im Programm als <b>Vorschau</b> enthalten (Auswertung aus LOA Logs, Vergleichswerte nur per Einfügen).</p>
-      <p class="la-small l-en">Lost Ark is included as a <b>preview</b> (analysis from LOA Logs, comparison values only by pasting).</p>
-      <p class="la-small l-de">Fanprojekt, kein offizielles Produkt von ArenaNet oder NCSOFT. Waifumania-Standardbilder von Yumani und Jonor, mit Erlaubnis.</p>
-      <p class="la-small l-en">Fan project, not an official product of ArenaNet or NCSOFT. Default Waifumania images by Yumani and Jonor, used with permission.</p>
+      <p class="la-small l-de"><a href="#lost-ark">Lost Ark</a> ist voll enthalten: Auswertung aus LOA Logs, Vergleichswerte von lostark.bible.</p>
+      <p class="la-small l-en"><a href="#lost-ark-en">Lost Ark</a> is fully included: analysis from LOA Logs, comparison values from lostark.bible.</p>
+      <p class="la-small l-de">Fanprojekt, kein offizielles Produkt von ArenaNet, NCSOFT, Smilegate oder Amazon Games. Waifumania-Standardbilder von Yumani und Jonor, mit Erlaubnis.</p>
+      <p class="la-small l-en">Fan project, not an official product of ArenaNet, NCSOFT, Smilegate or Amazon Games. Default Waifumania images by Yumani and Jonor, used with permission.</p>
     </div>
     <div class="la-box parchment la-hist" style="margin-top:22px">
       <h2><span class="l-de">Was ist neu</span><span class="l-en">What's new</span></h2>
@@ -192,8 +231,8 @@ body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
 </main>
 <footer class="foot band">
   <p>© <span class="year">2026</span> NerdPublic Gaming · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
-  <p class="fine">Guild Wars 2 ist eine Marke von ArenaNet, LLC. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu ArenaNet oder NCSOFT.</p>
-  <p class="fine">Quellen im Programm: arcdps (deltaconnected), Elite Insights, GW2 Wingman, dps.report, offizielle Guild-Wars-2-API, Nexus (Raidcore).</p>
+  <p class="fine">Guild Wars 2 ist eine Marke von ArenaNet, LLC. Lost Ark ist eine Marke von Smilegate RPG. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu ArenaNet, NCSOFT, Smilegate oder Amazon Games.</p>
+  <p class="fine">Quellen im Programm: arcdps (deltaconnected), Elite Insights, GW2 Wingman, dps.report, offizielle Guild-Wars-2-API, Nexus (Raidcore); Lost Ark: LOA Logs, lostark.bible.</p>
 </footer>
 <script src="../nav.js"></script>
 <script>

@@ -1,0 +1,377 @@
+{
+ "slug": "serca",
+ "name": "Serca",
+ "title": "Shadow Raid · Serca",
+ "players": "4 Spieler",
+ "levels": "Normal 1710 · Hard 1730 · Nightmare 1740",
+ "summary": "Gate 1 Serca, die Hexe der Qual, mit ihren Folter-Fallen – Gate 2 Corvus Tul Rak, ihre wahre Gestalt. Mechaniken für Normal und Hard.",
+ "card_chips": [
+  "4 Spieler",
+  "Normal + Hard",
+  "geteilte Wiederbelebungen"
+ ],
+ "general": {
+  "title": "Gilt im ganzen Raid",
+  "items": [
+   "<strong>Geteilte Wiederbelebungen:</strong> die Gruppe startet mit einem Vorrat (Normal 4, Hard 2, Nightmare 0), alle 3 Minuten kommt einer dazu. Sind alle tot und keiner mehr übrig, ist der Versuch vorbei – also früh absprechen, wer zuerst aufgehoben wird.",
+   "<strong>Brawl (Rauferei):</strong> wird Serca bzw. Corvus gestaggert, landet die Gruppe kurz in einem eigenen Bereich mit Schadensbonus. Erst reicht ein Guard, dann gibt es Schadens-Checks unter Zeitdruck; erfolgreiche Guards verlängern die Zeit. Wer einen Check verfehlt, fliegt raus – Burst und Atropin dafür aufheben.",
+   "<strong>Guards &amp; Counter:</strong> viele Muster verlangen einen Just Guard (G) im richtigen Moment; ein verpasster Guard betäubt – Sacred Charm bzw. Reinigung vom Support hilft.",
+   "<strong>Shadow Skill:</strong> mit Gate-2-Erfolgen gibt es das Rezept für „Corvus Tul Rak's Shadow“ – staggert wie eine Wirbelwind-Granate, macht aber ein Vielfaches an Schaden."
+  ]
+ },
+ "bosses": [
+  {
+   "title": "Gate 1 · Serca",
+   "anchor": "g1",
+   "kicker": "Gate 1 · Normal & Hard · das Wichtigste",
+   "subtitle": "Serca, die Hexe der Qual (Typ Mensch, keine Schwäche, 300 Balken). Eine Arena voller Folter-Fallen: Sägen, Stacheln, Bomben und Eiserne Jungfrauen – fast alles ist ein Bewegungs-Puzzle, dazu ein paar harte Guards.",
+   "chips": [
+    {
+     "text": "Enrage 10:00",
+     "hot": true
+    },
+    {
+     "text": "Sichere Felder lesen",
+     "hot": true
+    },
+    {
+     "text": "4 Guards am Amboss",
+     "hot": false
+    },
+    {
+     "text": "Sacred Charm",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "300–270",
+     "desc": "Sense, Besen, Rad · Nahkampf-Muster",
+     "color": "#9a3412"
+    },
+    {
+     "label": "x270",
+     "desc": "Laser & Sägen · alle ca. 60 s",
+     "color": "#b45309"
+    },
+    {
+     "label": "x240",
+     "desc": "Amboss · 4 Guards",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x200",
+     "desc": "Stachelwände",
+     "color": "#ea580c"
+    },
+    {
+     "label": "x175",
+     "desc": "Bomben-Bingo · alle ca. 70 s",
+     "color": "#be123c"
+    },
+    {
+     "label": "x105",
+     "desc": "Überlebens-Lauf",
+     "color": "#6d28d9"
+    },
+    {
+     "label": "x100–0",
+     "desc": "Jungfrauen-Bingo · Konter",
+     "color": "#0f766e"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "x270 · Laser & Sägen",
+     "html": "Die Kamera zoomt raus, die Arena wird zum Raster. Gelbe Felder mit <strong>Sägen</strong> wandern von einer Seite durch – <strong>eine Reihe bleibt immer frei</strong>. Über Seile kommst du nur mit der Leertaste. Wer im Stachelfeld steht, sammelt Blutungs-Stapel. Kommt etwa jede Minute wieder, bis ungefähr x200.",
+     "wide": false
+    },
+    {
+     "n": 2,
+     "title": "x240 · Amboss-Guards",
+     "html": "Serca geht in die Mitte, ein Amboss erscheint. Zwei sichere Felder (5 &amp; 11 oder 1 &amp; 7 Uhr). Dann folgen Hammerschläge, die du <strong>guarden</strong> musst – sofort beim Ausholen, nach einem Täusch-Ausholer erst beim zweiten Schlag oder nach einer 360°-Drehung. Nach jedem Guard rückt das sichere Feld eins weiter, der letzte Guard ist auf 6 Uhr vor dem Amboss. Verpasst = Betäubung (reinigen).",
+     "wide": true
+    },
+    {
+     "n": 3,
+     "title": "x200 · Stachelwände",
+     "html": "Kurze Szene, dann schieben sich Fallen und <strong>Stachelwände</strong> nach innen. Bodenfallen machen viel Schaden und schleudern hoch, die Seitenfallen töten. Immer der echten Bewegung folgen, nicht in Sackgassen am Rand stehen. Auf Hard kommen gelbe Stachelfelder im Schachbrett dazu.",
+     "wide": false
+    },
+    {
+     "n": 4,
+     "title": "x175 · Bomben-Bingo",
+     "html": "Fünf Bomben explodieren als <strong>Kreuz</strong> über die ganze Reihe und Spalte. Schnell ein Feld suchen, das auf keinem Kreuz liegt. Im Normal sind große Bomben vorher markiert. Kommt etwa alle 70 Sekunden wieder.",
+     "wide": false
+    },
+    {
+     "n": 5,
+     "title": "x105 · Überlebens-Lauf",
+     "html": "Serca in der Mitte, jedes Feld wird nach 2 Sekunden zur Falle – also <strong>alle 2 Sekunden im Uhrzeigersinn weiter</strong>. Startplätze vorher festlegen (z. B. Spieler 1+2 auf 11 Uhr, 3+4 auf 5 Uhr). Ein weißes Feld wird <strong>grün</strong>: erst darauf, wenn es grün ist – vorher löst es die Falle aus. Normal/Hard haben zwei grüne Felder. Hard: zusätzlich Bomben auf dem Feld. Support-Hyper-Awakening hilft beim Start.",
+     "wide": true
+    },
+    {
+     "n": 6,
+     "title": "x100 · Jungfrauen-Bingo",
+     "html": "Die Arena schrumpft auf 4×4, an den Rändern stehen <strong>Eiserne Jungfrauen</strong> und werfen Flammenlinien (im Normal angezeigt) – in den sicheren Feldern bleiben. Serca taucht bei einem Spieler auf und verlangt einen <strong>Konter</strong>; ein verpasster Konter schiebt die Gruppe an den Rand. Wiederholt sich etwa jede Minute bis zum Ende.",
+     "wide": false
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Guards & Konter im normalen Kampf",
+     "items": [
+      "<strong>Nagel-Sprung:</strong> gelber Ring um Serca, sie springt hoch und nagelt Spieler fest. Wer gefangen ist, wird mit einem <strong>Konter</strong> befreit; ist niemand gefangen, folgt ein Guard.",
+      "<strong>Sprung + Blitz:</strong> beim Aufblitzen guarden. Wer es verpasst, landet in der <strong>Eisernen Jungfrau</strong> – die anderen müssen dann staggern, sonst stirbt der Gefangene.",
+      "<strong>Wirbelwind um sich:</strong> Konter, aber erst nachdem die innere Explosion durch ist. <strong>Ritt auf dem Besen</strong> nach hinten: Konter.",
+      "<strong>Linien zeichnen:</strong> langsamer Guard, wenn das gelbe Zeichen verblasst. Die Linien selbst kann man nicht guarden – ausweichen."
+     ]
+    },
+    {
+     "title": "Tödliche Muster (auf Normal/Hard angezeigt)",
+     "items": [
+      "<strong>Sense werfen + Sprint:</strong> danach schlägt sie nach hinten (Pac-Man-Form) – dranbleiben und hinter ihr stehen.",
+      "<strong>Großer Klon mit Sense:</strong> fegt eine Seite. Sicher ist die Seite, in die die Sense zeigt.",
+      "<strong>Teleport + zwei Treffer:</strong> der erste wirft lange hoch, der zweite trifft den, der vom ersten getroffen wurde. Notfalls Time Stop.",
+      "Treibt man sie in eine Ecke, springt sie heraus – unter x175/x90 mit stärkeren Folgeangriffen."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "Kampfgegenstände: <strong>Dark Grenade</strong>, <strong>Sacred Charm</strong> (gegen die Guard-Betäubung), <strong>Time Stop</strong>, Atropin für den Brawl.",
+      "Vorher festlegen: Plätze für x240 und x105, wer im Brawl den ersten Guard macht, wer als erster wiederbelebt wird.",
+      "Nightmare (hier nicht beschrieben) gibt einzelnen Spielern zusätzlich Zeitbomben und hat keine Wiederbelebungen."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: Maxroll (Serca Gate 1), Memorizer (Video-Guide Gate 1), Vortex Gaming (Normal-Guide) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "Maxroll (Serca Gate 1)",
+     "url": "https://maxroll.gg/lost-ark/shadow-raids/shadow-raid-serca-gate-1-guide"
+    },
+    {
+     "text": "Memorizer (Video-Guide Gate 1)",
+     "url": "https://www.youtube.com/watch?v=-YYQWnehRTY"
+    },
+    {
+     "text": "Vortex Gaming (Normal-Guide)",
+     "url": "https://vortexgaming.io/en/postdetail/637154"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  },
+  {
+   "title": "Gate 2 · Corvus Tul Rak",
+   "anchor": "g2",
+   "kicker": "Gate 2 · Normal & Hard · das Wichtigste",
+   "subtitle": "Corvus Tul Rak, Sercas wahre Gestalt (Typ Uralt, schwach gegen Heilig, 300 Balken). Weniger Fallen, mehr Lesen: Blick-Muster, echte und falsche Klone und eine feste Guard-/Konter-Kette.",
+   "chips": [
+    {
+     "text": "Bound: 10 Stapel = Tod",
+     "hot": true
+    },
+    {
+     "text": "Leertaste beim roten Blitz",
+     "hot": true
+    },
+    {
+     "text": "Klone durchschauen",
+     "hot": false
+    },
+    {
+     "text": "Corvus Tul Rak's Shadow",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "300–285",
+     "desc": "Krallen, Flügel, Barriere",
+     "color": "#9a3412"
+    },
+    {
+     "label": "x285",
+     "desc": "Blick-Muster · alle ca. 30 s",
+     "color": "#b45309"
+    },
+    {
+     "label": "x240",
+     "desc": "Echten Klon finden",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x190",
+     "desc": "Guard-/Konter-Kette",
+     "color": "#be123c"
+    },
+    {
+     "label": "x120",
+     "desc": "Klon finden 2 · Zeitlimit",
+     "color": "#ea580c"
+    },
+    {
+     "label": "x60",
+     "desc": "Dreieck-Blick · Pizza-Reihenfolge",
+     "color": "#6d28d9"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "Bound-Stapel",
+     "html": "Viele Treffer geben <strong>Bound</strong> – ein Debuff, der bleibt. <strong>Bei 10 Stapeln stirbst du</strong> (Normal &amp; Hard). Also lieber ausweichen als gegenheilen. Nach jedem geschafften Schadens-Check folgen zwei Guard-Angriffe.",
+     "wide": false
+    },
+    {
+     "n": 2,
+     "title": "x285 · Blick-Muster",
+     "html": "Ab x285 immer wieder: der Bildschirm pulsiert <strong>grau</strong>, dann kommt ein <strong>roter Blitz</strong> mit eigenem Ton – genau dann <strong>Leertaste</strong>. Beim Flügelschlag auf der Gegenseite stehen.",
+     "wide": false
+    },
+    {
+     "n": 3,
+     "title": "x240 · Echten Klon finden",
+     "html": "Mehrere Klone stehen verteilt. Auf die eingeteilten Plätze gehen und schauen: <strong>Wer angreift (pickt), ist falsch</strong> – der Klon ohne Angriff ist echt, ihn pingen. Den Fächer-Guard des echten Klons <strong>guarden</strong>, dann aufs Schwert achten: <strong>erhoben = eine Uhr-Position zurück</strong>, gesenkt = eine vor. Noch einmal guarden, umstellen, danach den echten Corvus staggern, während die falschen stören.",
+     "wide": true
+    },
+    {
+     "n": 4,
+     "title": "x190 · Guard-/Konter-Kette",
+     "html": "Feste Reihenfolge: <strong>rein → raus → 2 Guards → Frontalangriff ausweichen → Konter → Guard</strong>. Drei Stufen mit kurzem Zeitlimit; den zweiten Guard einer Stufe kann nur treffen, wer den ersten geschafft hat. Wer die Kette sauber schafft, bekommt den Erfolg für das Shadow-Item-Rezept.",
+     "wide": true
+    },
+    {
+     "n": 5,
+     "title": "x120 · Klon finden 2 (Zeitlimit)",
+     "html": "Wie bei x240, aber mit ~30 Sekunden Schadens-Check. Klone an den eingeteilten Plätzen prüfen: <strong>Schwert-Zeiger oder roter Rand = falsch</strong>. Kommen rote Wellen (bei 20 und 10 Sekunden), <strong>stehen bleiben</strong> – wer sich bewegt, wird getroffen.",
+     "wide": false
+    },
+    {
+     "n": 6,
+     "title": "x60 · Dreieck-Blick",
+     "html": "Er zeigt mehrere Pizza-Flächen nacheinander – <strong>die Reihenfolge merken</strong>, dabei staggern und Schwachpunkt-Schaden machen. Beim roten Blitz wieder Leertaste.",
+     "wide": false
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Weitere Muster",
+     "items": [
+      "<strong>Rote Barriere:</strong> Corvus umgibt sich mit einer roten Barriere und wechselt die Haltung – den Konter erst nach dem Haltungswechsel setzen.",
+      "<strong>Sumpf-Griff:</strong> wer gepackt wird, wird mit einem Konter befreit.",
+      "<strong>Guards vorne, hinten, seitlich:</strong> der letzte Schlag der Kette ist der wichtige Guard. Bei zwei Guards in Folge kommt danach ein Konter.",
+      "Er stößt in den Boden: Bodenflächen beachten, nicht in der Front stehen bleiben."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "<strong>Corvus Tul Rak's Shadow</strong> (falls schon gebaut): gleicher Stagger wie eine Wirbelwind-Granate, aber deutlich mehr Schaden – ideal für die Stagger-Checks.",
+      "Dark Grenade, Atropin für den Brawl, Time Stop für Notfälle, Reinigung gegen Betäubungen.",
+      "Vorher festlegen: wer welche Klon-Position prüft (x240/x120) und wer im Brawl die Guards ansagt."
+     ]
+    },
+    {
+     "title": "Hinweis zum Modus",
+     "items": [
+      "Beschrieben sind Normal und Hard. Auf <strong>Nightmare</strong> tötet Bound schon bei 5 Stapeln und das Blick-Muster kommt ohne roten Blitz (Flügelschläge zählen)."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: Maxroll (Serca Gate 2), Vortex Gaming (Normal-Guide), NamuWiki (Shadow Raid Serca) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "Maxroll (Serca Gate 2)",
+     "url": "https://maxroll.gg/lost-ark/shadow-raids/shadow-raid-serca-gate-2-guide"
+    },
+    {
+     "text": "Vortex Gaming (Normal-Guide)",
+     "url": "https://vortexgaming.io/en/postdetail/637154"
+    },
+    {
+     "text": "NamuWiki (Shadow Raid Serca)",
+     "url": "https://en.namu.wiki/w/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EB%A0%88%EC%9D%B4%EB%93%9C/%EC%84%B8%EB%A5%B4%EC%B9%B4"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  }
+ ],
+ "gates": [
+  [
+   "Witch of Agony, Serca",
+   "G1 · Serca"
+  ],
+  [
+   "Corvus Tul Rak",
+   "G2 · Corvus Tul Rak"
+  ]
+ ],
+ "roles": [
+  [
+   {
+    "badge": "Support"
+   },
+   "Paladin (Blessed Aura), Artist (Full Bloom), Bard (Desperate Salvation), Valkyrie (Liberator)",
+   "Bei 4 Spielern genau ein Support. Paladin und Artist sind auf lostark.bible am häufigsten. Der Support hält Schilde und Reinigung für Guard-Betäubungen bereit und rettet mit Hyper Awakening x105. Anteil auf Hard (G1): Paladin (Blessed Aura) 10,7 %, Artist (Full Bloom) 8,1 %, Bard (Desperate Salvation) 5,5 %, Valkyrie (Liberator) 5,4 %."
+  ],
+  [
+   {
+    "badge": "Stagger"
+   },
+   "Klassen mit viel Stagger, dazu Wirbelwind-Granate bzw. Corvus Tul Rak's Shadow",
+   "Stagger öffnet den Brawl und befreit Gefangene aus der Eisernen Jungfrau; in Gate 2 sind x240/x120 Stagger-Checks."
+  ],
+  [
+   {
+    "badge": "DPS"
+   },
+   "beliebig – siehe Tabelle",
+   "Kein Pflicht-Spec. Wichtiger als der Spec ist, die sicheren Felder und Guards sauber zu treffen; Burst für den Brawl aufheben."
+  ]
+ ],
+ "classes": {
+  "meta": "Daten: lostark.bible (Raid-Statistik, Patch nov26), Stand 06.12.2026 · Anteil = Anteil der Einträge pro Spec an diesem Gate und dieser Schwierigkeit, Median-rDPS nur bei mindestens 10 Einträgen, Clear-Rate = alle Spieler der letzten 14 Tage. Supports stehen unten bei den Rollen.",
+  "head": [
+   "Gate · Modus",
+   "Häufigste DPS-Specs (Anteil)",
+   "Höchster Median-rDPS"
+  ],
+  "rows": [
+   [
+    "G1 · Serca",
+    "Normal · iLvl 1710–1729 · Clear-Rate 82,2 %",
+    "Souleater (Night's Edge) 3,1 %, Guardian Knight (Hellfire Successor) 2,9 %, Shadowhunter (Demonic Impulse) 2,9 %, Breaker (Brawl King Storm) 2,6 %",
+    "Berserker (Mayhem) 221 Mio, Sorceress (Igniter) 194 Mio, Shadowhunter (Demonic Impulse) 188 Mio, Sorceress (Reflux) 186 Mio"
+   ],
+   [
+    "G1 · Serca",
+    "Hard · iLvl 1730+ · Clear-Rate 84,7 %",
+    "Dimensionalist (Time Wielder) 3,1 %, Aeromancer (Wind Fury) 3,0 %, Gunlancer (Lone Knight) 2,9 %, Sorceress (Igniter) 2,9 %",
+    "Glaivier (Pinnacle) 283 Mio, Sorceress (Igniter) 275 Mio, Gunlancer (Combat Readiness) 273 Mio, Summoner (Communication Overflow) 269 Mio"
+   ],
+   [
+    "G2 · Corvus Tul Rak",
+    "Normal · iLvl 1710–1729 · Clear-Rate 70,3 %",
+    "Shadowhunter (Demonic Impulse) 3,1 %, Souleater (Night's Edge) 3,1 %, Guardian Knight (Hellfire Successor) 2,8 %, Breaker (Brawl King Storm) 2,6 %",
+    "Berserker (Mayhem) 249 Mio, Sorceress (Reflux) 221 Mio, Dimensionalist (Space Wielder) 217 Mio, Shadowhunter (Demonic Impulse) 215 Mio"
+   ],
+   [
+    "G2 · Corvus Tul Rak",
+    "Hard · iLvl 1730+ · Clear-Rate 75,9 %",
+    "Dimensionalist (Time Wielder) 3,1 %, Aeromancer (Wind Fury) 2,9 %, Berserker (Mayhem) 2,9 %, Sorceress (Igniter) 2,9 %",
+    "Glaivier (Pinnacle) 365 Mio, Gunlancer (Combat Readiness) 332 Mio, Deathblade (Surge) 324 Mio, Dimensionalist (Space Wielder) 323 Mio"
+   ]
+  ]
+ }
+}

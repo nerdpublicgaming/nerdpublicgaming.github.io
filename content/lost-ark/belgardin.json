@@ -1,0 +1,385 @@
+{
+ "slug": "belgardin",
+ "name": "Belgardin",
+ "title": "Shadow Raid · Belgardin",
+ "players": "8 Spieler",
+ "levels": "Normal 1750 · Hard 1770 · Nightmare 1780",
+ "summary": "Gate 1 Belgardin, der Richter des Todes, mit Särgen, Holding Just Guard und dem Drei-Ziele-Stagger – Gate 2 Phaetus An Kragma mit Ritual, roter Arena und Griffen.",
+ "card_chips": [
+  "8 Spieler",
+  "Normal + Hard",
+  "Holding Just Guard"
+ ],
+ "general": {
+  "title": "Gilt im ganzen Raid",
+  "items": [
+   "<strong>Holding Just Guard</strong> (neu mit diesem Raid): bei manchen Angriffsketten <strong>G gedrückt halten</strong>, bis die ganze Kette durch ist – nicht beim ersten Erfolgszeichen loslassen. Den folgenden normalen Guard können nur die treffen, die gehalten haben.",
+   "<strong>Chaos-Stapel</strong> (Hard/Nightmare): verpasste Guards und Treffer bei bestimmten Mechaniken geben Chaos-Stapel – <strong>10 auf Hard bzw. 6 auf Nightmare töten</strong>.",
+   "<strong>Medusa:</strong> wächst ein schwarzer Boden bzw. ein Chakram, <strong>wegschauen</strong>. <strong>Gedankenleser:</strong> flackert der Bildschirm und die Augen des Bosses werden rot, mit der Leertaste ausweichen.",
+   "<strong>Zwei Partys:</strong> 8 Spieler, je Party ein Support. Viele Mechaniken teilen nach Party auf – Plätze vor dem Pull festlegen.",
+   "<strong>Brawl</strong> wie bei Serca: nach dem Stagger erst ein Holding Just Guard mit Treffer, dann ein normaler Guard, dazwischen Schaden."
+  ]
+ },
+ "bosses": [
+  {
+   "title": "Gate 1 · Belgardin",
+   "anchor": "g1",
+   "kicker": "Gate 1 · Normal & Hard · das Wichtigste",
+   "subtitle": "Belgardin, Richter des Todes (Typ Mensch, schwach gegen Heilig, 300 Balken). Särge als Deckung, Linien-Explosionen, ein Zeit-Check und am Ende drei Ziele, die gleichzeitig gestaggert werden müssen.",
+   "chips": [
+    {
+     "text": "x75 = Wipe-Check",
+     "hot": true
+    },
+    {
+     "text": "x195 Zeit-Check",
+     "hot": true
+    },
+    {
+     "text": "Hinter Särgen verstecken",
+     "hot": false
+    },
+    {
+     "text": "Shadow-Item für x75",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "x270",
+     "desc": "Särge · dahinter verstecken",
+     "color": "#9a3412"
+    },
+    {
+     "label": "x240",
+     "desc": "Guard & Linien · Sarg-Konter",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x195",
+     "desc": "Zeit-Check im Sarg-Quadrat",
+     "color": "#be123c"
+    },
+    {
+     "label": "ca. 5 Min",
+     "desc": "Särge & Geister",
+     "color": "#b45309"
+    },
+    {
+     "label": "x120",
+     "desc": "Drei Särge",
+     "color": "#ea580c"
+    },
+    {
+     "label": "x75",
+     "desc": "Drei-Ziele-Stagger · danach Stagger-Checks",
+     "color": "#6d28d9"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "x270 · Särge als Deckung",
+     "html": "Lila Kreuz-Pfützen um ihn, dann fallen Särge. Die Gruppe sammelt sich <strong>hinter einem Sarg</strong>, staggert ihn und bleibt während des Angriffs dahinter. Stagger nicht geschafft oder nicht versteckt = Betäubung (reinigen).",
+     "wide": false
+    },
+    {
+     "n": 2,
+     "title": "x240 · Guard & Linien",
+     "html": "Pfützen meiden, dann <strong>etwa 2 Sekunden nach dem gelben Aufblitzen</strong> zu ihm hin guarden. Danach explodieren Linien-Scheiben nacheinander (5, 7, 11, 1 Uhr) – <strong>in eine schon explodierte Scheibe gehen</strong>. Zum Schluss wecken Linien Särge: Konter, Konter, Guard, Konter (Normal: nur zwei Konter).",
+     "wide": true
+    },
+    {
+     "n": 3,
+     "title": "x195 · Zeit-Check",
+     "html": "Sargwände schließen die Arena ein. <strong>Skills aufheben</strong>, bis unter ihm der orange Schadensbalken erscheint, dann voll draufgehen – läuft die Zeit ab, ist der Raid gewipet. Dabei allem ausweichen: auf Hard senkt jeder Treffer deinen Angriff (Stapel).",
+     "wide": false
+    },
+    {
+     "n": 4,
+     "title": "ca. 5 Min · Särge & Geister",
+     "html": "Vier Särge auf 3, 6, 9 und 12 Uhr – je zwei Spieler pro Sarg, <strong>alle vier staggern</strong>. Einzelne Spieler bekommen eine Linie: wenn sie rot wird, auf die <strong>Geister</strong> zielen, die zum Boss laufen. Erreicht ein Geist ihn, heilt er rund 3 Balken und explodiert groß – an den Rand oder Time Stop.",
+     "wide": true
+    },
+    {
+     "n": 5,
+     "title": "x120 · Drei Särge",
+     "html": "Er geht in die Mitte und wiederholt die Linien (erste Scheibe auf 9 Uhr). Danach <strong>eng hinter einen der drei Särge</strong>, bis die Explosionen vorbei sind – schon knapp daneben kann tödlich sein. Auf Hard dazwischen Guards auf die wachsenden Bodenmarker und seinen Guard-Angriff.",
+     "wide": false
+    },
+    {
+     "n": 6,
+     "title": "x75 · Drei-Ziele-Stagger",
+     "html": "Belgardin und zwei Klone, jeder mit Stagger-Balken: <strong>Party 1 auf 11 Uhr, Party 2 auf 1 Uhr, die zwei stärksten Stagger-Spieler auf 6 Uhr</strong> (echter Boss). Alle drei müssen <strong>innerhalb weniger Sekunden</strong> brechen, sonst füllen sich die Balken wieder – Zeit um = Wipe. Rest auf jedem Balken stehen lassen und auf Ansage fertig machen. Vorher das Shadow-Item in die Mitte werfen. Danach Kugeln: eine guarden, im Uhrzeigersinn weiter, die nächste guarden.",
+     "wide": true
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Nach x75 und kleine Muster",
+     "items": [
+      "<strong>Stagger-Checks:</strong> nach x75 teleportiert er immer wieder in die Mitte – Linien und Frontlaser ausweichen, dann staggern. Supports legen Schilde und Schadensreduktion; ein verpasster Stagger ist fast ein Wipe.",
+      "<strong>Sarg-Griff:</strong> er packt mit einem Sarg einen Spieler. Ist niemand gefangen, folgt sofort ein Guard vor einem zufälligen Spieler, sonst ein weiterer Griff.",
+      "<strong>Gelbes Aufleuchten + Explosion:</strong> ein erfolgreicher Guard schafft eine sichere Zone.",
+      "Ab x240 macht der äußere Rand zusätzlich Schaden (Dunkelheits-Stapel) – in der Mitte bleiben."
+     ]
+    },
+    {
+     "title": "Hard gegenüber Normal",
+     "items": [
+      "Chaos-Stapel bei verpassten Guards und Linien-Treffern (10 = Tod).",
+      "Im Zeit-Check (x195) senkt jeder Treffer den Angriff um 5 % (max. 15 Stapel).",
+      "x240: vier Sarg-Aufgaben statt zwei; x120: zusätzliche Guards; x75: rote Konter sind Täuschungen."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "Kampfgegenstände: Heiltränke, <strong>Dark Grenade</strong>, <strong>Corvus Tul Rak's Shadow</strong> (bzw. Phaetus An Kragma's Shadow), Atropin oder Stimulans, Wirbelwind-Granate für x75.",
+      "Vorher festlegen: Plätze für x75 (11 / 1 / 6 Uhr), Sarg-Paare für die Geister, wer beim Zeit-Check ansagt."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: Maxroll (Belgardin Gate 1), kakao.gg (Normal-Guide aus Korea), Vortex Gaming (Hard-Guide), NamuWiki (Shadow Raid Belgardin) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "Maxroll (Belgardin Gate 1)",
+     "url": "https://maxroll.gg/lost-ark/shadow-raids/shadow-raid-belgardin-gate-1-guide"
+    },
+    {
+     "text": "kakao.gg (Normal-Guide aus Korea)",
+     "url": "https://www.kakao.gg/en/games/lostark/belgardin-normal-gate-1-gate-2-korean-mechanics-guide"
+    },
+    {
+     "text": "Vortex Gaming (Hard-Guide)",
+     "url": "https://vortexgaming.io/en/postdetail/1237849"
+    },
+    {
+     "text": "NamuWiki (Shadow Raid Belgardin)",
+     "url": "https://en.namu.wiki/w/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EB%A0%88%EC%9D%B4%EB%93%9C/%EB%B2%A8%EA%B0%80%EB%A5%B4%EB%94%98"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  },
+  {
+   "title": "Gate 2 · Phaetus An Kragma",
+   "anchor": "g2",
+   "kicker": "Gate 2 · Normal & Hard · das Wichtigste",
+   "subtitle": "Phaetus An Kragma, der Schmied des Todes (Typ Uralt, schwach gegen Heilig, 400 Balken). Vier Arme, ein Opfer-Ritual, eine rote Arena und Griffe, die dich von der Karte werfen.",
+   "chips": [
+    {
+     "text": "x360 Ritual = Wipe-Check",
+     "hot": true
+    },
+    {
+     "text": "Gepackt = von der Karte",
+     "hot": true
+    },
+    {
+     "text": "Partys links/rechts",
+     "hot": false
+    },
+    {
+     "text": "Phaetus An Kragma's Shadow",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "x360",
+     "desc": "Ritual stoppen · 4 Ziele",
+     "color": "#be123c"
+    },
+    {
+     "label": "x320",
+     "desc": "Stagger & Monster",
+     "color": "#9a3412"
+    },
+    {
+     "label": "x280",
+     "desc": "Rote Arena",
+     "color": "#b45309"
+    },
+    {
+     "label": "x240",
+     "desc": "3 Griffe",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x195",
+     "desc": "Seitenansicht-Stagger",
+     "color": "#ea580c"
+    },
+    {
+     "label": "x140",
+     "desc": "3 Griffe · ab hier verstärkt",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x95",
+     "desc": "Stagger (Hard: Schleuder)",
+     "color": "#6d28d9"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "x360 · Ritual stoppen",
+     "html": "Kragma wird unverwundbar, auf 12, 3, 6 und 9 Uhr stehen <strong>Opfer-Ziele</strong> mit orangem Balken – alle zerstören, bevor die Zeit abläuft, sonst Wipe. <strong>Party 1 links (9 Uhr), Party 2 rechts (3 Uhr)</strong>. Konter und Guards erzeugen Flächen bzw. Kugeln, die du <strong>auf ein Ziel lenkst</strong> (Konter −20 %, Kugel-Guard −30 %; Kugel zuerst Richtung Mitte guarden, dann aufs Ziel). Sauber gespielt endet es nach zwei Wellen mit langem Schadensfenster.",
+     "wide": true
+    },
+    {
+     "n": 2,
+     "title": "x320 · Stagger & Monster",
+     "html": "Er teleportiert mit Monstern nach 9, 12 oder 3 Uhr. Ihn <strong>staggern</strong> und dabei den Pizza-Flächen ausweichen (Treffer = Schweigen, reinigen). Party 1 auf 11 Uhr, Party 2 auf 1 Uhr: erst die kleinen Monster, dann das große. Danach seinen orangen Balken vor Ablauf der Zeit leeren. Teleportiert er wieder: neu staggern.",
+     "wide": false
+    },
+    {
+     "n": 3,
+     "title": "x280 · Rote Arena",
+     "html": "Nach einer Szene in der Mitte färbt er die Arena rot; Schaden verkleinert die rote Fläche. Zusammen stehen. Bis zu drei Runden: <strong>Guard etwa eine halbe Sekunde nach dem gelben Blitz, dann Konter</strong>. Der Konter löst einen Laser über der restlichen roten Fläche aus – <strong>wer dann im Roten steht, stirbt</strong>.",
+     "wide": false
+    },
+    {
+     "n": 4,
+     "title": "x240 & x140 · 3 Griffe",
+     "html": "Kamera zoomt raus, er lädt eine Energiekugel und greift dreimal hintereinander. <strong>Roter Arm = Griff auf dieser Seite → gegenüber stehen.</strong> Beide Arme rot und Stich nach vorn = Rundum-Griff → ganz raus (Leertaste). Beim zweiten Griff bricht der äußere Ring weg – nicht darauf stehen. <strong>Gepackt = von der Karte geworfen.</strong>",
+     "wide": true
+    },
+    {
+     "n": 5,
+     "title": "x195 · Seitenansicht-Stagger",
+     "html": "Die Sicht wechselt nach vorn, ein Stagger-Balken erscheint. Blitzt ein Arm rot, kommt dort ein Griff – weg davon. <strong>Lila Linien immer ausweichen</strong>: jeder Treffer lähmt und senkt deinen Stagger um 20 %. Grüne Linien senken erhaltene Heilung. Guter Moment für das Shadow-Item.",
+     "wide": false
+    },
+    {
+     "n": 6,
+     "title": "x95 · Letzter Stagger",
+     "html": "<strong>Normal:</strong> einfach staggern und der Pizza ausweichen. <strong>Hard:</strong> „Schleuder“ – er geht auf 1 Uhr, Pfützen ausweichen, in der Mitte sammeln; du wirst hochgeschleudert, zielst gegenüber von ihm, landest neben ihm und staggerst schnell. Zweiter Versuch nach den lila Lasern, sonst Wipe.",
+     "wide": true
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Ab x140 und weitere Muster",
+     "items": [
+      "Ab x140 sind seine Muster verstärkt (Griff im Uhrzeigersinn zweimal, Bulldozer und Tintenfisch-Schlag dreimal), dazu ein <strong>Flammenfeld</strong>: auf die Seite ohne Flammen gehen und seine drei Kegelschüsse von der Gruppe weg lenken.",
+      "<strong>Pacing-Guard:</strong> auf der grünen Fläche vor ihm stehen. Wenige Spieler → „Great“ → Gruppen-Konter; viele → „Perfect“ → Konter und langes Schadensfenster (Hard: mindestens 3 Spieler).",
+      "<strong>Kugel-Guard:</strong> auf die Kugel vor dem Boss achten, nicht auf den Boss selbst.",
+      "Bei manchen Griffen dreht er sich zu der Seite, auf der der Griff begann, und verlangt einen <strong>Gruppen-Konter</strong>; hat er jemanden gepackt, weicht er zurück und verlangt einen Guard."
+     ]
+    },
+    {
+     "title": "Hard gegenüber Normal",
+     "items": [
+      "x360: im Normal erzeugt der Konter nur eine Kegelfläche zum Lenken.",
+      "x320: große Monster binden Spieler mit einem Seil – vor Ablauf der orangen Linie aus dem Kreis gehen, sonst 5 Sekunden in der Luft.",
+      "x95: Schleuder statt einfachem Stagger."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "Kampfgegenstände: Heiltränke, Dark Grenade, Flammengranate (Hard: Schleuder), <strong>Phaetus An Kragma's Shadow</strong> (Rezept über Gate-2-Erfolge), Reinigung gegen Schweigen.",
+      "Vorher festlegen: Party-Seiten für x360/x320, wer Konter und Kugel-Guards übernimmt (nicht alles dem Support überlassen), Reihenfolge der Ziele."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: Maxroll (Belgardin Gate 2), kakao.gg (Normal-Guide aus Korea), Belgardin-Cheat-Sheet (xslowly343), NamuWiki (Shadow Raid Belgardin) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "Maxroll (Belgardin Gate 2)",
+     "url": "https://maxroll.gg/lost-ark/shadow-raids/shadow-raid-belgardin-gate-2-guide"
+    },
+    {
+     "text": "kakao.gg (Normal-Guide aus Korea)",
+     "url": "https://www.kakao.gg/en/games/lostark/belgardin-normal-gate-1-gate-2-korean-mechanics-guide"
+    },
+    {
+     "text": "Belgardin-Cheat-Sheet (xslowly343)",
+     "url": "https://xslowly343.github.io/BelgardinLA/cheatsheet/index.html"
+    },
+    {
+     "text": "NamuWiki (Shadow Raid Belgardin)",
+     "url": "https://en.namu.wiki/w/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EB%A0%88%EC%9D%B4%EB%93%9C/%EB%B2%A8%EA%B0%80%EB%A5%B4%EB%94%98"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  }
+ ],
+ "gates": [
+  [
+   "Belgardin, Arbiter of Death",
+   "G1 · Belgardin"
+  ],
+  [
+   "Phaetus An Kragma",
+   "G2 · Phaetus An Kragma"
+  ]
+ ],
+ "roles": [
+  [
+   {
+    "badge": "Support"
+   },
+   "Paladin (Blessed Aura), Bard (Desperate Salvation), Artist (Full Bloom), Valkyrie (Liberator)",
+   "Ein Support pro Party. Auf Hard ist Bard am häufigsten. Supports legen Schilde und Schadensreduktion für die Stagger-Checks und reinigen Betäubungen/Schweigen – Konter und Guards aber nicht allein übernehmen. Anteil auf Hard (G1): Bard (Desperate Salvation) 7,1 %, Paladin (Blessed Aura) 6,8 %, Artist (Full Bloom) 6,8 %, Valkyrie (Liberator) 4,9 %."
+  ],
+  [
+   {
+    "badge": "Stagger"
+   },
+   "die zwei stärksten Stagger-Spieler auf 6 Uhr (Gate 1 x75)",
+   "Der Drei-Ziele-Stagger ist der wichtigste Wipe-Check in Gate 1; Wirbelwind-Granaten und Shadow-Items dafür aufheben."
+  ],
+  [
+   {
+    "badge": "DPS"
+   },
+   "beliebig – siehe Tabelle",
+   "Zeit-Checks (x195 Gate 1, x360/x320 Gate 2) brauchen Burst im richtigen Moment – Skills bis zum orangen Balken aufheben."
+  ]
+ ],
+ "classes": {
+  "meta": "Daten: lostark.bible (Raid-Statistik, Patch nov26), Stand 06.12.2026 · Anteil = Anteil der Einträge pro Spec an diesem Gate und dieser Schwierigkeit, Median-rDPS nur bei mindestens 10 Einträgen, Clear-Rate = alle Spieler der letzten 14 Tage. Supports stehen unten bei den Rollen.",
+  "head": [
+   "Gate · Modus",
+   "Häufigste DPS-Specs (Anteil)",
+   "Höchster Median-rDPS"
+  ],
+  "rows": [
+   [
+    "G1 · Belgardin",
+    "Normal · iLvl 1750–1769 · Clear-Rate 89,8 %",
+    "Valkyrie (Shining Knight) 3,3 %, Gunlancer (Lone Knight) 3,3 %, Berserker (Mayhem) 3,3 %, Slayer (Predator) 3,2 %",
+    "Dimensionalist (Space Wielder) 369 Mio, Gunlancer (Combat Readiness) 362 Mio, Wildsoul (Ferality) 360 Mio, Soulfist (Supreme Art) 357 Mio"
+   ],
+   [
+    "G1 · Belgardin",
+    "Hard · iLvl 1770+ · Clear-Rate 78,1 %",
+    "Berserker (Mayhem) 3,2 %, Aeromancer (Wind Fury) 3,1 %, Wildsoul (Ferality) 3,1 %, Souleater (Night's Edge) 2,9 %",
+    "Gunlancer (Combat Readiness) 498 Mio, Machinist (Arthetinean Skill) 486 Mio, Wildsoul (Phantom Beast Awakening) 483 Mio, Reaper (Lunar Voice) 482 Mio"
+   ],
+   [
+    "G2 · Phaetus An Kragma",
+    "Normal · iLvl 1750–1769 · Clear-Rate 86,5 %",
+    "Valkyrie (Shining Knight) 3,3 %, Berserker (Mayhem) 3,3 %, Gunlancer (Lone Knight) 3,2 %, Slayer (Predator) 3,2 %",
+    "Soulfist (Supreme Art) 315 Mio, Gunlancer (Combat Readiness) 314 Mio, Dimensionalist (Space Wielder) 313 Mio, Wildsoul (Ferality) 312 Mio"
+   ],
+   [
+    "G2 · Phaetus An Kragma",
+    "Hard · iLvl 1770+ · Clear-Rate 77,4 %",
+    "Wildsoul (Ferality) 3,2 %, Aeromancer (Wind Fury) 3,1 %, Berserker (Mayhem) 3,1 %, Souleater (Night's Edge) 2,9 %",
+    "Gunlancer (Combat Readiness) 422 Mio, Wildsoul (Phantom Beast Awakening) 415 Mio, Machinist (Arthetinean Skill) 413 Mio, Reaper (Lunar Voice) 411 Mio"
+   ]
+  ]
+ }
+}
