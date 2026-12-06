@@ -1,5 +1,9 @@
 name: Lost-Ark-Vergleichswerte aktualisieren
 
+# Ab 12/2026 holt derselbe Lauf auch die Golem-Benchmarks von Snow Crows (scripts/snowcrows-bench.py, Erlaubnis
+# Snow Crows 06.12.2026) und legt sie als gw2-bench.json in denselben Zweig. Schlägt nur dieser Teil fehl, wird die
+# Datei vom Vortag übernommen.
+
 # Holt jeden Tag kurz nach dem Lost-Ark-Reset (10:00 UTC) die Klassen-Mediane von lostark.bible
 # (Erlaubnis per Discord, 02.12.2026) und legt sie als loa-median.json in den Zweig „loa-daten“.
 # Der Zweig enthält immer nur die neueste Datei (wird jedes Mal ersetzt) – main und die Homepage
@@ -32,6 +36,12 @@ jobs:
       - name: Werte von lostark.bible holen
         run: python scripts/loa-bible.py out/loa-median.json --pause 1.5
 
+      - name: Golem-Benchmarks von Snow Crows holen
+        run: |
+          python scripts/snowcrows-bench.py out/gw2-bench.json \
+            || curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/loa-daten/gw2-bench.json" -o out/gw2-bench.json \
+            || echo "Keine Golem-Benchmarks (weder neu noch vom Vortag)."
+
       - name: In den Zweig loa-daten legen
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,6 +52,7 @@ jobs:
           git config user.email "loa-bot@users.noreply.github.com"
           printf '%s\n' "Automatisch erzeugt (.github/workflows/loa-median.yml im Zweig main) – nicht von Hand ändern." > LIES-MICH.txt
           git add loa-median.json LIES-MICH.txt
+          if [ -f gw2-bench.json ]; then git add gw2-bench.json; fi
           git commit -q -m "Lost-Ark-Vergleichswerte $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" loa-daten
           echo "Fertig: $(du -k loa-median.json | cut -f1) KB"

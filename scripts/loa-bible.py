@@ -6,9 +6,11 @@ Von Hand (Notfall): python loa-bible.py <Ausgabedatei>
 Erlaubnis lostark.bible (Discord, 02.12.2026): alles öffentlich Einsehbare darf verwendet werden.
 Holt pro Boss, Schwierigkeit und Item-Level-Stufe die Klassen-Werte (Q1, Median, Q3, Floor, Ceiling, Best, Anzahl)
 für rDPS, DPS, nDPS, uDPS und für Supports die rContribution. Top-Logs und Log-IDs werden NICHT übernommen.
+Ab 0.11.10 zusätzlich pro Gate: Schaden pro Combat Power je Spec („cpd“) und die Clear-Rate der letzten 14 Tage („clear“).
 
 Aufruf:
-  python loa-bible.py <Ausgabedatei> [--step 10] [--extreme] [--dry] [--pause 1.5] [--only Belgardin]
+  python loa-bible.py <Ausgabedatei> [--step 10] [--extreme] [--dry] [--pause 1.5] [--only Belgardin] [--no-extras]
+  python loa-bible.py <Ausgabedatei> --extras-from <vorhandene loa-median.json>   (nur Combat Power + Clear-Rate ergänzen)
 Ohne Ausgabedatei: <Homepage-Repo>\\data\\loa-median.json (Standard-Pfad unten).
 Sicherung: Schlagen mehr als 10 % der Abrufe fehl oder kommen weniger als --min-gates Einträge zusammen,
 wird nichts geschrieben und das Skript endet mit Fehler (die letzte gute Datei bleibt stehen).
@@ -125,12 +127,49 @@ def undevalue(arr):
     return h(0)
 
 
-def query(h, arg):
+def query(h, arg, fn="raidStatsSearch"):
     p = base64.b64encode(devalue(arg).encode()).decode().rstrip("=").replace("+", "-").replace("/", "_")
-    j = json.loads(get(f"{SITE}/_app/remote/{h}/raidStatsSearch?payload={p}"))
+    j = json.loads(get(f"{SITE}/_app/remote/{h}/{fn}?payload={p}"))
     if j.get("type") != "result":
         raise RuntimeError(str(j)[:200])
     return undevalue(json.loads(j["data"]))["_"]
+
+
+def extras(info, jobs, gates, pause):
+    """ab 0.11.10 (D 15): pro Gate + Schwierigkeit zusätzlich
+    - „cpd“: Schaden pro Punkt Combat Power je Spec (combatPowerDPSSearch, wie lostark.bible → Stats → Combat Power)
+      {"rdps": {"<klasse>|<spec>": [Schnitt, Anzahl]}, "dps": …, "ndps": …, "udps": …}
+    - „clear“: Clear-Rate aller Spieler der letzten 14 Tage (raidClearRatesSearch)
+      {"rate": 77.3, "at": ISO-Zeit, "days": [[Tag-Start ms, Rate oder null, Anzahl Versuche], …]}
+    Gibt die Anzahl fehlgeschlagener Abrufe zurück."""
+    failed = 0
+    for r, g, diff, boss, bands, open_top in jobs:
+        entry = gates.get(f"{boss}|{diff}")
+        if entry is None:
+            continue
+        alias = (info["alias"].get(boss) or {}).get(diff) or boss
+        cpd = {}
+        for t in DTYPES:
+            try:
+                res = query(info["hash"], {"boss": alias, "difficulty": diff, "patch": info.get("patch"), "dpsType": t}, "combatPowerDPSSearch")
+                cpd[t] = {f"{norm(x.get('class'))}|{norm(x.get('spec'))}": [round(x.get("avg") or 0), x.get("count") or 0]
+                          for x in (res or []) if x.get("avg")}
+            except Exception as e:
+                print(f"  ! {g['raidName']} {diff} Combat Power {t}: {e}", file=sys.stderr)
+                failed += 1
+            time.sleep(pause)
+        if any(cpd.values()):
+            entry["cpd"] = cpd
+        try:
+            res = query(info["hash"], {"raidName": g.get("raidName") or f"{r['name']} {g['shortName']}", "difficulty": diff}, "raidClearRatesSearch")
+            entry["clear"] = {"rate": res.get("clearRate"), "at": res.get("generatedAt"),
+                              "days": [[x.get("time"), x.get("clearRate"), x.get("activity") or 0] for x in (res.get("daily") or [])]}
+        except Exception as e:
+            print(f"  ! {g['raidName']} {diff} Clear-Rate: {e}", file=sys.stderr)
+            failed += 1
+        time.sleep(pause)
+        print(f"  {g['raidName']} {diff}: Combat Power + Clear-Rate fertig", flush=True)
+    return failed
 
 
 def norm(s):
@@ -151,6 +190,8 @@ def main():
     ap.add_argument("--pause", type=float, default=1.5)
     ap.add_argument("--only", default="", help="nur Raids, deren Name das enthält")
     ap.add_argument("--min-gates", type=int, default=10, help="weniger Einträge = Fehler, nichts schreiben")
+    ap.add_argument("--no-extras", action="store_true", help="ohne Combat Power und Clear-Rate (ab 0.11.10)")
+    ap.add_argument("--extras-from", default="", help="nur Combat Power + Clear-Rate zu einer vorhandenen Datei ergänzen (schnell)")
     a = ap.parse_args()
 
     info = site_info()
@@ -170,7 +211,18 @@ def main():
             for g in r["gates"]:
                 boss = g["bosses"][0]
                 jobs.append((r, g, d["difficulty"], boss, bands, d.get("defaultMax") is None))
-    n_req = sum(len(b) * (len(DTYPES) + 1) for *_, b, _o in jobs)
+    if a.extras_from:   # ab 0.11.10: vorhandene Datei nur ergänzen
+        out = json.load(open(a.extras_from, encoding="utf-8"))
+        failed = extras(info, jobs, out.get("gates") or {}, a.pause)
+        if failed > max(3, len(jobs) * (len(DTYPES) + 1) // 10):
+            raise SystemExit(f"Abbruch: {failed} Abrufe fehlgeschlagen – nichts geschrieben.")
+        tmp = a.out + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+        os.replace(tmp, a.out)
+        print(f"Ergänzt: {a.out} ({os.path.getsize(a.out) // 1024} KB)")
+        return
+    n_req = sum(len(b) * (len(DTYPES) + 1) for *_, b, _o in jobs) + (0 if a.no_extras else len(jobs) * (len(DTYPES) + 1))
     print(f"{len(jobs)} Gate/Schwierigkeit · {n_req} Abrufe · ca. {round(n_req * (a.pause + 0.6) / 60)} min")
     if a.dry:
         for r, g, diff, boss, bands, open_top in jobs:
@@ -206,6 +258,8 @@ def main():
         out["gates"][f"{boss}|{diff}"] = entry
         if alias != boss:
             out["gates"][f"{alias}|{diff}"] = entry
+    if not a.no_extras:   # ab 0.11.10: Combat Power + Clear-Rate
+        failed += extras(info, jobs, out["gates"], a.pause)
     out["raids"] = [{"category": r["category"], "name": r["name"], "difficulties": r["difficulties"],
                      "gates": [{"gate": g["shortName"], "bosses": g["bosses"]} for g in r["gates"]]}
                     for r in info["raids"] if not r.get("stoppedAcceptingStatsAt")]
