@@ -1,39 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.12",
-   "label": "0.11.12 Beta",
+   "version": "0.11.13",
+   "label": "0.11.13 Beta",
    "date": "2026-12-06",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.21): die Streamer-Leiste zeigt Skill-Icons jetzt auch ohne laufendes Programm – das Addon holt sie dann direkt von der offiziellen GW2-API (einmal pro Skill, danach gemerkt)",
-    "Behoben im Ingame-Meter: der Hinweis „arcdps nicht gefunden“ konnte erscheinen, obwohl arcdps lief"
+    "Ingame-Meter (NPG Live Bridge 2.22): deutlich mehr Skill-Icons in der Streamer-Leiste – die Icons aller Skills und Traits der GW2-API sind jetzt eingebaut, Varianten und Folge-Skills werden über ihren Namen erkannt (Deutsch, Englisch, Französisch, Spanisch)",
+    "Ingame-Meter: der Hinweis „Ziehen zum Verschieben“ an der Streamer-Leiste erscheint erst nach einer Sekunde und über der Leiste, damit er die Icons nicht verdeckt"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.21): the streamer bar now shows skill icons even without the program running – the add-on then loads them directly from the official GW2 API (once per skill, then remembered)",
-    "Fixed in the in-game meter: the hint “arcdps not found” could appear although arcdps was running"
+    "In-game meter (NPG Live Bridge 2.22): many more skill icons in the streamer bar – icons of all skills and traits from the GW2 API are now built in, variants and follow-up skills are recognised by their name (German, English, French, Spanish)",
+    "In-game meter: the “drag to move” hint on the streamer bar now appears after one second and above the bar, so it no longer covers the icons"
    ],
    "runtime": 2,
-   "src": "9dd2acb7d8e320a17387229c4c7683a430243541a4bb9ef03ec38f1112af903f",
+   "src": "ab46a00a4576ca1828cb334d5813e7ca945242a5da2861d5d10e7503fd1557fb",
    "app": {
-    "url": "downloads/0.11.12/app-0.11.12.zip",
-    "sha256": "39271ee35061336414c7703484d7475d7e35dcd1667da41b9aace018eb5f9b51",
-    "size": 5448479,
-    "sig": "5fdacadcfad28a70a5d3712f89c4784c665ef7118670a576e9396553869d67ab189d59a165286bd5b7acfbe879e915eaa0141d20278c06507723d116c0026e04"
+    "url": "downloads/0.11.13/app-0.11.13.zip",
+    "sha256": "2676726ecee28c44adb2be3abe7195649ca9a6bf1f64a7da7ee7dd4b4fd09acc",
+    "size": 5701060,
+    "sig": "8fa3df119301174c322f8e5bac5f4157d292382b4b70eecd22a987bc60cab424c0ed3d36e8fa91e3dcb1a1384a16b40aa24020a679d22c24a2a1affe60b39407"
    },
    "full": {
-    "url": "downloads/0.11.12/NPG-Log-Analyzer-0.11.12.zip",
-    "sha256": "ccf527222b5a41ac9ef57e16e5a5ab146137215987b7ecf18d77075819b71e2c",
-    "size": 21755164
+    "url": "downloads/0.11.13/NPG-Log-Analyzer-0.11.13.zip",
+    "sha256": "259e755be7901352a1fbade9b903dc8a477eacfcbf4bf817c04645a888bc2556",
+    "size": 22260297
    }
   }
  },
  "addon": {
-  "version": "2.21",
-  "url": "downloads/0.11.12/NPG_LiveBridge.dll",
-  "sha256": "e563083c8ca13b2a067e27c3ad4ec28e8eca05a16e011c2077c9bdc5ff993938",
-  "size": 4437504
+  "version": "2.22",
+  "url": "downloads/0.11.13/NPG_LiveBridge.dll",
+  "sha256": "6b5dac4e995091958281385d81f842789e2ede85a9b96f7bf06a8f7c70b04fee",
+  "size": 4798976
  },
  "history": [
+  {
+   "version": "0.11.13",
+   "label": "0.11.13 Beta",
+   "date": "2026-12-06",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Meter (NPG Live Bridge 2.22): deutlich mehr Skill-Icons in der Streamer-Leiste – die Icons aller Skills und Traits der GW2-API sind jetzt eingebaut, Varianten und Folge-Skills werden über ihren Namen erkannt (Deutsch, Englisch, Französisch, Spanisch)",
+    "Ingame-Meter: der Hinweis „Ziehen zum Verschieben“ an der Streamer-Leiste erscheint erst nach einer Sekunde und über der Leiste, damit er die Icons nicht verdeckt"
+   ],
+   "notes_en": [
+    "In-game meter (NPG Live Bridge 2.22): many more skill icons in the streamer bar – icons of all skills and traits from the GW2 API are now built in, variants and follow-up skills are recognised by their name (German, English, French, Spanish)",
+    "In-game meter: the “drag to move” hint on the streamer bar now appears after one second and above the bar, so it no longer covers the icons"
+   ]
+  },
   {
    "version": "0.11.12",
    "label": "0.11.12 Beta",
@@ -603,5 +617,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:43:11"
+ "updated": "2026-12-06T18:55:00"
 }
