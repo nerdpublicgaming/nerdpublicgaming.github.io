@@ -1,39 +1,97 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.13",
-   "label": "0.11.13 Beta",
-   "date": "2026-12-06",
+   "version": "0.11.14",
+   "label": "0.11.14 Beta",
+   "date": "2026-12-07",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.22): deutlich mehr Skill-Icons in der Streamer-Leiste – die Icons aller Skills und Traits der GW2-API sind jetzt eingebaut, Varianten und Folge-Skills werden über ihren Namen erkannt (Deutsch, Englisch, Französisch, Spanisch)",
-    "Ingame-Meter: der Hinweis „Ziehen zum Verschieben“ an der Streamer-Leiste erscheint erst nach einer Sekunde und über der Leiste, damit er die Icons nicht verdeckt"
+    "Ingame-Meter (NPG Live Bridge 2.23): der Hinweis „arcdps nicht gefunden“ erschien bei manchen, obwohl arcdps lief (z. B. arcdps als d3d11.dll im addons-Ordner) – behoben",
+    "Ingame-Meter: nach einem Addon-Update im laufenden Spiel (oder Addon aus/ein in Nexus) misst das Meter jetzt sofort weiter – vorher blieb es bis zum Kartenwechsel oder Neustart leer",
+    "Sicherheit: Namen aus Logs (Spieler, Skills, Bosse) werden in der Auswertung immer als reiner Text angezeigt",
+    "Sicherheit: Sicherungen werden beim Einspielen strenger geprüft (Größe, Dateitypen, Einstellungen) – wichtig bei Sicherungen aus fremder Quelle",
+    "Live-Meter (Programm + Addon): neue Option „Kampfzeit ab Kampfeintritt (wie arcdps)“ – Kampfdauer und DPS ab dem ersten Kampfeintritt statt ab dem ersten Treffer",
+    "Live-Meter (Programm + Addon): Squad-Spieler ohne Schaden stehen wie bei arcdps unten mit 0 – auch schon vor dem ersten Kampf",
+    "Live-Meter (Programm + Addon): „Gesamt“ bleibt auch an langen Abenden flüssig",
+    "Ingame-Meter: Deaktivieren, Aktualisieren oder Spielende bei hängender Internetverbindung kann GW2 nicht mehr zum Absturz bringen",
+    "Ingame-Meter: fehlerhafte Zahlen in einem eingefügten Profil machen das Meter nicht mehr unsichtbar; Profil-Liste bleibt klein",
+    "Programm-Live-Meter: Skill- und Boon-Icons fehlten im Programmfenster – behoben",
+    "Einstellungen gehen nicht mehr verloren, wenn settings.json kurz gesperrt ist (z. B. durch Virenscanner)",
+    "Schneller bei vielen Logs; gelesene Logs gehen bei gleichzeitigen Aufgaben nicht mehr verloren",
+    "Logs, die das Programm zu früh gelesen hatte (während Elite Insights noch schrieb), fehlen nicht mehr dauerhaft"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.22): many more skill icons in the streamer bar – icons of all skills and traits from the GW2 API are now built in, variants and follow-up skills are recognised by their name (German, English, French, Spanish)",
-    "In-game meter: the “drag to move” hint on the streamer bar now appears after one second and above the bar, so it no longer covers the icons"
+    "In-game meter (NPG Live Bridge 2.23): the hint “arcdps not found” appeared for some players although arcdps was running (e.g. arcdps as d3d11.dll in the addons folder) – fixed",
+    "In-game meter: after an add-on update while the game is running (or switching the add-on off and on in Nexus) the meter now keeps measuring right away – before, it stayed empty until a map change or restart",
+    "Security: names from logs (players, skills, bosses) are always shown as plain text in the evaluation",
+    "Security: backups are checked more strictly when restoring (size, file types, settings) – important for backups from someone else",
+    "Live meter (program + add-on): new option “Combat time from combat entry (like arcdps)” – fight duration and DPS count from the first combat entry instead of the first hit",
+    "Live meter (program + add-on): squad members without damage are listed at the bottom with 0, like in arcdps – even before the first fight",
+    "Live meter (program + add-on): “Overall” stays smooth even on long evenings",
+    "In-game meter: disabling, updating or quitting the game while the internet connection hangs can no longer crash GW2",
+    "In-game meter: broken numbers in a pasted profile no longer make the meter invisible; the profile list stays small",
+    "Program live meter: skill and boon icons were missing in the program window – fixed",
+    "Settings are no longer lost when settings.json is briefly locked (e.g. by a virus scanner)",
+    "Faster with many logs; logs already read are no longer lost when several tasks run at once",
+    "Logs that the program read too early (while Elite Insights was still writing) no longer stay missing"
    ],
    "runtime": 2,
-   "src": "ab46a00a4576ca1828cb334d5813e7ca945242a5da2861d5d10e7503fd1557fb",
+   "src": "462e8d3912e04b331be43c060de6c88cf6636f62fbd9804003fe7d3ae09c419e",
    "app": {
-    "url": "downloads/0.11.13/app-0.11.13.zip",
-    "sha256": "2676726ecee28c44adb2be3abe7195649ca9a6bf1f64a7da7ee7dd4b4fd09acc",
-    "size": 5701060,
-    "sig": "8fa3df119301174c322f8e5bac5f4157d292382b4b70eecd22a987bc60cab424c0ed3d36e8fa91e3dcb1a1384a16b40aa24020a679d22c24a2a1affe60b39407"
+    "url": "downloads/0.11.14/app-0.11.14.zip",
+    "sha256": "be13f44d724a92950ad8040044767f0117da8d4defde353543e2c72526bae172",
+    "size": 5723508,
+    "sig": "b97287fc0d3f66bc0d283dd9872a9fbdc9de927ef44d08c382d980ca6bd8864eee2e9923de71995d89b682c4610af19a1cef0d813b61c1c4304136fe38172106"
    },
    "full": {
-    "url": "downloads/0.11.13/NPG-Log-Analyzer-0.11.13.zip",
-    "sha256": "259e755be7901352a1fbade9b903dc8a477eacfcbf4bf817c04645a888bc2556",
-    "size": 22260297
+    "url": "downloads/0.11.14/NPG-Log-Analyzer-0.11.14.zip",
+    "sha256": "3e6479e8b8657df1002f9cf7756a08e9ecca2536e5643f0a5fd37b3b1bbc8509",
+    "size": 22291697
    }
   }
  },
  "addon": {
-  "version": "2.22",
-  "url": "downloads/0.11.13/NPG_LiveBridge.dll",
-  "sha256": "6b5dac4e995091958281385d81f842789e2ede85a9b96f7bf06a8f7c70b04fee",
-  "size": 4798976
+  "version": "2.23",
+  "url": "downloads/0.11.14/NPG_LiveBridge.dll",
+  "sha256": "fd6375fad81a8e45fb21a76994af7b31b8c66a07dd13f964e8d4fa5eca2e251a",
+  "size": 4817920
  },
  "history": [
+  {
+   "version": "0.11.14",
+   "label": "0.11.14 Beta",
+   "date": "2026-12-07",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Meter (NPG Live Bridge 2.23): der Hinweis „arcdps nicht gefunden“ erschien bei manchen, obwohl arcdps lief (z. B. arcdps als d3d11.dll im addons-Ordner) – behoben",
+    "Ingame-Meter: nach einem Addon-Update im laufenden Spiel (oder Addon aus/ein in Nexus) misst das Meter jetzt sofort weiter – vorher blieb es bis zum Kartenwechsel oder Neustart leer",
+    "Sicherheit: Namen aus Logs (Spieler, Skills, Bosse) werden in der Auswertung immer als reiner Text angezeigt",
+    "Sicherheit: Sicherungen werden beim Einspielen strenger geprüft (Größe, Dateitypen, Einstellungen) – wichtig bei Sicherungen aus fremder Quelle",
+    "Live-Meter (Programm + Addon): neue Option „Kampfzeit ab Kampfeintritt (wie arcdps)“ – Kampfdauer und DPS ab dem ersten Kampfeintritt statt ab dem ersten Treffer",
+    "Live-Meter (Programm + Addon): Squad-Spieler ohne Schaden stehen wie bei arcdps unten mit 0 – auch schon vor dem ersten Kampf",
+    "Live-Meter (Programm + Addon): „Gesamt“ bleibt auch an langen Abenden flüssig",
+    "Ingame-Meter: Deaktivieren, Aktualisieren oder Spielende bei hängender Internetverbindung kann GW2 nicht mehr zum Absturz bringen",
+    "Ingame-Meter: fehlerhafte Zahlen in einem eingefügten Profil machen das Meter nicht mehr unsichtbar; Profil-Liste bleibt klein",
+    "Programm-Live-Meter: Skill- und Boon-Icons fehlten im Programmfenster – behoben",
+    "Einstellungen gehen nicht mehr verloren, wenn settings.json kurz gesperrt ist (z. B. durch Virenscanner)",
+    "Schneller bei vielen Logs; gelesene Logs gehen bei gleichzeitigen Aufgaben nicht mehr verloren",
+    "Logs, die das Programm zu früh gelesen hatte (während Elite Insights noch schrieb), fehlen nicht mehr dauerhaft"
+   ],
+   "notes_en": [
+    "In-game meter (NPG Live Bridge 2.23): the hint “arcdps not found” appeared for some players although arcdps was running (e.g. arcdps as d3d11.dll in the addons folder) – fixed",
+    "In-game meter: after an add-on update while the game is running (or switching the add-on off and on in Nexus) the meter now keeps measuring right away – before, it stayed empty until a map change or restart",
+    "Security: names from logs (players, skills, bosses) are always shown as plain text in the evaluation",
+    "Security: backups are checked more strictly when restoring (size, file types, settings) – important for backups from someone else",
+    "Live meter (program + add-on): new option “Combat time from combat entry (like arcdps)” – fight duration and DPS count from the first combat entry instead of the first hit",
+    "Live meter (program + add-on): squad members without damage are listed at the bottom with 0, like in arcdps – even before the first fight",
+    "Live meter (program + add-on): “Overall” stays smooth even on long evenings",
+    "In-game meter: disabling, updating or quitting the game while the internet connection hangs can no longer crash GW2",
+    "In-game meter: broken numbers in a pasted profile no longer make the meter invisible; the profile list stays small",
+    "Program live meter: skill and boon icons were missing in the program window – fixed",
+    "Settings are no longer lost when settings.json is briefly locked (e.g. by a virus scanner)",
+    "Faster with many logs; logs already read are no longer lost when several tasks run at once",
+    "Logs that the program read too early (while Elite Insights was still writing) no longer stay missing"
+   ]
+  },
   {
    "version": "0.11.13",
    "label": "0.11.13 Beta",
@@ -617,5 +675,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T18:55:00"
+ "updated": "2026-12-07T16:10:23"
 }
