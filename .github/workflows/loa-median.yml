@@ -2,7 +2,9 @@ name: Lost-Ark-Vergleichswerte aktualisieren
 
 # Ab 12/2026 holt derselbe Lauf auch die Golem-Benchmarks von Snow Crows (scripts/snowcrows-bench.py, Erlaubnis
 # Snow Crows 06.12.2026) und legt sie als gw2-bench.json in denselben Zweig. Schlägt nur dieser Teil fehl, wird die
-# Datei vom Vortag übernommen.
+# Datei vom Vortag übernommen. Sind es weniger als 80 % der Builds vom Vortag, gilt das als Teil-Ergebnis
+# (Vortagsdatei bleibt). Hat Snow Crows wirklich weniger Builds: manuell starten mit Häkchen „Weniger Builds erlauben“.
+# Gibt es weder neue noch Vortags-Benchmarks, endet der Lauf mit Fehler und der Zweig bleibt unverändert.
 
 # Holt jeden Tag kurz nach dem Lost-Ark-Reset (10:00 UTC) die Klassen-Mediane von lostark.bible
 # (Erlaubnis per Discord, 02.12.2026) und legt sie als loa-median.json in den Zweig „loa-daten“.
@@ -14,6 +16,11 @@ on:
   schedule:
     - cron: '23 10 * * *'    # täglich 10:23 UTC (11:23 Uhr Winterzeit) – GitHub kann sich etwas verspäten
   workflow_dispatch:          # manuell: Actions -> "Lost-Ark-Vergleichswerte aktualisieren" -> "Run workflow"
+    inputs:
+      weniger_erlauben:
+        description: 'Weniger Builds erlauben (Snow Crows hat wirklich weniger Benchmarks als am Vortag)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,10 +44,23 @@ jobs:
         run: python scripts/loa-bible.py out/loa-median.json --pause 1.5
 
       - name: Golem-Benchmarks von Snow Crows holen
+        env:
+          WENIGER: ${{ inputs.weniger_erlauben && '--weniger-erlauben' || '' }}
         run: |
-          python scripts/snowcrows-bench.py out/gw2-bench.json \
-            || curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/loa-daten/gw2-bench.json" -o out/gw2-bench.json \
-            || echo "Keine Golem-Benchmarks (weder neu noch vom Vortag)."
+          mkdir -p out
+          # Vortagsdatei zum Vergleich (und als Ersatz, falls der Abruf scheitert)
+          curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/loa-daten/gw2-bench.json" -o out/gw2-bench.prev.json \
+            || { echo "Keine Vortagsdatei – nur die 20er-Grenze wird geprüft."; rm -f out/gw2-bench.prev.json; }
+          if python scripts/snowcrows-bench.py out/gw2-bench.json --vorher out/gw2-bench.prev.json $WENIGER; then
+            echo "Neue Golem-Benchmarks gespeichert."
+          elif [ -s out/gw2-bench.prev.json ]; then
+            echo "::warning::Snow-Crows-Abruf fehlgeschlagen oder unvollständig – Golem-Benchmarks vom Vortag übernommen."
+            cp out/gw2-bench.prev.json out/gw2-bench.json
+          else
+            echo "::error::Keine Golem-Benchmarks (weder neu noch vom Vortag) – Zweig loa-daten bleibt unverändert."
+            exit 1
+          fi
+          rm -f out/gw2-bench.prev.json
 
       - name: In den Zweig loa-daten legen
         env:
@@ -52,7 +72,8 @@ jobs:
           git config user.email "loa-bot@users.noreply.github.com"
           printf '%s\n' "Automatisch erzeugt (.github/workflows/loa-median.yml im Zweig main) – nicht von Hand ändern." > LIES-MICH.txt
           git add loa-median.json LIES-MICH.txt
-          if [ -f gw2-bench.json ]; then git add gw2-bench.json; fi
+          [ -s gw2-bench.json ] || { echo "::error::gw2-bench.json fehlt – Zweig wird nicht ersetzt."; exit 1; }
+          git add gw2-bench.json
           git commit -q -m "Lost-Ark-Vergleichswerte $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" loa-daten
           echo "Fertig: $(du -k loa-median.json | cut -f1) KB"
