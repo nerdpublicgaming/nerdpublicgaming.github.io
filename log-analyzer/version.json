@@ -1,49 +1,65 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.15",
-   "label": "0.11.15 Beta",
+   "version": "0.11.16",
+   "label": "0.11.16 Beta",
    "date": "2026-12-07",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.24): Deckkraft 100 % ist jetzt wirklich deckend; Regler in Prozent, bei 0 % bleiben nur die Balken",
-    "Ingame-Meter: Minimal-Modus mit einstellbarer Ausblendzeit; Rahmen umschließt auch die Titelleiste; Schloss sitzt in der Titelleiste",
-    "Ingame-Meter: Andocken „Gleich groß halten“; Drüberfahren zeigt wahlweise alle Fenster",
-    "Ingame-Meter: Automatik – „im Kampf“ gilt, solange du oder jemand aus deinem Squad kämpft (auch wenn du tot bist); Nachlauf 0 s wirkt danach sofort",
-    "Ingame-Meter: Schriftauswahl flackert nicht mehr; Skill-Icons werden lokal gespeichert und laden beim nächsten Start sofort",
-    "Ingame-Meter: Info-Seite zeigt, was der NPG Log Analyzer zusätzlich kann, und wie man den Median-Vergleich einschaltet",
-    "GW2-Raid-Zeit: lange Pausen (über 30 min) zählen nicht mehr mit, darunter steht die reine Kampfzeit; auf „Heute“ in Stunden statt als Minuten:Sekunden (ältere Abende einmal neu auswerten)"
+    "Ingame-Meter (NPG Live Bridge 2.25): Uhr-Menü „Kampf & Bereich“ übersichtlicher – jede Auswahl erklärt in einem Satz, wie gezählt wird",
+    "Ingame-Meter: neu „Zählen wie“ pro Fenster: Elite Insights (mit Barriere, WM-% passen) oder arcdps (ohne Barriere, ab Kampfeintritt)",
+    "Ingame-Meter: „Gesamt“ im Bereich Boss zählt nur die Zeit der Boss-Kämpfe",
+    "Ingame-Meter: Boss-Kämpfe beginnen mit dem arcdps-Log – Zeit und Schaden wie arcdps/Elite Insights, auch wenn vorher Adds getroffen wurden",
+    "Ingame-Meter: Tooltip über der Kampfzeit zeigt, wie gerade gezählt wird"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.24): opacity 100 % is now really opaque; sliders in percent, at 0 % only the bars remain",
-    "In-game meter: minimal mode with adjustable hide delay; the frame now also surrounds the title bar; the lock sits in the title bar",
-    "In-game meter: docking option “Keep the same size”; hovering can show all windows",
-    "In-game meter: automatic mode – “in combat” counts as long as you or someone in your squad is fighting (even if you are dead); a linger time of 0 s now takes effect right after",
-    "In-game meter: font selection no longer flickers; skill icons are stored locally and load instantly on the next start",
-    "In-game meter: info page shows what the NPG Log Analyzer adds and how to turn on the median comparison",
-    "GW2 raid time: long breaks (over 30 min) no longer count, with the pure fight time below; on “Today” in hours instead of minutes:seconds (re-analyse older evenings once)"
+    "In-game meter (NPG Live Bridge 2.25): clock menu “Fight & scope” is clearer – every choice explains in one sentence how it counts",
+    "In-game meter: new “Count like” per window: Elite Insights (with barrier, WM % match) or arcdps (without barrier, from combat entry)",
+    "In-game meter: “Overall” with scope Boss only counts the time of boss fights",
+    "In-game meter: boss fights start with the arcdps log – time and damage like arcdps/Elite Insights, even if adds were hit before",
+    "In-game meter: tooltip on the fight time shows how it is currently counted"
    ],
    "runtime": 2,
-   "src": "208653727009020c33f965fde935f06f7336cfbc784490097414782f004118ee",
+   "src": "5a03c267d7672915c6232231cd3e2f77e2337bd7d3287c450317e6aa2e864008",
    "app": {
-    "url": "downloads/0.11.15/app-0.11.15.zip",
-    "sha256": "ac9b90e6ee6ad3c3996ecc0ca03c018880cf9dad33bd3b8c0af709e973dad448",
-    "size": 5734610,
-    "sig": "5ee5fe7bb1e0d9f79c997b2c0c8fd3011869a17ebc1d7bb909a7cd7b10f54586d08dad69460cc502956103cb4bef558852ffcd15c0f369882046f18b3f05840a"
+    "url": "downloads/0.11.16/app-0.11.16.zip",
+    "sha256": "248b8cabb0f0b076cf70cf9aa33e655a746fcf714edbc5186729b331f15a63b1",
+    "size": 5748058,
+    "sig": "0690b573fb0088ad8a2b30204b7db0ad55fca7aef0617ecbee2ac8751eb4cd2edaf641a2dcc97b98e3403c3c1e0ccf37863110b8e8ecdd71775b76b0c9125500"
    },
    "full": {
-    "url": "downloads/0.11.15/NPG-Log-Analyzer-0.11.15.zip",
-    "sha256": "9f47676f12d2cebaca823bcecec45050306e1d38782b5534d25182826b78ac87",
-    "size": 22310432
+    "url": "downloads/0.11.16/NPG-Log-Analyzer-0.11.16.zip",
+    "sha256": "e44945ec926db82a96ad37a26a010fc8b56eb38c6454d04599f21a6cd075b820",
+    "size": 22334209
    }
   }
  },
  "addon": {
-  "version": "2.24",
-  "url": "downloads/0.11.15/NPG_LiveBridge.dll",
-  "sha256": "c769b0f380d33b119b6fec8841cf8c68688ac8d48b7342431d85d36ea25623d9",
-  "size": 4834304
+  "version": "2.25",
+  "url": "downloads/0.11.16/NPG_LiveBridge.dll",
+  "sha256": "6dac2211dc9387395ffcd50584524b6f35b314f9ff33d92a1ee106ee8e5887d4",
+  "size": 4851712
  },
  "history": [
+  {
+   "version": "0.11.16",
+   "label": "0.11.16 Beta",
+   "date": "2026-12-07",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Meter (NPG Live Bridge 2.25): Uhr-Menü „Kampf & Bereich“ übersichtlicher – jede Auswahl erklärt in einem Satz, wie gezählt wird",
+    "Ingame-Meter: neu „Zählen wie“ pro Fenster: Elite Insights (mit Barriere, WM-% passen) oder arcdps (ohne Barriere, ab Kampfeintritt)",
+    "Ingame-Meter: „Gesamt“ im Bereich Boss zählt nur die Zeit der Boss-Kämpfe",
+    "Ingame-Meter: Boss-Kämpfe beginnen mit dem arcdps-Log – Zeit und Schaden wie arcdps/Elite Insights, auch wenn vorher Adds getroffen wurden",
+    "Ingame-Meter: Tooltip über der Kampfzeit zeigt, wie gerade gezählt wird"
+   ],
+   "notes_en": [
+    "In-game meter (NPG Live Bridge 2.25): clock menu “Fight & scope” is clearer – every choice explains in one sentence how it counts",
+    "In-game meter: new “Count like” per window: Elite Insights (with barrier, WM % match) or arcdps (without barrier, from combat entry)",
+    "In-game meter: “Overall” with scope Boss only counts the time of boss fights",
+    "In-game meter: boss fights start with the arcdps log – time and damage like arcdps/Elite Insights, even if adds were hit before",
+    "In-game meter: tooltip on the fight time shows how it is currently counted"
+   ]
+  },
   {
    "version": "0.11.15",
    "label": "0.11.15 Beta",
@@ -687,5 +703,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T18:10:50"
+ "updated": "2026-12-07T23:28:11"
 }
