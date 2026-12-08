@@ -8,6 +8,8 @@ Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, daten
 und log-analyzer/index.html und erzeugt kill-zeiten.html (liest data/kill-zeiten.json – die schreibt der NPG Log Analyzer)
 sowie loa-kill-zeiten.html für Lost Ark (liest data/loa-kill-zeiten.json, ebenfalls vom NPG Log Analyzer).
 Lost-Ark-Guides (ab 06.12.2026): content/lost-ark/<name>.json -> lost-ark/<name>.html + lost-ark/index.html; neue Guides oben in LOA_GUIDES eintragen.
+Optionale Felder im Lost-Ark-JSON (ab 08.12.2026): "kind" (Art, Standard „Shadow Raid“, z. B. „Abyssal Dungeon“) und
+"modes" (Schwierigkeiten für die Seitenbeschreibung, Standard „Normal und Hard“).
 """
 import json, html, os, re
 
@@ -16,8 +18,8 @@ CONTENT = os.path.join(ROOT, "content", "fraktale")
 RAIDS = os.path.join(ROOT, "content", "raids")
 LOA = os.path.join(ROOT, "content", "lost-ark")
 # Lost-Ark-Raid-Guides (ab 06.12.2026): Texte in content/lost-ark/<name>.json, Seiten unter lost-ark/<name>.html
-LOA_GUIDES = ["serca", "belgardin"]
-LOA_NAME = {"serca": "Shadow Raid · Serca", "belgardin": "Shadow Raid · Belgardin"}
+LOA_GUIDES = ["serca", "belgardin", "horizon-cathedral"]
+LOA_NAME = {"serca": "Shadow Raid · Serca", "belgardin": "Shadow Raid · Belgardin", "horizon-cathedral": "Abyssal Dungeon · Horizon Cathedral"}
 
 # Kategorien: Ordner, Name, Schild auf den Karten, Untertitel, Guides
 CATS = [
@@ -559,7 +561,7 @@ def loa_raid_html(g, prev, nxt):
 <div class="crumbs band"><a href="../index.html">Start</a> › <a href="index.html">Lost Ark</a> › <span>{e(g["title"])}</span></div>
 <section class="g-hero band">
   <div class="g-hero-in">
-    <p class="kick">Lost Ark · Shadow Raid · {e(g["players"])} · {e(g["levels"])}</p>
+    <p class="kick">Lost Ark · {e(g.get("kind", "Shadow Raid"))} · {e(g["players"])} · {e(g["levels"])}</p>
     <h1>{e(g["title"])}</h1>
     <p class="sub">{e(g["summary"])} Zu jedem Gate erst das Wichtigste, dann Details zum Nachschlagen und am Ende Klassen und Rollen.</p>
     <ul class="chips">{hchips}</ul>
@@ -584,7 +586,7 @@ def loa_raid_html(g, prev, nxt):
   <div class="prevnext">{loa_prevnext(prev, nxt)}</div>
 </section>'''
     gates = " und ".join(b["title"].split(" · ", 1)[-1] for b in bosses)
-    return page(g["title"] + " – Lost-Ark-Guide", f'{g["title"]}: {gates} – Mechaniken für Normal und Hard, Details und Klassen, kompakt auf Deutsch.', P, body, "loa-" + s, FINE_LOA)
+    return page(g["title"] + " – Lost-Ark-Guide", f'{g["title"]}: {gates} – Mechaniken für {g.get("modes", "Normal und Hard")}, Details und Klassen, kompakt auf Deutsch.', P, body, "loa-" + s, FINE_LOA)
 
 def loa_prevnext(prev, nxt):
     pn = f'<a class="pn prev" href="{prev}.html"><small>Vorheriger Guide</small>{e(LOA_NAME[prev])}</a>' if prev else "<span></span>"
@@ -593,7 +595,7 @@ def loa_prevnext(prev, nxt):
 
 def loa_card(g):
     return f'''<a class="ov parchment" href="{g["slug"]}.html" style="padding-top:20px">
-  <div class="ov-top"><p class="kicker">Shadow Raid · {e(g["players"])}</p><h3>{e(g["name"])}</h3><p class="sub">{e(" · ".join(b["title"].split(" · ", 1)[-1] for b in g["bosses"]))}</p></div>
+  <div class="ov-top"><p class="kicker">{e(g.get("kind", "Shadow Raid"))} · {e(g["players"])}</p><h3>{e(g["name"])}</h3><p class="sub">{e(" · ".join(b["title"].split(" · ", 1)[-1] for b in g["bosses"]))}</p></div>
   <p>{e(g["summary"])}</p>
   <ul class="chips dark">{"".join(f"<li>{e(x)}</li>" for x in g["card_chips"])}</ul>
   <span class="open">Guide öffnen →</span>
@@ -611,7 +613,7 @@ def loa_hub(gs=()):
   <div class="g-hero-in">
     <p class="kick">Lost Ark</p>
     <h1>Lost-Ark-Guides</h1>
-    <p class="sub">Kompakte Raid-Guides auf Deutsch – pro Gate das Wichtigste für Normal und Hard, Details zum Nachschlagen und welche Klassen gespielt werden. Dazu unsere Bestzeiten pro Raid und Gate.</p>
+    <p class="sub">Kompakte Raid-Guides auf Deutsch – pro Gate das Wichtigste für jede Schwierigkeit, Details zum Nachschlagen und welche Klassen gespielt werden. Dazu unsere Bestzeiten pro Raid und Gate.</p>
   </div>
 </section>
 <section class="band">
@@ -622,7 +624,7 @@ def loa_hub(gs=()):
   <div class="sec-head"><h2 class="brush">Unsere Raid-Zeiten</h2><a class="more" href="../loa-kill-zeiten.html">Zu den Raid-Zeiten →</a></div>
   <p class="cat-intro">Die Bestzeiten unserer Gruppe pro Gate – mit der Aufstellung beim schnellsten Clear.</p>
 </section>'''
-    return page("Lost-Ark-Guides", "Lost Ark Raid-Guides auf Deutsch (Serca, Belgardin) und die Raid-Bestzeiten der NerdPublic-Gaming-Gruppe.", "../", body, "loa-guides", FINE_LOA)
+    return page("Lost-Ark-Guides", ("Lost Ark Raid-Guides auf Deutsch" + (f" ({', '.join(g['name'] for g in gs)})" if gs else "") + " und die Raid-Bestzeiten der NerdPublic-Gaming-Gruppe."), "../", body, "loa-guides", FINE_LOA)
 
 def redirect(target):
     return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Weitergeleitet</title>

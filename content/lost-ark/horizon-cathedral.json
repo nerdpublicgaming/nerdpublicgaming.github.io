@@ -1,0 +1,389 @@
+{
+ "slug": "horizon-cathedral",
+ "name": "Horizon Cathedral",
+ "title": "Abyssal Dungeon · Horizon Cathedral",
+ "kind": "Abyssal Dungeon",
+ "players": "4 Spieler",
+ "levels": "Stufe 1 1700 · Stufe 2 1720 · Stufe 3 1750",
+ "modes": "alle drei Stufen",
+ "summary": "Gate 1 Archbishop Arcenos mit Glocken, Farbfeldern und Klonen – Gate 2 Vanguard of Fanaticism, seine verwandelte Gestalt, mit Musterleiste und Stimmgabeln. Mechaniken für alle drei Stufen.",
+ "card_chips": [
+  "4 Spieler",
+  "Stufe 1–3",
+  "unbegrenzte Wiederbelebungen"
+ ],
+ "general": {
+  "title": "Gilt im ganzen Dungeon",
+  "items": [
+   "<strong>Wiederbelebung ohne Limit:</strong> wer stirbt, kann nach 10 Sekunden wieder aufstehen – das kostet eine Phönixfeder oder 10 Kristalle. Vorbei ist der Versuch nur, wenn <strong>alle vier gleichzeitig</strong> tot sind. Trotzdem: jeder Tod fehlt beim Schaden.",
+   "<strong>Drei Stufen, ein Eintritt:</strong> Stufe 1 ab 1700, Stufe 2 ab 1720, Stufe 3 ab 1750. Alle Stufen teilen sich einen Eintrittszähler pro Woche. Die Mechaniken sind in den Quellen für alle Stufen gleich beschrieben – höhere Stufen haben deutlich mehr Lebenspunkte und geben mehr Belohnung.",
+   "<strong>Fortschritt bleibt:</strong> nach dem Abholen der Belohnung wird das Gate gespeichert. Die Gruppe stimmt ab, ob es weitergeht – Gate 2 kann man auch später machen.",
+   "<strong>Boss:</strong> Typ Mensch, Schwäche <strong>Dunkel</strong>. Beim Betreten wird ein Dunkel-Kartenset automatisch angelegt.",
+   "<strong>Kampfgegenstände:</strong> Dark Grenade in beiden Gates, <strong>Sacred Charm</strong> bzw. Sacred Bomb in Gate 1 (gegen Fesseln), <strong>Destruction Bomb</strong> in Gate 2 (Glocke), Atropin für DPS. Zum Lernen Time Stop einpacken.",
+   "<strong>Gold:</strong> charaktergebunden – Stufe 1: 13.500 + 16.500, Stufe 2: 16.000 + 24.000, Stufe 3: 20.000 + 30.000. Dazu Graced Shards (beim NPC gegen Ark-Grid-Kerne, Astrogems oder Material tauschen)."
+  ]
+ },
+ "bosses": [
+  {
+   "title": "Gate 1 · Archbishop Arcenos",
+   "anchor": "g1",
+   "kicker": "Gate 1 · alle Stufen · das Wichtigste",
+   "subtitle": "Arcenos, Erzbischof der Dämmerung (Typ Mensch, Schwäche Dunkel, lässt sich spotten). Große Mechaniken bei x180, x160, x100 und x60 – viele Guards, Glocken lenken und Farbfelder.",
+   "chips": [
+    {
+     "text": "Glocke treffen",
+     "hot": true
+    },
+    {
+     "text": "Schadens-Check x160",
+     "hot": true
+    },
+    {
+     "text": "Farbe merken x100",
+     "hot": false
+    },
+    {
+     "text": "Sacred Charm",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "Start–x180",
+     "desc": "Hammer, Linien, Guards",
+     "color": "#9a3412"
+    },
+    {
+     "label": "x180",
+     "desc": "Glocken-Ansturm",
+     "color": "#b45309"
+    },
+    {
+     "label": "x160",
+     "desc": "Schadens-Check · Guards",
+     "color": "#be123c"
+    },
+    {
+     "label": "x100",
+     "desc": "Schild · weiße/gelbe Felder",
+     "color": "#1e40af"
+    },
+    {
+     "label": "x60",
+     "desc": "Trennung · zwei Klone",
+     "color": "#6d28d9"
+    },
+    {
+     "label": "x60–0",
+     "desc": "Klone ca. jede Minute",
+     "color": "#0f766e"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "x180 · Glocken-Ansturm",
+     "wide": false,
+     "html": "Kleine Glocken fallen, eine <strong>große Glocke</strong> ist auf der Minikarte zu sehen – meist gegenüber vom Boss. Ein roter Pfeil markiert einen Spieler, auf den der Boss zustürmt: der Markierte lenkt ihn <strong>in die große Glocke</strong>. Bleibt sie stehen, explodiert sie – das wischt die Gruppe. Ab x160 kommt dabei zusätzlich eine Welle aus der Glocke: mit der <strong>Leertaste drüberspringen</strong>, sonst Betäubung."
+    },
+    {
+     "n": 2,
+     "title": "x160 · Schadens-Check",
+     "wide": true,
+     "html": "Der Boss verschwindet, in der Mitte öffnet sich eine sichere Zone, dann kommt er zurück und schlägt auf seine Glocke. Ihr habt nur <strong>rund 35–38 Sekunden</strong>, um genug Schaden zu machen – Burst und Atropin hier. Den <strong>Hammerschlag guarden</strong> (Just Guard), dann die große Kugel. Die Kugeln rundherum explodieren: nahe am Boss und an der großen Glocke bleiben. Achtung bei einer oder zwei <strong>übergroßen Kugeln</strong> – deren Explosion ist viel größer, dann lieber rausgehen statt die zweite zu guarden. Zu wenig Schaden = Wipe."
+    },
+    {
+     "n": 3,
+     "title": "x100 · Schild & Farbfelder",
+     "wide": false,
+     "html": "Vier Felder am Boden: <strong>zwei weiße, zwei gelbe</strong>. Jeder stellt sich allein in ein Feld seiner Markierung – zu zweit in einem Feld nehmen beide Schaden, einer wird gefesselt. Auf die <strong>Farbe des Aufblitzens</strong> achten: <strong>Weiß</strong> = Welle mit der Leertaste überspringen, <strong>Gelb</strong> = Just Guard. Erfolg gibt Schild-Schaden und einen Schadensbonus – den Schild vor Ablauf brechen."
+    },
+    {
+     "n": 4,
+     "title": "x60 · Trennung & Klone",
+     "wide": true,
+     "html": "Der Boss springt in die Mitte: den <strong>Hammerschlag guarden</strong>. Die Arena schrumpft, eine Linie teilt sie. Aus der Mitte raus, bis die Explosion durch ist, dann aufteilen: <strong>zwei nach links, zwei nach rechts</strong>. Von beiden Seiten kommen Klone – der <strong>springende</strong> braucht einen <strong>Just Guard</strong>, der am Boden anstürmende einen <strong>Konter</strong>. Wiederholt sich etwa jede Minute, später tauchen Klone zufällig auf und wollen geguardet werden."
+    },
+    {
+     "n": 5,
+     "title": "Stapel & Riesenhammer",
+     "wide": false,
+     "html": "Einige Angriffe geben einen Stapel-Debuff (hält 30 Sekunden). Bei <strong>3 Stapeln</strong> fällt ein Riesenhammer auf deine Position – sofort <strong>an den Rand, weg von der Gruppe</strong>."
+    },
+    {
+     "n": 6,
+     "title": "Lila Leiste & Spott",
+     "wide": false,
+     "html": "Die lila Stagger-Leiste leeren: der Boss liegt dann lange am Boden – große Schadensphase. Der Boss lässt sich spotten; ein Spieler sollte den Ansturm bei x180 bewusst lenken. Vorher absprechen, wer welche Feldfarbe nimmt und wer bei x60 links oder rechts steht."
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Guards im normalen Kampf",
+     "items": [
+      "<strong>Fliegender Hammer:</strong> guarden. <strong>Breite Linie nach einem Schlag:</strong> guarden.",
+      "<strong>Donut-Angriff</strong> (ab x160): zwei Guards hintereinander.",
+      "<strong>Linien + Teleport:</strong> ein Guard. <strong>Pfützen nach drei Hammerschlägen:</strong> guarden.",
+      "Verpasster Guard fesselt bzw. betäubt – Sacred Charm, Sacred Bomb oder Reinigung vom Support."
+     ]
+    },
+    {
+     "title": "Konter",
+     "items": [
+      "<strong>Sprung mit Betäubung:</strong> Konter – ab x160 als <strong>Koop-Konter</strong> für zwei Spieler.",
+      "<strong>Hammer drehen, fangen, Rückwärtsschritt:</strong> danach kommt ein Konter.",
+      "Bei x60 der am Boden anstürmende Klon: Konter (der springende: Guard)."
+     ]
+    },
+    {
+     "title": "Muster zum Ausweichen",
+     "items": [
+      "<strong>Drei Kugeln in Farben:</strong> den Hammer auf die Kugeln der <strong>anderen Farbe</strong> lenken – falsche Farbe gibt eine große Explosion.",
+      "<strong>Zwei gelbe Linien</strong> über zwei Spieler: stehen bleiben, nicht kreuzen.",
+      "<strong>Kreis füllt sich</strong> von innen oder außen, danach evtl. ein Strahl auf ein Ziel. <strong>Pizza-Muster</strong> endet in roten Linien.",
+      "<strong>Wand:</strong> schiebt weg, wer sie berührt. <strong>Hammer-Kreisel:</strong> wird ab x160 stärker, mit Pfützen und einem Angriff von innen nach außen."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "Kampfgegenstände: Dark Grenade, <strong>Sacred Charm</strong>/Sacred Bomb, Atropin, Time Stop zum Lernen.",
+      "Vorher festlegen: wer bei x180 den Boss lenkt, Feldfarben für x100, Seiten für x60.",
+      "Die Quellen nennen für x160 35 bzw. 38 Sekunden – rechnet mit dem kürzeren Wert."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: playnews.gg (Horizon-Cathedral-Guide), Yuname (Arcenos Phase 1, russisch), ExpCarry (Überblick) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "playnews.gg (Horizon-Cathedral-Guide)",
+     "url": "https://www.playnews.gg/en/guides/lost-ark-horizon-cathedral-the-4-player-abyss-dungeon-guide-at-ilvl-1700-august-2026"
+    },
+    {
+     "text": "Yuname (Arcenos Phase 1, russisch)",
+     "url": "https://docs.google.com/document/d/1dORxzs9QuCHdbn9uJ2qHtB5LP_H0nGMYnekeqzz8grQ"
+    },
+    {
+     "text": "ExpCarry (Überblick)",
+     "url": "https://expcarry.com/lost-ark-horizon-cathedral-guide"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  },
+  {
+   "title": "Gate 2 · Vanguard of Fanaticism",
+   "anchor": "g2",
+   "kicker": "Gate 2 · alle Stufen · das Wichtigste",
+   "subtitle": "Arcenos in verwandelter Gestalt. Die großen Mechaniken hängen hier nicht an den Lebensbalken, sondern an einer Musterleiste oben links: bei 50 % eine von zwei Varianten, bei 100 % die Stimmgabeln.",
+   "chips": [
+    {
+     "text": "Musterleiste beobachten",
+     "hot": true
+    },
+    {
+     "text": "Stimmgabeln bei 100 %",
+     "hot": true
+    },
+    {
+     "text": "Guard-Richtung",
+     "hot": false
+    },
+    {
+     "text": "Destruction Bomb",
+     "hot": false
+    }
+   ],
+   "timeline": [
+    {
+     "label": "Leiste 0–50 %",
+     "desc": "normale Muster",
+     "color": "#9a3412"
+    },
+    {
+     "label": "50 %",
+     "desc": "Variante 1 (Glocke) oder 2 (blauer Kreis)",
+     "color": "#b45309"
+    },
+    {
+     "label": "50–100 %",
+     "desc": "normale Muster",
+     "color": "#1e40af"
+    },
+    {
+     "label": "100 %",
+     "desc": "Stimmgabeln · Schadens-Check",
+     "color": "#be123c"
+    },
+    {
+     "label": "danach",
+     "desc": "Leiste füllt sich neu",
+     "color": "#0f766e"
+    }
+   ],
+   "rules": [
+    {
+     "n": 1,
+     "title": "Die Musterleiste",
+     "wide": false,
+     "html": "Oben links füllt sich eine Leiste – mit der Zeit und nach bestimmten Angriffen. <strong>Nicht die Lebensbalken</strong> bestimmen hier die großen Mechaniken, sondern diese Leiste: bei <strong>50 %</strong> kommt eine von zwei Varianten, bei <strong>100 %</strong> die Stimmgabeln."
+    },
+    {
+     "n": 2,
+     "title": "50 % · Variante 1: Glocke",
+     "wide": true,
+     "html": "Glockenschlag, dann Bodenschlag mit Pfützen und eine Fläche mit sicheren Zonen. Auf den <strong>zweiten Glockenschlag</strong> warten und die Welle mit der <strong>Leertaste überspringen</strong> – wer sie abbekommt, nimmt 20 Sekunden lang mehr Schaden. Zwei Spieler bekommen eine Linie: <strong>auseinandergehen</strong> und mit Just Guard <strong>Richtung Boss</strong> guarden (nicht in die gelben Muster). Das gibt viel Stagger; verpasst ist kein Wipe, aber die Erschöpfung fehlt."
+    },
+    {
+     "n": 3,
+     "title": "50 % · Variante 2: blauer Kreis",
+     "wide": false,
+     "html": "Ein großer <strong>blauer Kreis betäubt</strong> – rechtzeitig weglaufen. Danach kommen Wellen bzw. gelbe Guard-Muster: einen Platz suchen, an dem sich nichts überschneidet, und im richtigen Moment guarden. Überschneiden sich zwei Wellen, lieber ausweichen als blocken. Wer einen Guard verpasst, bekommt die nächsten in seine Richtung."
+    },
+    {
+     "n": 4,
+     "title": "100 % · Stimmgabeln",
+     "wide": true,
+     "html": "Nach einer Zwischenszene stehen <strong>60 Stimmgabeln</strong> in der Arena, jede senkt den Schaden am Boss um 1,5 %. Ihr habt etwa <strong>1,5 Minuten</strong>. Jeder stellt sich auf seinen Platz im <strong>mittleren Ring</strong> zwischen den Gabeln und guardet die langsame Schallwelle so, dass sie <strong>im Uhrzeigersinn in die Gabeln</strong> geht. <strong>Nie in Richtung Boss</strong> guarden – das löst eine riesige Explosion aus, die alle töten kann. Schadens-Check verfehlt = Wipe."
+    },
+    {
+     "n": 5,
+     "title": "Gabeln übrig?",
+     "wide": false,
+     "html": "Stehen nach der ersten Welle noch Gabeln, gibt es einen zweiten Versuch: <strong>ein Spieler guardet</strong>, die anderen machen Schaden am Boss. Bleiben Gabeln stehen, kommt das Muster später wieder."
+    },
+    {
+     "n": 6,
+     "title": "Erschöpfung & Glocke",
+     "wide": false,
+     "html": "Ist die Stagger-Leiste leer, fällt der Boss um. Dann die <strong>Glocke zerstören</strong> (Destruction Bomb) – das verlängert die Schadensphase. Hier Burst und Atropin einsetzen."
+    }
+   ],
+   "figures": [],
+   "details": [
+    {
+     "title": "Weitere Muster",
+     "items": [
+      "<strong>Glocke geworfen und zurückgezogen:</strong> sternförmige Wellen – hinter der Glocke bleiben.",
+      "<strong>Wandernder gelber Kreis:</strong> explodiert und hinterlässt eine sichere Zone.",
+      "<strong>Donut + Glockenwurf:</strong> vor dem Glockenschlag raus aus dem Donut, nach dem Zielen hinter den Boss.",
+      "<strong>Seilspringen:</strong> Wellen nach Glockenschlägen mit der Leertaste überspringen."
+     ]
+    },
+    {
+     "title": "Guards & Konter",
+     "items": [
+      "<strong>Kristalle:</strong> beim Aufdrehen guarden, danach den Splittern ausweichen. <strong>Zwei Glocken:</strong> langer Guard.",
+      "<strong>Langsames Gehen:</strong> danach kommt ein Konter.",
+      "<strong>Rot leuchtende Glocke am Boden:</strong> Koop-Konter – die Kamera dabei nicht von der Gruppe wegdrehen."
+     ]
+    },
+    {
+     "title": "Ausrüstung & Absprache",
+     "items": [
+      "Kampfgegenstände: Dark Grenade, <strong>Destruction Bomb</strong>, Atropin, Time Stop zum Lernen.",
+      "Vorher festlegen: feste Plätze im mittleren Ring für die Stimmgabeln (wer guardet wohin), und wer im zweiten Versuch allein guardet.",
+      "Bei 50 % Variante 1: die zwei Markierten gehen auseinander, die anderen halten Abstand."
+     ]
+    }
+   ],
+   "note": "Mechaniken nach: playnews.gg (Horizon-Cathedral-Guide), Yuname (Arcenos Phase 2, russisch) · Klassendaten: lostark.bible",
+   "sources": [
+    {
+     "text": "playnews.gg (Horizon-Cathedral-Guide)",
+     "url": "https://www.playnews.gg/en/guides/lost-ark-horizon-cathedral-the-4-player-abyss-dungeon-guide-at-ilvl-1700-august-2026"
+    },
+    {
+     "text": "Yuname (Arcenos Phase 2, russisch)",
+     "url": "https://docs.google.com/document/d/1C8MLpndrXARkazC9vm2fzedJc3CInWyLE4WpHD72wTY"
+    },
+    {
+     "text": "lostark.bible",
+     "url": "https://lostark.bible"
+    }
+   ]
+  }
+ ],
+ "gates": [
+  [
+   "Archbishop Arcenos",
+   "G1 · Archbishop Arcenos"
+  ],
+  [
+   "Arcenos, Vanguard of Fanaticism",
+   "G2 · Vanguard of Fanaticism"
+  ]
+ ],
+ "roles": [
+  [
+   {
+    "badge": "Support"
+   },
+   "Bard (Desperate Salvation), Artist (Full Bloom), Paladin (Blessed Aura), Valkyrie (Liberator)",
+   "Bei 4 Spielern genau ein Support. Er reinigt Fesseln und Betäubungen nach verpassten Guards (Gate 1) und hält Schilde für die Schadens-Checks bereit. Anteil auf Stufe 3 (G1): Bard (Desperate Salvation) 7,2 %, Artist (Full Bloom) 6,5 %, Paladin (Blessed Aura) 6,2 %, Valkyrie (Liberator) 5,0 %."
+  ],
+  [
+   {
+    "badge": "Stagger"
+   },
+   "Klassen mit viel Stagger und Zerstörung, dazu Destruction Bomb in Gate 2",
+   "Die lila Leiste leeren gibt die große Schadensphase; in Gate 2 danach die Glocke zerstören. Die Guards Richtung Boss bei 50 % (Variante 1) geben zusätzlich Stagger."
+  ],
+  [
+   {
+    "badge": "DPS"
+   },
+   "beliebig – siehe Tabelle",
+   "Kein Pflicht-Spec. Die zwei Schadens-Checks (x160 in Gate 1, Stimmgabeln in Gate 2) sind die harten Stellen – Burst und Atropin dafür aufheben."
+  ]
+ ],
+ "classes": {
+  "meta": "Daten: lostark.bible (Raid-Statistik, Patch nov26), Stand 07.12.2026 · Anteil = Anteil der Einträge pro Spec an diesem Gate und dieser Stufe, Median-rDPS nur bei mindestens 10 Einträgen (gewichtet über die iLvl-Stufen), Clear-Rate = alle Spieler der letzten 14 Tage. Supports stehen unten bei den Rollen.",
+  "head": [
+   "Gate · Stufe",
+   "Häufigste DPS-Specs (Anteil)",
+   "Höchster Median-rDPS"
+  ],
+  "rows": [
+   [
+    "G1 · Archbishop Arcenos",
+    "Stufe 1 · iLvl 1700–1719 · Clear-Rate 80,4 %",
+    "Souleater (Full Moon Harvester) 3,5 %, Souleater (Night's Edge) 2,9 %, Berserker (Mayhem) 2,8 %, Dimensionalist (Time Wielder) 2,6 %",
+    "Berserker (Mayhem) 212 Mio, Glaivier (Control) 195 Mio, Soulfist (Supreme Art) 185 Mio, Sorceress (Reflux) 182 Mio"
+   ],
+   [
+    "G1 · Archbishop Arcenos",
+    "Stufe 2 · iLvl 1720–1749 · Clear-Rate 80,3 %",
+    "Dimensionalist (Time Wielder) 4,5 %, Guardian Knight (Dreadful Roar) 3,1 %, Guardian Knight (Hellfire Successor) 3,1 %, Dimensionalist (Space Wielder) 2,9 %",
+    "Glaivier (Control) 318 Mio, Reaper (Lunar Voice) 315 Mio, Dimensionalist (Space Wielder) 312 Mio, Soulfist (Supreme Art) 306 Mio"
+   ],
+   [
+    "G1 · Archbishop Arcenos",
+    "Stufe 3 · iLvl 1750+ · Clear-Rate 89,3 %",
+    "Wildsoul (Ferality) 3,1 %, Berserker (Mayhem) 3,0 %, Aeromancer (Wind Fury) 2,9 %, Gunlancer (Lone Knight) 2,7 %",
+    "Reaper (Lunar Voice) 604 Mio, Soulfist (Supreme Art) 598 Mio, Gunlancer (Combat Readiness) 597 Mio, Berserker (Berserker Technique) 596 Mio"
+   ],
+   [
+    "G2 · Vanguard of Fanaticism",
+    "Stufe 1 · iLvl 1700–1719 · Clear-Rate 93,3 %",
+    "Souleater (Full Moon Harvester) 3,6 %, Souleater (Night's Edge) 2,9 %, Berserker (Mayhem) 2,8 %, Arcanist (Order of the Emperor) 2,7 %",
+    "Berserker (Mayhem) 207 Mio, Sharpshooter (Death Strike) 188 Mio, Soulfist (Supreme Art) 186 Mio, Artillerist (Barrage Enhancement) 185 Mio"
+   ],
+   [
+    "G2 · Vanguard of Fanaticism",
+    "Stufe 2 · iLvl 1720–1749 · Clear-Rate 95,6 %",
+    "Dimensionalist (Time Wielder) 4,4 %, Guardian Knight (Hellfire Successor) 3,1 %, Guardian Knight (Dreadful Roar) 3,1 %, Dimensionalist (Space Wielder) 2,9 %",
+    "Dimensionalist (Time Wielder) 311 Mio, Soulfist (Supreme Art) 305 Mio, Artillerist (Barrage Enhancement) 303 Mio, Sorceress (Igniter) 302 Mio"
+   ],
+   [
+    "G2 · Vanguard of Fanaticism",
+    "Stufe 3 · iLvl 1750+ · Clear-Rate 97,5 %",
+    "Wildsoul (Ferality) 3,1 %, Berserker (Mayhem) 3,0 %, Aeromancer (Wind Fury) 2,9 %, Gunlancer (Lone Knight) 2,8 %",
+    "Berserker (Berserker Technique) 607 Mio, Soulfist (Supreme Art) 597 Mio, Gunlancer (Combat Readiness) 590 Mio, Reaper (Lunar Voice) 584 Mio"
+   ]
+  ]
+ }
+}
