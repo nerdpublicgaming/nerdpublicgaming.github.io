@@ -1,41 +1,49 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.18",
-   "label": "0.11.18 Beta",
+   "version": "0.11.19",
+   "label": "0.11.19 Beta",
    "date": "2026-12-08",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.27): Simplified Chinese (简体中文) mit eingebauter Schrift (Noto Sans SC) – bei chinesischem Windows automatisch aktiv",
-    "Ingame-Meter: chinesischer Client – Spieler-, Boss- und Skill-Namen mit chinesischen Zeichen werden angezeigt, auch wenn das Addon auf Deutsch oder Englisch steht",
-    "Verlauf: Die Tabelle „Kill-Zeiten pro Abend“ zeigt wieder die richtige Spaltenüberschrift (statt „[object Object]“)"
+    "Live-Meter-Addon: Installation jetzt über die Nexus-Addon-Library – Einstellungen und Einrichtung zeigen nur noch den Weg dorthin"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.27): Simplified Chinese (简体中文) with a built-in font (Noto Sans SC) – active automatically on Chinese Windows",
-    "In-game meter: Chinese client – player, boss and skill names with Chinese characters are shown, even when the add-on is set to German or English",
-    "History: the “kill times per evening” table shows the correct column header again (instead of “[object Object]”)"
+    "Live meter add-on: now installed via the Nexus Addon Library – settings and setup only show the way there"
    ],
    "runtime": 2,
-   "src": "ac29806925cc36f847a6c406c39dbef74f2842f6248d981296eba54db69752bd",
+   "src": "3fd594a27faa4c71cfc317575dc5306a713490b45e8971278a0482786f729003",
    "app": {
-    "url": "downloads/0.11.18/app-0.11.18.zip",
-    "sha256": "a572d19f674149a8ce4b5bef75e4d67c430fac67b35678ab6860d6caaf22f722",
-    "size": 10272193,
-    "sig": "b537bd3a2492aa24e9b6fd601b7a8f75c0f8497b81830c58a552d21f84b189c59c6e2893cec6dd96d1247f1f0b2e08a184bde609bd683c94f8167cd6afa9c903"
+    "url": "downloads/0.11.19/app-0.11.19.zip",
+    "sha256": "8cfd55df31415181dde1e4ee95d0df97f0bc3a3dfd9541009db8fc668a810c72",
+    "size": 10272566,
+    "sig": "b35fa53bca1d423edea47b28d776ba7ed34cc19f33ccaaa52550d0938504e07b97bd0b1d9299b2e2cdf7ddbee05f553a9e7677e55af5abc94200289624f67d0c"
    },
    "full": {
-    "url": "downloads/0.11.18/NPG-Log-Analyzer-0.11.18.zip",
-    "sha256": "ba56348a6958c14bd32e8da3803ca2e2b8f2ae7c3227f046dcea624e2d29b3a7",
-    "size": 31110569
+    "url": "downloads/0.11.19/NPG-Log-Analyzer-0.11.19.zip",
+    "sha256": "83b9f4f3a181ebead85419557693e82fff1b8e333fdc8dfcfa36435046a1af94",
+    "size": 31110942
    }
   }
  },
  "addon": {
   "version": "2.27",
-  "url": "downloads/0.11.18/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.19/NPG_LiveBridge.dll",
   "sha256": "c73c87be24361466d1bbe56bf1c242bb1cbf900d150d0d710a69f51366f5a400",
   "size": 9851392
  },
  "history": [
+  {
+   "version": "0.11.19",
+   "label": "0.11.19 Beta",
+   "date": "2026-12-08",
+   "channel": "beta",
+   "notes": [
+    "Live-Meter-Addon: Installation jetzt über die Nexus-Addon-Library – Einstellungen und Einrichtung zeigen nur noch den Weg dorthin"
+   ],
+   "notes_en": [
+    "Live meter add-on: now installed via the Nexus Addon Library – settings and setup only show the way there"
+   ]
+  },
   {
    "version": "0.11.18",
    "label": "0.11.18 Beta",
@@ -729,5 +737,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T16:33:35"
+ "updated": "2026-12-08T17:00:20"
 }
