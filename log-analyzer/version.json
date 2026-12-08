@@ -1,45 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.16",
-   "label": "0.11.16 Beta",
-   "date": "2026-12-07",
+   "version": "0.11.17",
+   "label": "0.11.17 Beta",
+   "date": "2026-12-08",
    "notes": [
-    "Ingame-Meter (NPG Live Bridge 2.25): Uhr-Menü „Kampf & Bereich“ übersichtlicher – jede Auswahl erklärt in einem Satz, wie gezählt wird",
-    "Ingame-Meter: neu „Zählen wie“ pro Fenster: Elite Insights (mit Barriere, WM-% passen) oder arcdps (ohne Barriere, ab Kampfeintritt)",
-    "Ingame-Meter: „Gesamt“ im Bereich Boss zählt nur die Zeit der Boss-Kämpfe",
-    "Ingame-Meter: Boss-Kämpfe beginnen mit dem arcdps-Log – Zeit und Schaden wie arcdps/Elite Insights, auch wenn vorher Adds getroffen wurden",
-    "Ingame-Meter: Tooltip über der Kampfzeit zeigt, wie gerade gezählt wird"
+    "Ingame-Meter (NPG Live Bridge 2.26): neue Sprache Simplified Chinese (简体中文) – bei chinesischem Windows automatisch; nutzt die Windows-Schrift Microsoft YaHei",
+    "Mehr Stabilität: Guild Wars 2 und Lost Ark laufen jetzt getrennt – hat ein Spiel einen Fehler, funktioniert das andere trotzdem weiter"
    ],
    "notes_en": [
-    "In-game meter (NPG Live Bridge 2.25): clock menu “Fight & scope” is clearer – every choice explains in one sentence how it counts",
-    "In-game meter: new “Count like” per window: Elite Insights (with barrier, WM % match) or arcdps (without barrier, from combat entry)",
-    "In-game meter: “Overall” with scope Boss only counts the time of boss fights",
-    "In-game meter: boss fights start with the arcdps log – time and damage like arcdps/Elite Insights, even if adds were hit before",
-    "In-game meter: tooltip on the fight time shows how it is currently counted"
+    "In-game meter (NPG Live Bridge 2.26): new language Simplified Chinese (简体中文) – automatic on Chinese Windows; uses the Windows font Microsoft YaHei",
+    "More stability: Guild Wars 2 and Lost Ark now run separately – if one game hits an error, the other keeps working"
    ],
    "runtime": 2,
-   "src": "5a03c267d7672915c6232231cd3e2f77e2337bd7d3287c450317e6aa2e864008",
+   "src": "0c0e88fdce698d3d636e07608a4496fb5318a05ed908cab95b9d10f11ff8963e",
    "app": {
-    "url": "downloads/0.11.16/app-0.11.16.zip",
-    "sha256": "248b8cabb0f0b076cf70cf9aa33e655a746fcf714edbc5186729b331f15a63b1",
-    "size": 5748058,
-    "sig": "0690b573fb0088ad8a2b30204b7db0ad55fca7aef0617ecbee2ac8751eb4cd2edaf641a2dcc97b98e3403c3c1e0ccf37863110b8e8ecdd71775b76b0c9125500"
+    "url": "downloads/0.11.17/app-0.11.17.zip",
+    "sha256": "0d1a04ab91aa255b07dffcde2207eedcc51737a31a35bddad2809bcc7a38e421",
+    "size": 5851754,
+    "sig": "540c799e50d315b776372a471cb75524b6e27b6e4866689a773cc3baf48d92e682cde119e7142d4f815e34d4f0dd5666715e6f6175965d6b2bd4778770d0b00b"
    },
    "full": {
-    "url": "downloads/0.11.16/NPG-Log-Analyzer-0.11.16.zip",
-    "sha256": "e44945ec926db82a96ad37a26a010fc8b56eb38c6454d04599f21a6cd075b820",
-    "size": 22334209
+    "url": "downloads/0.11.17/NPG-Log-Analyzer-0.11.17.zip",
+    "sha256": "091995627b20155f61ab467590513dca1846b26eb702e4edf099d8c65a460c25",
+    "size": 22451023
    }
   }
  },
  "addon": {
-  "version": "2.25",
-  "url": "downloads/0.11.16/NPG_LiveBridge.dll",
-  "sha256": "6dac2211dc9387395ffcd50584524b6f35b314f9ff33d92a1ee106ee8e5887d4",
-  "size": 4851712
+  "version": "2.26",
+  "url": "downloads/0.11.17/NPG_LiveBridge.dll",
+  "sha256": "961e4a70c99d51026d0b0205282683fb29dfb35195bcfafd4304124c7bc55703",
+  "size": 4892160
  },
  "history": [
+  {
+   "version": "0.11.17",
+   "label": "0.11.17 Beta",
+   "date": "2026-12-08",
+   "channel": "beta",
+   "notes": [
+    "Ingame-Meter (NPG Live Bridge 2.26): neue Sprache Simplified Chinese (简体中文) – bei chinesischem Windows automatisch; nutzt die Windows-Schrift Microsoft YaHei",
+    "Mehr Stabilität: Guild Wars 2 und Lost Ark laufen jetzt getrennt – hat ein Spiel einen Fehler, funktioniert das andere trotzdem weiter"
+   ],
+   "notes_en": [
+    "In-game meter (NPG Live Bridge 2.26): new language Simplified Chinese (简体中文) – automatic on Chinese Windows; uses the Windows font Microsoft YaHei",
+    "More stability: Guild Wars 2 and Lost Ark now run separately – if one game hits an error, the other keeps working"
+   ]
+  },
   {
    "version": "0.11.16",
    "label": "0.11.16 Beta",
@@ -703,5 +711,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T23:28:11"
+ "updated": "2026-12-08T13:05:47"
 }
