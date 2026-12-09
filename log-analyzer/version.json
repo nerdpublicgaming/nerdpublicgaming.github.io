@@ -1,49 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.20",
-   "label": "0.11.20 Beta",
-   "date": "2026-12-08",
+   "version": "0.11.21",
+   "label": "0.11.21 Beta",
+   "date": "2026-12-09",
    "notes": [
-    "SWTOR-Alpha: Star Wars: The Old Republic für Tester mit Alpha-Code (Abend auswerten, Spieler, Bosse, Wochenbericht, Charaktere, Archiv, Trainingspuppe, Overlay ‚Persönliche Werte‘ im Spiel). Ohne Code bleibt SWTOR ‚soon‘.",
-    "Addon: Chinesisch zeigt keine „?“ mehr – das Addon baut seine chinesische Schrift selbst (die aktuelle Nexus-Version übernahm nur einen Teil der Zeichen).",
-    "Addon: Neue Sprache Simplified Chinese (简体中文) mit eingebauter Schrift (Noto Sans SC); chinesische Spieler-, Boss- und Skill-Namen werden angezeigt.",
-    "Addon: Boons – pro Boon wählbar, ob er eine Ampel bekommt (Spalte „Ampel“ in den Optionen, pro Fenster).",
-    "Addon: Boons – „Nur Gruppenzeilen“ zeigt eine Zeile pro Untergruppe.",
-    "Addon: Boons – Spalten gleich breit, bei schmalem Fenster seitlich scrollen statt quetschen; Spaltenbreiten mit der Maus ziehbar und gespeichert.",
-    "Addon: Das Optionsfenster merkt sich seine Position."
+    "Addon: Boons – Reihenfolge der Spalten per Ziehen am Spaltenkopf ändern (pro Fenster gespeichert, „Reihenfolge zurücksetzen“).",
+    "Addon: Boons – Farben wählbar (pro Fenster): Hintergrund und Zahl je Standard, Ampel, Klassenfarbe oder Untergruppen-Farbe; Hintergrund optional als Balken nach Uptime."
    ],
    "notes_en": [
-    "SWTOR alpha: Star Wars: The Old Republic for testers with an alpha code (analyze evening, players, bosses, weekly report, characters, archive, training dummy, in-game overlay ‘Personal stats’). Without a code SWTOR stays ‘soon’.",
-    "Add-on: Chinese no longer shows “?” – the add-on now builds its own Chinese font (the current Nexus version only took over part of the characters).",
-    "Add-on: New language Simplified Chinese (简体中文) with a built-in font (Noto Sans SC); Chinese player, boss and skill names are shown.",
-    "Add-on: Boons – choose per boon whether it gets a traffic light (column “Traffic light” in the options, per window).",
-    "Add-on: Boons – “Group rows only” shows one row per subgroup.",
-    "Add-on: Boons – columns have equal width, a narrow window scrolls sideways instead of squeezing; column widths can be dragged with the mouse and are saved.",
-    "Add-on: The options window remembers its position."
+    "Add-on: Boons – change the column order by dragging the column header (saved per window, “Reset order”).",
+    "Add-on: Boons – selectable colours (per window): background and number each default, traffic light, class colour or subgroup colour; background optionally as a bar by uptime."
    ],
    "runtime": 2,
-   "src": "ed9ae476474ebbdcee3c9aa6fc81f30db9634ab22421a5758946e29f8922513c",
+   "src": "c978a50c93816e4eb8cdd06c84974c4ac01f051ddfbbe231cd316063124605b3",
    "app": {
-    "url": "downloads/0.11.20/app-0.11.20.zip",
-    "sha256": "44370d90951c7cef34b275533d8a5d5e6fe38477b5ac85780d6d55d096b9e1cf",
-    "size": 10498478,
-    "sig": "b6521ca5fffb6fdb80f346e58f198ee92babaf75cc369c17ff831d4fab656419b392b0ae1621b0f5e2a674260832fed2d8bea88569b146a22a50edacf5586a08"
+    "url": "downloads/0.11.21/app-0.11.21.zip",
+    "sha256": "3af399c57ff865325ec1945dedbd95275ed981d10be870083666b85c556ee222",
+    "size": 10508093,
+    "sig": "53a55dd0a95895564e8948bb6881c384539724ea683e544e446e088e35552f62dc71a9b2b6be65fb7489789dc552a9114218c5ecddc2471726d994b4aa328205"
    },
    "full": {
-    "url": "downloads/0.11.20/NPG-Log-Analyzer-0.11.20.zip",
-    "sha256": "f65fd28f55beb4f42a6897ce2208d66016befecc5d1bd8217f5043c7c496df6c",
-    "size": 31346957
+    "url": "downloads/0.11.21/NPG-Log-Analyzer-0.11.21.zip",
+    "sha256": "012501d10937976af438258370aeab35d871ef0e9cf2cc84b96ca4359f9793d1",
+    "size": 31365419
    }
   }
  },
  "addon": {
-  "version": "2.28",
-  "url": "downloads/0.11.20/NPG_LiveBridge.dll",
-  "sha256": "37f1b556076184a559b79d3da792780a5a0e451c70eea079041a9ef1302400a4",
-  "size": 9864704
+  "version": "2.29",
+  "url": "downloads/0.11.21/NPG_LiveBridge.dll",
+  "sha256": "b4960eaad26a0bb5bc8c4e6da10cf8ef59b9985444a57df459bf0a8c474f3bae",
+  "size": 9885184
  },
  "history": [
+  {
+   "version": "0.11.21",
+   "label": "0.11.21 Beta",
+   "date": "2026-12-09",
+   "channel": "beta",
+   "notes": [
+    "Addon: Boons – Reihenfolge der Spalten per Ziehen am Spaltenkopf ändern (pro Fenster gespeichert, „Reihenfolge zurücksetzen“).",
+    "Addon: Boons – Farben wählbar (pro Fenster): Hintergrund und Zahl je Standard, Ampel, Klassenfarbe oder Untergruppen-Farbe; Hintergrund optional als Balken nach Uptime."
+   ],
+   "notes_en": [
+    "Add-on: Boons – change the column order by dragging the column header (saved per window, “Reset order”).",
+    "Add-on: Boons – selectable colours (per window): background and number each default, traffic light, class colour or subgroup colour; background optionally as a bar by uptime."
+   ]
+  },
   {
    "version": "0.11.20",
    "label": "0.11.20 Beta",
@@ -773,5 +777,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T18:38:48"
+ "updated": "2026-12-09T18:20:05"
 }
