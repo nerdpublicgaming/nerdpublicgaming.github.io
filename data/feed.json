@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:07:00.801Z",
+  "updated": "2026-12-12T04:31:20.388Z",
   "live": {
     "isLive": false,
     "lastSeen": "2026-12-04T23:38:40.382Z"
@@ -9,7 +9,7 @@
       "id": "fRt3pJxUbOA",
       "title": "test",
       "published": "2026-12-09T19:12:39+00:00",
-      "views": 12,
+      "views": 14,
       "thumb": "data/thumbs/yt-fRt3pJxUbOA.jpg"
     },
     {
@@ -62,5 +62,16 @@
       "thumb": "data/thumbs/yt-N8H4KxIxZJc.jpg"
     }
   ],
-  "clips": []
+  "clips": [
+    {
+      "id": "GrossHorriblePheasantChocolateRain-yJQVTQFVKAvNl8e7",
+      "url": "https://www.twitch.tv/nerdpublicgaming/clip/GrossHorriblePheasantChocolateRain-yJQVTQFVKAvNl8e7",
+      "title": "DROPS! [ger/eng] [SC]-Supremecommanders!  Fraktale & mein eigenes GW2-Addon 🔧 | DE/EN | !discord",
+      "views": 1,
+      "created": "2026-12-11T19:41:17Z",
+      "duration": 30,
+      "creator": "nerdpublicgaming",
+      "thumb": "data/thumbs/clip-GrossHorriblePheasantChocolateRain-yJQVTQFVKAvNl8e7.jpg"
+    }
+  ]
 }
