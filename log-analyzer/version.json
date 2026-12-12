@@ -1,41 +1,93 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.22",
-   "label": "0.11.22 Beta",
+   "version": "0.11.23",
+   "label": "0.11.23 Beta",
    "date": "2026-12-12",
    "notes": [
-    "SWTOR ist jetzt für alle freigeschaltet (Beta) – kein Alpha-Code mehr nötig. Am Spiel-Umschalter steht „Beta“.",
-    "SWTOR: Die Overlays zeichnet jetzt ‚NPG Overlay.exe‘ selbst – wenig Arbeitsspeicher, Regler ‚Hintergrund‘ und ‚Inhalt‘, auf Wunsch automatisch ausblenden, wenn das Kampflog nicht live ist. Darstellung ‚Kompatibel (WebView2)‘ bleibt als Ausweg.",
-    "SWTOR: Neue Overlays ‚Timer‘ (Boss-Timer als Balken: wann die nächste Fähigkeit oder Phase kommt) und ‚Warnungen‘ (Warntexte über dem Spiel mit Signalton) nach den Timern von BARAS – in den Operationen, nicht in Flashpoints."
+    "Addon 2.31: Bis zu 10 Fenster, jedes ganz einzeln einstellbar (auch Design, Schriften, Balken, Statusleiste); Fenster lassen sich verknüpfen (A–F).",
+    "Addon: Mit Umschalt beim Ziehen an eine ganze Säule oder Reihe andocken.",
+    "Addon: Kill-Prognose („Kill in ca. 1:42“, mit Wingman-Vergleich) und Statusleisten-Felder für DPS auf alle Ziele.",
+    "Addon: Boon-Lücken-Warnung – fehlende Quickness/Alacrity deiner Gruppe blinkt rot.",
+    "Addon: Streamer-Modus (andere Namen als „Klasse + Nummer“, nie Accounts) und Farbenblind-Modus (Rot-Grün, Blau-Gelb).",
+    "Addon: Kompakte Boon-Leiste mit deinen eigenen Boons; Boons „Erzeugt“ mit Ampel und Filter „Nur Spieler, die Boons geben“.",
+    "Addon: Neue Reiter „Mechaniken“ (Downs, Tode, Treffer der häufigsten Gegner-Skills) und „Heilung“ (arcdps healing stats); Breakbar mit Treffern und Phasen.",
+    "Addon: Fenster-Vorlage als kurzen Text teilen (NPG1:…) und einfügen.",
+    "Addon: Killproof.me-Fenster (LI/LD, UFE, Mount-Balrior-Token, Titel) für alle Squad-Spieler, Standard aus.",
+    "Addon: „Boss“ zählt bei Kämpfen mit mehreren Haupt-Bossen alle Bosse wie Elite Insights (aus 2.30).",
+    "Alle neuen Funktionen sind nach dem Update aus – einschalten in den Optionen.",
+    "Live-Meter im Programm vereinfacht: zeigt nur noch die Verbindung zum Ingame-Addon, ob Wingman-Median-Werte für den Boss da sind, sowie NM/CM und Design – Schaden, Boons usw. zeigt das Ingame-Fenster."
    ],
    "notes_en": [
-    "SWTOR is now unlocked for everyone (beta) – no alpha code needed any more. The game switcher shows “Beta”.",
-    "SWTOR: ‘NPG Overlay.exe’ now draws the overlays itself – little memory, ‘Background’ and ‘Content’ sliders, optionally hidden while the combat log is not live. The ‘Compatible (WebView2)’ display stays as a fallback.",
-    "SWTOR: New overlays ‘Timers’ (boss timers as bars: when the next ability or phase comes) and ‘Alerts’ (alert texts on top of the game with a sound) based on the BARAS timers – in operations, not in flashpoints."
+    "Add-on 2.31: Up to 10 windows, each fully configurable on its own (including design, fonts, bars, status bar); windows can be linked (A–F).",
+    "Add-on: Hold Shift while dragging to dock to a whole column or row.",
+    "Add-on: Kill forecast (“Kill in approx. 1:42”, with Wingman comparison) and status bar fields for DPS on all targets.",
+    "Add-on: Boon gap warning – missing Quickness/Alacrity in your subgroup flashes red.",
+    "Add-on: Streamer mode (other names as “class + number”, never accounts) and colour-blind mode (red-green, blue-yellow).",
+    "Add-on: Compact boon bar with your own boons; boons “Generated” with traffic light and the filter “Only players who give boons”.",
+    "Add-on: New tabs “Mechanics” (downs, deaths, hits by the most frequent enemy skills) and “Healing” (arcdps healing stats); breakbar with hits and phases.",
+    "Add-on: Share a window preset as a short text (NPG1:…) and paste it.",
+    "Add-on: Killproof.me window (LI/LD, UFE, Mount Balrior tokens, titles) for all squad players, off by default.",
+    "Add-on: “Boss” now counts every main boss in multi-boss encounters, like Elite Insights (from 2.30).",
+    "All new features are off after the update – turn them on in the options.",
+    "Live meter in the program simplified: it only shows the connection to the in-game add-on, whether Wingman median values exist for the boss, plus NM/CM and design – damage, boons etc. are shown by the in-game window."
    ],
    "runtime": 2,
-   "src": "a9ed1d7059553c15ec4d219f515d331b70fba78c1a7d68ef6eefb2d85c758d85",
+   "src": "59df0b04b014071c37e5c6bf89470b6971c342666e4bdc522271f0bcb892baba",
    "app": {
-    "url": "downloads/0.11.22/app-0.11.22.zip",
-    "sha256": "ae0cad6c32dc3978fe26b95a094dd891360011172eb0d0833600764363df46ff",
-    "size": 10906122,
-    "sig": "d994302431711fdd5ca9261803bb1c1402cf7111b5dba05b1f31704905e71e0067d6ac6d4619b8ad656ce10e0f237a2a7c20b95d0a7206808f0babb234c8c50a"
+    "url": "downloads/0.11.23/app-0.11.23.zip",
+    "sha256": "7ad5e9ae0022f588d7ba24681c70fb316cf9631cd4308aeead52c00f4d715403",
+    "size": 11018712,
+    "sig": "3c6c6dc35b33f7b0fc9d950ec90b27e89af3a746c4191218fcb48d80d5187bdc109881245509833313c6c4d616ee5c33a6298624b6951d1c523fe3d5775d2a06"
    },
    "full": {
-    "url": "downloads/0.11.22/NPG-Log-Analyzer-0.11.22.zip",
-    "sha256": "8b5b569471b769de2739062aa331024237c71950bc070ebdef72623ac3e92e7b",
-    "size": 31764726
+    "url": "downloads/0.11.23/NPG-Log-Analyzer-0.11.23.zip",
+    "sha256": "a92d55ee0dcca0a793fd5f6c7410c801fda97986aac9c594ab765e6a07efb077",
+    "size": 31973455
    }
   }
  },
  "addon": {
-  "version": "2.29",
-  "url": "downloads/0.11.22/NPG_LiveBridge.dll",
-  "sha256": "b4960eaad26a0bb5bc8c4e6da10cf8ef59b9985444a57df459bf0a8c474f3bae",
-  "size": 9885184
+  "version": "2.31",
+  "url": "downloads/0.11.23/NPG_LiveBridge.dll",
+  "sha256": "b574e2460073998631a2b6e2360ace4259d7ecdf6a496f8b562a1ae89488fcb5",
+  "size": 10118144
  },
  "history": [
+  {
+   "version": "0.11.23",
+   "label": "0.11.23 Beta",
+   "date": "2026-12-12",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.31: Bis zu 10 Fenster, jedes ganz einzeln einstellbar (auch Design, Schriften, Balken, Statusleiste); Fenster lassen sich verknüpfen (A–F).",
+    "Addon: Mit Umschalt beim Ziehen an eine ganze Säule oder Reihe andocken.",
+    "Addon: Kill-Prognose („Kill in ca. 1:42“, mit Wingman-Vergleich) und Statusleisten-Felder für DPS auf alle Ziele.",
+    "Addon: Boon-Lücken-Warnung – fehlende Quickness/Alacrity deiner Gruppe blinkt rot.",
+    "Addon: Streamer-Modus (andere Namen als „Klasse + Nummer“, nie Accounts) und Farbenblind-Modus (Rot-Grün, Blau-Gelb).",
+    "Addon: Kompakte Boon-Leiste mit deinen eigenen Boons; Boons „Erzeugt“ mit Ampel und Filter „Nur Spieler, die Boons geben“.",
+    "Addon: Neue Reiter „Mechaniken“ (Downs, Tode, Treffer der häufigsten Gegner-Skills) und „Heilung“ (arcdps healing stats); Breakbar mit Treffern und Phasen.",
+    "Addon: Fenster-Vorlage als kurzen Text teilen (NPG1:…) und einfügen.",
+    "Addon: Killproof.me-Fenster (LI/LD, UFE, Mount-Balrior-Token, Titel) für alle Squad-Spieler, Standard aus.",
+    "Addon: „Boss“ zählt bei Kämpfen mit mehreren Haupt-Bossen alle Bosse wie Elite Insights (aus 2.30).",
+    "Alle neuen Funktionen sind nach dem Update aus – einschalten in den Optionen.",
+    "Live-Meter im Programm vereinfacht: zeigt nur noch die Verbindung zum Ingame-Addon, ob Wingman-Median-Werte für den Boss da sind, sowie NM/CM und Design – Schaden, Boons usw. zeigt das Ingame-Fenster."
+   ],
+   "notes_en": [
+    "Add-on 2.31: Up to 10 windows, each fully configurable on its own (including design, fonts, bars, status bar); windows can be linked (A–F).",
+    "Add-on: Hold Shift while dragging to dock to a whole column or row.",
+    "Add-on: Kill forecast (“Kill in approx. 1:42”, with Wingman comparison) and status bar fields for DPS on all targets.",
+    "Add-on: Boon gap warning – missing Quickness/Alacrity in your subgroup flashes red.",
+    "Add-on: Streamer mode (other names as “class + number”, never accounts) and colour-blind mode (red-green, blue-yellow).",
+    "Add-on: Compact boon bar with your own boons; boons “Generated” with traffic light and the filter “Only players who give boons”.",
+    "Add-on: New tabs “Mechanics” (downs, deaths, hits by the most frequent enemy skills) and “Healing” (arcdps healing stats); breakbar with hits and phases.",
+    "Add-on: Share a window preset as a short text (NPG1:…) and paste it.",
+    "Add-on: Killproof.me window (LI/LD, UFE, Mount Balrior tokens, titles) for all squad players, off by default.",
+    "Add-on: “Boss” now counts every main boss in multi-boss encounters, like Elite Insights (from 2.30).",
+    "All new features are off after the update – turn them on in the options.",
+    "Live meter in the program simplified: it only shows the connection to the in-game add-on, whether Wingman median values exist for the boss, plus NM/CM and design – damage, boons etc. are shown by the in-game window."
+   ]
+  },
   {
    "version": "0.11.22",
    "label": "0.11.22 Beta",
@@ -795,5 +847,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T10:51:13"
+ "updated": "2026-12-12T23:40:08"
 }
