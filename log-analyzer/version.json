@@ -1,39 +1,57 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.21",
-   "label": "0.11.21 Beta",
-   "date": "2026-12-09",
+   "version": "0.11.22",
+   "label": "0.11.22 Beta",
+   "date": "2026-12-12",
    "notes": [
-    "Addon: Boons – Reihenfolge der Spalten per Ziehen am Spaltenkopf ändern (pro Fenster gespeichert, „Reihenfolge zurücksetzen“).",
-    "Addon: Boons – Farben wählbar (pro Fenster): Hintergrund und Zahl je Standard, Ampel, Klassenfarbe oder Untergruppen-Farbe; Hintergrund optional als Balken nach Uptime."
+    "SWTOR ist jetzt für alle freigeschaltet (Beta) – kein Alpha-Code mehr nötig. Am Spiel-Umschalter steht „Beta“.",
+    "SWTOR: Die Overlays zeichnet jetzt ‚NPG Overlay.exe‘ selbst – wenig Arbeitsspeicher, Regler ‚Hintergrund‘ und ‚Inhalt‘, auf Wunsch automatisch ausblenden, wenn das Kampflog nicht live ist. Darstellung ‚Kompatibel (WebView2)‘ bleibt als Ausweg.",
+    "SWTOR: Neue Overlays ‚Timer‘ (Boss-Timer als Balken: wann die nächste Fähigkeit oder Phase kommt) und ‚Warnungen‘ (Warntexte über dem Spiel mit Signalton) nach den Timern von BARAS – in den Operationen, nicht in Flashpoints."
    ],
    "notes_en": [
-    "Add-on: Boons – change the column order by dragging the column header (saved per window, “Reset order”).",
-    "Add-on: Boons – selectable colours (per window): background and number each default, traffic light, class colour or subgroup colour; background optionally as a bar by uptime."
+    "SWTOR is now unlocked for everyone (beta) – no alpha code needed any more. The game switcher shows “Beta”.",
+    "SWTOR: ‘NPG Overlay.exe’ now draws the overlays itself – little memory, ‘Background’ and ‘Content’ sliders, optionally hidden while the combat log is not live. The ‘Compatible (WebView2)’ display stays as a fallback.",
+    "SWTOR: New overlays ‘Timers’ (boss timers as bars: when the next ability or phase comes) and ‘Alerts’ (alert texts on top of the game with a sound) based on the BARAS timers – in operations, not in flashpoints."
    ],
    "runtime": 2,
-   "src": "c978a50c93816e4eb8cdd06c84974c4ac01f051ddfbbe231cd316063124605b3",
+   "src": "a9ed1d7059553c15ec4d219f515d331b70fba78c1a7d68ef6eefb2d85c758d85",
    "app": {
-    "url": "downloads/0.11.21/app-0.11.21.zip",
-    "sha256": "3af399c57ff865325ec1945dedbd95275ed981d10be870083666b85c556ee222",
-    "size": 10508093,
-    "sig": "53a55dd0a95895564e8948bb6881c384539724ea683e544e446e088e35552f62dc71a9b2b6be65fb7489789dc552a9114218c5ecddc2471726d994b4aa328205"
+    "url": "downloads/0.11.22/app-0.11.22.zip",
+    "sha256": "ae0cad6c32dc3978fe26b95a094dd891360011172eb0d0833600764363df46ff",
+    "size": 10906122,
+    "sig": "d994302431711fdd5ca9261803bb1c1402cf7111b5dba05b1f31704905e71e0067d6ac6d4619b8ad656ce10e0f237a2a7c20b95d0a7206808f0babb234c8c50a"
    },
    "full": {
-    "url": "downloads/0.11.21/NPG-Log-Analyzer-0.11.21.zip",
-    "sha256": "012501d10937976af438258370aeab35d871ef0e9cf2cc84b96ca4359f9793d1",
-    "size": 31365419
+    "url": "downloads/0.11.22/NPG-Log-Analyzer-0.11.22.zip",
+    "sha256": "8b5b569471b769de2739062aa331024237c71950bc070ebdef72623ac3e92e7b",
+    "size": 31764726
    }
   }
  },
  "addon": {
   "version": "2.29",
-  "url": "downloads/0.11.21/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.22/NPG_LiveBridge.dll",
   "sha256": "b4960eaad26a0bb5bc8c4e6da10cf8ef59b9985444a57df459bf0a8c474f3bae",
   "size": 9885184
  },
  "history": [
+  {
+   "version": "0.11.22",
+   "label": "0.11.22 Beta",
+   "date": "2026-12-12",
+   "channel": "beta",
+   "notes": [
+    "SWTOR ist jetzt für alle freigeschaltet (Beta) – kein Alpha-Code mehr nötig. Am Spiel-Umschalter steht „Beta“.",
+    "SWTOR: Die Overlays zeichnet jetzt ‚NPG Overlay.exe‘ selbst – wenig Arbeitsspeicher, Regler ‚Hintergrund‘ und ‚Inhalt‘, auf Wunsch automatisch ausblenden, wenn das Kampflog nicht live ist. Darstellung ‚Kompatibel (WebView2)‘ bleibt als Ausweg.",
+    "SWTOR: Neue Overlays ‚Timer‘ (Boss-Timer als Balken: wann die nächste Fähigkeit oder Phase kommt) und ‚Warnungen‘ (Warntexte über dem Spiel mit Signalton) nach den Timern von BARAS – in den Operationen, nicht in Flashpoints."
+   ],
+   "notes_en": [
+    "SWTOR is now unlocked for everyone (beta) – no alpha code needed any more. The game switcher shows “Beta”.",
+    "SWTOR: ‘NPG Overlay.exe’ now draws the overlays itself – little memory, ‘Background’ and ‘Content’ sliders, optionally hidden while the combat log is not live. The ‘Compatible (WebView2)’ display stays as a fallback.",
+    "SWTOR: New overlays ‘Timers’ (boss timers as bars: when the next ability or phase comes) and ‘Alerts’ (alert texts on top of the game with a sound) based on the BARAS timers – in operations, not in flashpoints."
+   ]
+  },
   {
    "version": "0.11.21",
    "label": "0.11.21 Beta",
@@ -777,5 +795,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T18:20:05"
+ "updated": "2026-12-12T10:51:13"
 }
