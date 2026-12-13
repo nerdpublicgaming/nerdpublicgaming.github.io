@@ -1,59 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.23",
-   "label": "0.11.23 Beta",
-   "date": "2026-12-12",
+   "version": "0.11.24",
+   "label": "0.11.24 Beta",
+   "date": "2026-12-13",
    "notes": [
-    "Addon 2.31: Bis zu 10 Fenster, jedes ganz einzeln einstellbar (auch Design, Schriften, Balken, Statusleiste); Fenster lassen sich verknüpfen (A–F).",
-    "Addon: Mit Umschalt beim Ziehen an eine ganze Säule oder Reihe andocken.",
-    "Addon: Kill-Prognose („Kill in ca. 1:42“, mit Wingman-Vergleich) und Statusleisten-Felder für DPS auf alle Ziele.",
-    "Addon: Boon-Lücken-Warnung – fehlende Quickness/Alacrity deiner Gruppe blinkt rot.",
-    "Addon: Streamer-Modus (andere Namen als „Klasse + Nummer“, nie Accounts) und Farbenblind-Modus (Rot-Grün, Blau-Gelb).",
-    "Addon: Kompakte Boon-Leiste mit deinen eigenen Boons; Boons „Erzeugt“ mit Ampel und Filter „Nur Spieler, die Boons geben“.",
-    "Addon: Neue Reiter „Mechaniken“ (Downs, Tode, Treffer der häufigsten Gegner-Skills) und „Heilung“ (arcdps healing stats); Breakbar mit Treffern und Phasen.",
-    "Addon: Fenster-Vorlage als kurzen Text teilen (NPG1:…) und einfügen.",
-    "Addon: Killproof.me-Fenster (LI/LD, UFE, Mount-Balrior-Token, Titel) für alle Squad-Spieler, Standard aus.",
-    "Addon: „Boss“ zählt bei Kämpfen mit mehreren Haupt-Bossen alle Bosse wie Elite Insights (aus 2.30).",
-    "Alle neuen Funktionen sind nach dem Update aus – einschalten in den Optionen.",
-    "Live-Meter im Programm vereinfacht: zeigt nur noch die Verbindung zum Ingame-Addon, ob Wingman-Median-Werte für den Boss da sind, sowie NM/CM und Design – Schaden, Boons usw. zeigt das Ingame-Fenster."
+    "Addon 2.33: Killproof.me-Fenster mit kleinen Icons pro Wert (LI, UFE, Greer, Decima, Ura, Raid- und Fraktal-Titel) und der Zahl daneben – beim Drüberfahren der Name (bei Titeln die ganze Liste). Die Icons sind die offiziellen aus der GW2-API.",
+    "Addon: Waifumania hat jetzt dieselbe Titelleiste mit Icon-Knöpfen und dieselben Menüs wie der Details-Stil (auch das Rechtsklick-Menü) – Farben, Bilder, Herzen und Rahmen bleiben Waifumania.",
+    "Addon: Behoben – Andocken mit Umschalt an eine ganze Säule/Reihe sprang herum bzw. rastete manchmal nur an einem Fenster ein (Umschalt bei stiller Maus, Umschalt erst beim Ziehen, Größe ändern an der Oberkante, schon angedockte Säulen-/Reihen-Fenster zählen jetzt mit).",
+    "Addon: Behoben – bei großer Schrift überlappte die untere Leiste im Optionsfenster.",
+    "Archiv: Alte GW2-Logs können automatisch gelöscht werden (Einstellungen → Grundlagen: älter als 3, 6 oder 12 Monate; Bestzeit-Kills und Golem-Logs bleiben) – dazu der Knopf „Jetzt bereinigen“ mit Vorschau. Gelöscht wird nur im Archiv, nie im arcdps-Ordner.",
+    "Elite Insights: Verständliche Meldung bei „No Targets found“; veraltete EI-Einstellungen entfernt.",
+    "Fehlerbericht: Der Alpha-Code wird jetzt unkenntlich gemacht; im Log keine überflüssigen Meldungen mehr beim Start.",
+    "Kleinigkeiten: Vorbereitung auf Englisch vollständig übersetzt; das Einlesen bricht nicht mehr ab, wenn währenddessen ein Log gelöscht wird."
    ],
    "notes_en": [
-    "Add-on 2.31: Up to 10 windows, each fully configurable on its own (including design, fonts, bars, status bar); windows can be linked (A–F).",
-    "Add-on: Hold Shift while dragging to dock to a whole column or row.",
-    "Add-on: Kill forecast (“Kill in approx. 1:42”, with Wingman comparison) and status bar fields for DPS on all targets.",
-    "Add-on: Boon gap warning – missing Quickness/Alacrity in your subgroup flashes red.",
-    "Add-on: Streamer mode (other names as “class + number”, never accounts) and colour-blind mode (red-green, blue-yellow).",
-    "Add-on: Compact boon bar with your own boons; boons “Generated” with traffic light and the filter “Only players who give boons”.",
-    "Add-on: New tabs “Mechanics” (downs, deaths, hits by the most frequent enemy skills) and “Healing” (arcdps healing stats); breakbar with hits and phases.",
-    "Add-on: Share a window preset as a short text (NPG1:…) and paste it.",
-    "Add-on: Killproof.me window (LI/LD, UFE, Mount Balrior tokens, titles) for all squad players, off by default.",
-    "Add-on: “Boss” now counts every main boss in multi-boss encounters, like Elite Insights (from 2.30).",
-    "All new features are off after the update – turn them on in the options.",
-    "Live meter in the program simplified: it only shows the connection to the in-game add-on, whether Wingman median values exist for the boss, plus NM/CM and design – damage, boons etc. are shown by the in-game window."
+    "Add-on 2.33: Killproof.me window with small icons per value (LI, UFE, Greer, Decima, Ura, raid & fractal titles) and the number next to it – hover shows the name (titles: full list). Icons are the official ones from the GW2 API.",
+    "Add-on: Waifumania now has the same title bar icon buttons and menus as the Details style (incl. right-click menu) – colours, images, hearts and frame stay Waifumania.",
+    "Add-on: Fixed – docking with Shift to a whole column/row no longer jumps around and no longer sometimes snaps to just one window (Shift with the mouse held still, Shift pressed mid-drag, resizing from the top edge, windows already docked to a column/row now count too).",
+    "Add-on: Fixed – with large fonts, the bottom bar of the options window no longer overlaps.",
+    "Archive: old GW2 logs can be deleted automatically (Settings → Basics: older than 3, 6 or 12 months; best-time kills and golem logs are kept) – plus a “Clean up now” button with preview. Only the archive is touched, never the arcdps folder.",
+    "Elite Insights: clear message for “No Targets found”; outdated EI settings removed.",
+    "Error report: the alpha code is now masked; no more unnecessary log messages at startup.",
+    "Small fixes: the Preparation page is fully translated in English; reading logs no longer stops if a log is deleted at the same time."
    ],
    "runtime": 2,
-   "src": "59df0b04b014071c37e5c6bf89470b6971c342666e4bdc522271f0bcb892baba",
+   "src": "e0aa2c583b1b304203f4d10e7eaf0ca97495782f74138dfddf40ef3bb837c839",
    "app": {
-    "url": "downloads/0.11.23/app-0.11.23.zip",
-    "sha256": "7ad5e9ae0022f588d7ba24681c70fb316cf9631cd4308aeead52c00f4d715403",
-    "size": 11018712,
-    "sig": "3c6c6dc35b33f7b0fc9d950ec90b27e89af3a746c4191218fcb48d80d5187bdc109881245509833313c6c4d616ee5c33a6298624b6951d1c523fe3d5775d2a06"
+    "url": "downloads/0.11.24/app-0.11.24.zip",
+    "sha256": "104d9ec756f872f96bbd9451d76f1e201b1350300380659ae236f61762a2f5fd",
+    "size": 11055062,
+    "sig": "4dba3aeb325c7061c500232e2d21075e3c481311ea5632b8617eb62b8d3bbece9eff9fcfa16e03d0aeaad74bf29e7b85f0dded6b8c04fafff242e36a7f26120e"
    },
    "full": {
-    "url": "downloads/0.11.23/NPG-Log-Analyzer-0.11.23.zip",
-    "sha256": "a92d55ee0dcca0a793fd5f6c7410c801fda97986aac9c594ab765e6a07efb077",
-    "size": 31973455
+    "url": "downloads/0.11.24/NPG-Log-Analyzer-0.11.24.zip",
+    "sha256": "2c6f40f338e5f4890971044186968b15261ae6da3549e3e044dc81e831da3e90",
+    "size": 32036738
    }
   }
  },
  "addon": {
-  "version": "2.31",
-  "url": "downloads/0.11.23/NPG_LiveBridge.dll",
-  "sha256": "b574e2460073998631a2b6e2360ace4259d7ecdf6a496f8b562a1ae89488fcb5",
-  "size": 10118144
+  "version": "2.33",
+  "url": "downloads/0.11.24/NPG_LiveBridge.dll",
+  "sha256": "18c7326e9d69ca49cc8cb0cc772af2b0e761c403125b68982d56af380d05d8db",
+  "size": 10143744
  },
  "history": [
+  {
+   "version": "0.11.24",
+   "label": "0.11.24 Beta",
+   "date": "2026-12-13",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.33: Killproof.me-Fenster mit kleinen Icons pro Wert (LI, UFE, Greer, Decima, Ura, Raid- und Fraktal-Titel) und der Zahl daneben – beim Drüberfahren der Name (bei Titeln die ganze Liste). Die Icons sind die offiziellen aus der GW2-API.",
+    "Addon: Waifumania hat jetzt dieselbe Titelleiste mit Icon-Knöpfen und dieselben Menüs wie der Details-Stil (auch das Rechtsklick-Menü) – Farben, Bilder, Herzen und Rahmen bleiben Waifumania.",
+    "Addon: Behoben – Andocken mit Umschalt an eine ganze Säule/Reihe sprang herum bzw. rastete manchmal nur an einem Fenster ein (Umschalt bei stiller Maus, Umschalt erst beim Ziehen, Größe ändern an der Oberkante, schon angedockte Säulen-/Reihen-Fenster zählen jetzt mit).",
+    "Addon: Behoben – bei großer Schrift überlappte die untere Leiste im Optionsfenster.",
+    "Archiv: Alte GW2-Logs können automatisch gelöscht werden (Einstellungen → Grundlagen: älter als 3, 6 oder 12 Monate; Bestzeit-Kills und Golem-Logs bleiben) – dazu der Knopf „Jetzt bereinigen“ mit Vorschau. Gelöscht wird nur im Archiv, nie im arcdps-Ordner.",
+    "Elite Insights: Verständliche Meldung bei „No Targets found“; veraltete EI-Einstellungen entfernt.",
+    "Fehlerbericht: Der Alpha-Code wird jetzt unkenntlich gemacht; im Log keine überflüssigen Meldungen mehr beim Start.",
+    "Kleinigkeiten: Vorbereitung auf Englisch vollständig übersetzt; das Einlesen bricht nicht mehr ab, wenn währenddessen ein Log gelöscht wird."
+   ],
+   "notes_en": [
+    "Add-on 2.33: Killproof.me window with small icons per value (LI, UFE, Greer, Decima, Ura, raid & fractal titles) and the number next to it – hover shows the name (titles: full list). Icons are the official ones from the GW2 API.",
+    "Add-on: Waifumania now has the same title bar icon buttons and menus as the Details style (incl. right-click menu) – colours, images, hearts and frame stay Waifumania.",
+    "Add-on: Fixed – docking with Shift to a whole column/row no longer jumps around and no longer sometimes snaps to just one window (Shift with the mouse held still, Shift pressed mid-drag, resizing from the top edge, windows already docked to a column/row now count too).",
+    "Add-on: Fixed – with large fonts, the bottom bar of the options window no longer overlaps.",
+    "Archive: old GW2 logs can be deleted automatically (Settings → Basics: older than 3, 6 or 12 months; best-time kills and golem logs are kept) – plus a “Clean up now” button with preview. Only the archive is touched, never the arcdps folder.",
+    "Elite Insights: clear message for “No Targets found”; outdated EI settings removed.",
+    "Error report: the alpha code is now masked; no more unnecessary log messages at startup.",
+    "Small fixes: the Preparation page is fully translated in English; reading logs no longer stops if a log is deleted at the same time."
+   ]
+  },
   {
    "version": "0.11.23",
    "label": "0.11.23 Beta",
@@ -847,5 +865,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T23:40:08"
+ "updated": "2026-12-13T14:15:25"
 }
