@@ -1,51 +1,57 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.24",
-   "label": "0.11.24 Beta",
-   "date": "2026-12-13",
+   "version": "0.11.25",
+   "label": "0.11.25 Beta",
+   "date": "2026-12-14",
    "notes": [
-    "Addon 2.33: Killproof.me-Fenster mit kleinen Icons pro Wert (LI, UFE, Greer, Decima, Ura, Raid- und Fraktal-Titel) und der Zahl daneben – beim Drüberfahren der Name (bei Titeln die ganze Liste). Die Icons sind die offiziellen aus der GW2-API.",
-    "Addon: Waifumania hat jetzt dieselbe Titelleiste mit Icon-Knöpfen und dieselben Menüs wie der Details-Stil (auch das Rechtsklick-Menü) – Farben, Bilder, Herzen und Rahmen bleiben Waifumania.",
-    "Addon: Behoben – Andocken mit Umschalt an eine ganze Säule/Reihe sprang herum bzw. rastete manchmal nur an einem Fenster ein (Umschalt bei stiller Maus, Umschalt erst beim Ziehen, Größe ändern an der Oberkante, schon angedockte Säulen-/Reihen-Fenster zählen jetzt mit).",
-    "Addon: Behoben – bei großer Schrift überlappte die untere Leiste im Optionsfenster.",
-    "Archiv: Alte GW2-Logs können automatisch gelöscht werden (Einstellungen → Grundlagen: älter als 3, 6 oder 12 Monate; Bestzeit-Kills und Golem-Logs bleiben) – dazu der Knopf „Jetzt bereinigen“ mit Vorschau. Gelöscht wird nur im Archiv, nie im arcdps-Ordner.",
-    "Elite Insights: Verständliche Meldung bei „No Targets found“; veraltete EI-Einstellungen entfernt.",
-    "Fehlerbericht: Der Alpha-Code wird jetzt unkenntlich gemacht; im Log keine überflüssigen Meldungen mehr beim Start.",
-    "Kleinigkeiten: Vorbereitung auf Englisch vollständig übersetzt; das Einlesen bricht nicht mehr ab, wenn währenddessen ein Log gelöscht wird."
+    "Addon 2.36: Neuer Bereich „Klassen-Effekte“ – Shroud-Effekt für Nekromanten (Standard aus): Solange du im Shroud bist (Death, Reaper's, Harbinger, Ritualist's Shroud), bekommt der Meter ein eigenes Design – „Nekromant“ (Reaper hinter dem Fenster, Rauch, Farben je Spezialisierung) oder „Reapers Thorns by Divinity“ (Rahmen aus Dornen, Rosen und Totenköpfen, rieselnde Federn). Fenster nach Wahl, spiegelverkehrt, Stärke, Reichweite, Vorschau.",
+    "Addon: Kill-Prognose funktioniert jetzt live – mit eingebauter Tabelle des Boss-Lebens (NM/CM/LM) minus Schaden der Gruppe; Klick auf die Prognose wechselt Automatisch/NM/CM/LM, gespeichert pro Boss.",
+    "Addon: Behoben – das Spiel konnte beim Verlassen eines Raids/Strikes hängen, wenn das Killproof.me-Fenster offen war."
    ],
    "notes_en": [
-    "Add-on 2.33: Killproof.me window with small icons per value (LI, UFE, Greer, Decima, Ura, raid & fractal titles) and the number next to it – hover shows the name (titles: full list). Icons are the official ones from the GW2 API.",
-    "Add-on: Waifumania now has the same title bar icon buttons and menus as the Details style (incl. right-click menu) – colours, images, hearts and frame stay Waifumania.",
-    "Add-on: Fixed – docking with Shift to a whole column/row no longer jumps around and no longer sometimes snaps to just one window (Shift with the mouse held still, Shift pressed mid-drag, resizing from the top edge, windows already docked to a column/row now count too).",
-    "Add-on: Fixed – with large fonts, the bottom bar of the options window no longer overlaps.",
-    "Archive: old GW2 logs can be deleted automatically (Settings → Basics: older than 3, 6 or 12 months; best-time kills and golem logs are kept) – plus a “Clean up now” button with preview. Only the archive is touched, never the arcdps folder.",
-    "Elite Insights: clear message for “No Targets found”; outdated EI settings removed.",
-    "Error report: the alpha code is now masked; no more unnecessary log messages at startup.",
-    "Small fixes: the Preparation page is fully translated in English; reading logs no longer stops if a log is deleted at the same time."
+    "Add-on 2.36: New “Class effects” section – Shroud effect for Necromancers (off by default): while you are in shroud (Death, Reaper's, Harbinger, Ritualist's Shroud) the meter gets its own design – “Necromancer” (Reaper behind the window, smoke, colours per specialization) or “Reapers Thorns by Divinity” (frame of thorns, roses and skulls, drifting feathers). Choose the windows, mirror it, strength, range, preview.",
+    "Add-on: Kill prediction now works live – built-in table of boss health (NM/CM/LM) minus your group's damage; click the prediction to switch Auto/NM/CM/LM, saved per boss.",
+    "Add-on: Fixed – the game could freeze when leaving a raid/strike while the Killproof.me window was open."
    ],
    "runtime": 2,
-   "src": "e0aa2c583b1b304203f4d10e7eaf0ca97495782f74138dfddf40ef3bb837c839",
+   "src": "29700d71bca15cf43b4821dbaf54f92a7f6af1614f83682ccf7d38f4b15e5923",
    "app": {
-    "url": "downloads/0.11.24/app-0.11.24.zip",
-    "sha256": "104d9ec756f872f96bbd9451d76f1e201b1350300380659ae236f61762a2f5fd",
-    "size": 11055062,
-    "sig": "4dba3aeb325c7061c500232e2d21075e3c481311ea5632b8617eb62b8d3bbece9eff9fcfa16e03d0aeaad74bf29e7b85f0dded6b8c04fafff242e36a7f26120e"
+    "url": "downloads/0.11.25/app-0.11.25.zip",
+    "sha256": "b35e38d4e9805b211497a416c72d8233a1c719d4e0af0a916bc8a150e3d2635c",
+    "size": 12771080,
+    "sig": "1eaccdf47c1ab09deb47f138e99abadf8daec1b63c5f13621d7d80f621139e6a009c65f323355d5901f650886e628b9474acaf0e1f66c56b8aa2ac11e1f9a509"
    },
    "full": {
-    "url": "downloads/0.11.24/NPG-Log-Analyzer-0.11.24.zip",
-    "sha256": "2c6f40f338e5f4890971044186968b15261ae6da3549e3e044dc81e831da3e90",
-    "size": 32036738
+    "url": "downloads/0.11.25/NPG-Log-Analyzer-0.11.25.zip",
+    "sha256": "24ad1fad58723824c6ec052089b011ef56e04f0f2b356b64872b619a09826510",
+    "size": 35464412
    }
   }
  },
  "addon": {
-  "version": "2.33",
-  "url": "downloads/0.11.24/NPG_LiveBridge.dll",
-  "sha256": "18c7326e9d69ca49cc8cb0cc772af2b0e761c403125b68982d56af380d05d8db",
-  "size": 10143744
+  "version": "2.36",
+  "url": "downloads/0.11.25/NPG_LiveBridge.dll",
+  "sha256": "1ab706b12251c5de0513782ed2803de891e2ee51dc683db50fe16ba00040ecc5",
+  "size": 11879936
  },
  "history": [
+  {
+   "version": "0.11.25",
+   "label": "0.11.25 Beta",
+   "date": "2026-12-14",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.36: Neuer Bereich „Klassen-Effekte“ – Shroud-Effekt für Nekromanten (Standard aus): Solange du im Shroud bist (Death, Reaper's, Harbinger, Ritualist's Shroud), bekommt der Meter ein eigenes Design – „Nekromant“ (Reaper hinter dem Fenster, Rauch, Farben je Spezialisierung) oder „Reapers Thorns by Divinity“ (Rahmen aus Dornen, Rosen und Totenköpfen, rieselnde Federn). Fenster nach Wahl, spiegelverkehrt, Stärke, Reichweite, Vorschau.",
+    "Addon: Kill-Prognose funktioniert jetzt live – mit eingebauter Tabelle des Boss-Lebens (NM/CM/LM) minus Schaden der Gruppe; Klick auf die Prognose wechselt Automatisch/NM/CM/LM, gespeichert pro Boss.",
+    "Addon: Behoben – das Spiel konnte beim Verlassen eines Raids/Strikes hängen, wenn das Killproof.me-Fenster offen war."
+   ],
+   "notes_en": [
+    "Add-on 2.36: New “Class effects” section – Shroud effect for Necromancers (off by default): while you are in shroud (Death, Reaper's, Harbinger, Ritualist's Shroud) the meter gets its own design – “Necromancer” (Reaper behind the window, smoke, colours per specialization) or “Reapers Thorns by Divinity” (frame of thorns, roses and skulls, drifting feathers). Choose the windows, mirror it, strength, range, preview.",
+    "Add-on: Kill prediction now works live – built-in table of boss health (NM/CM/LM) minus your group's damage; click the prediction to switch Auto/NM/CM/LM, saved per boss.",
+    "Add-on: Fixed – the game could freeze when leaving a raid/strike while the Killproof.me window was open."
+   ]
+  },
   {
    "version": "0.11.24",
    "label": "0.11.24 Beta",
@@ -865,5 +871,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T14:15:25"
+ "updated": "2026-12-14T18:58:32"
 }
