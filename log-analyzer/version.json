@@ -1,41 +1,65 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.25",
-   "label": "0.11.25 Beta",
-   "date": "2026-12-14",
+   "version": "0.11.26",
+   "label": "0.11.26 Beta",
+   "date": "2026-12-18",
    "notes": [
-    "Addon 2.36: Neuer Bereich „Klassen-Effekte“ – Shroud-Effekt für Nekromanten (Standard aus): Solange du im Shroud bist (Death, Reaper's, Harbinger, Ritualist's Shroud), bekommt der Meter ein eigenes Design – „Nekromant“ (Reaper hinter dem Fenster, Rauch, Farben je Spezialisierung) oder „Reapers Thorns by Divinity“ (Rahmen aus Dornen, Rosen und Totenköpfen, rieselnde Federn). Fenster nach Wahl, spiegelverkehrt, Stärke, Reichweite, Vorschau.",
-    "Addon: Kill-Prognose funktioniert jetzt live – mit eingebauter Tabelle des Boss-Lebens (NM/CM/LM) minus Schaden der Gruppe; Klick auf die Prognose wechselt Automatisch/NM/CM/LM, gespeichert pro Boss.",
-    "Addon: Behoben – das Spiel konnte beim Verlassen eines Raids/Strikes hängen, wenn das Killproof.me-Fenster offen war."
+    "Addon 2.38 (enthält 2.37): Begrüßung beim ersten Start – Sprache, Ansicht (Standard, Kommandeur, Streamer, Minimal, optional Boons der eigenen Gruppe) und Design in vier Schritten; jede Wahl wirkt sofort; jederzeit überspringbar, wieder aufrufbar unter Info und Support › „Einrichtung erneut starten“.",
+    "Addon: Vorlage Kommandeur – dein Fenster bleibt beim Schaden, die Boon-Tabelle für den ganzen Squad kommt in ein zweites, angedocktes Fenster.",
+    "Addon: Optionen neu geordnet – links „Dieses Fenster“ (mit Fensterwahl) und „Alle Fenster“, oben Reiter; Waifumania- und Fairy-Einstellungen erscheinen nur beim jeweiligen Design. Die Suche findet jede Einstellung.",
+    "Addon: Neue Seite „Info und Support“ mit Spendenlink, YouTube, Twitch und Homepage.",
+    "SWTOR: Neues Overlay „Gruppe“ – Meter für die ganze Gruppe (bis zu 3 Fenster, je wählbar DPS, Boss-DPS, HPS, DTPS oder Bedrohung), Balken in Rollenfarbe, eigene Zeile hervorgehoben; gleiche Zahlen wie „Abend auswerten“."
    ],
    "notes_en": [
-    "Add-on 2.36: New “Class effects” section – Shroud effect for Necromancers (off by default): while you are in shroud (Death, Reaper's, Harbinger, Ritualist's Shroud) the meter gets its own design – “Necromancer” (Reaper behind the window, smoke, colours per specialization) or “Reapers Thorns by Divinity” (frame of thorns, roses and skulls, drifting feathers). Choose the windows, mirror it, strength, range, preview.",
-    "Add-on: Kill prediction now works live – built-in table of boss health (NM/CM/LM) minus your group's damage; click the prediction to switch Auto/NM/CM/LM, saved per boss.",
-    "Add-on: Fixed – the game could freeze when leaving a raid/strike while the Killproof.me window was open."
+    "Add-on 2.38 (includes 2.37): Welcome on first start – language, view (Default, Commander, Streamer, Minimal, optionally boons of your own subgroup) and design in four steps; every choice applies instantly; skip at any time, open again under Info and support › “Run setup again”.",
+    "Add-on: Commander preset – your window stays on damage, the boon table for the whole squad goes into a second, docked window.",
+    "Add-on: Options reorganised – “This window” (with window selection) and “All windows” on the left, tabs at the top; Waifumania and Fairy settings only appear with that design. The search finds every setting.",
+    "Add-on: New “Info and support” page with donation link, YouTube, Twitch and homepage.",
+    "SWTOR: New “Group” overlay – meter for the whole group (up to 3 windows, each showing DPS, boss DPS, HPS, DTPS or threat), bars in role colours, your own line highlighted; same numbers as “Analyze evening”."
    ],
    "runtime": 2,
-   "src": "29700d71bca15cf43b4821dbaf54f92a7f6af1614f83682ccf7d38f4b15e5923",
+   "src": "0f6b1baa906f5abcab5bca91bb804a7291ba3af3bb107b500e8b128e509259ba",
    "app": {
-    "url": "downloads/0.11.25/app-0.11.25.zip",
-    "sha256": "b35e38d4e9805b211497a416c72d8233a1c719d4e0af0a916bc8a150e3d2635c",
-    "size": 12771080,
-    "sig": "1eaccdf47c1ab09deb47f138e99abadf8daec1b63c5f13621d7d80f621139e6a009c65f323355d5901f650886e628b9474acaf0e1f66c56b8aa2ac11e1f9a509"
+    "url": "downloads/0.11.26/app-0.11.26.zip",
+    "sha256": "94f5b1e038b5463f362e684c445e82dd98d26c6faf710e3865c447d1f44d9264",
+    "size": 12805216,
+    "sig": "2366ba7edc5d548616743bfbba33916c1236d31e9280bb7bc7ac3c43ac4fe6434006067e8859c82707dd12c88e1db0bdce8f27747d3382fe36d435c52a73430b"
    },
    "full": {
-    "url": "downloads/0.11.25/NPG-Log-Analyzer-0.11.25.zip",
-    "sha256": "24ad1fad58723824c6ec052089b011ef56e04f0f2b356b64872b619a09826510",
-    "size": 35464412
+    "url": "downloads/0.11.26/NPG-Log-Analyzer-0.11.26.zip",
+    "sha256": "6aefd56281d4b6406134dabf6c0508c4a5a236be8cc60aeba8a0515178efb8a1",
+    "size": 35516427
    }
   }
  },
  "addon": {
-  "version": "2.36",
-  "url": "downloads/0.11.25/NPG_LiveBridge.dll",
-  "sha256": "1ab706b12251c5de0513782ed2803de891e2ee51dc683db50fe16ba00040ecc5",
-  "size": 11879936
+  "version": "2.38",
+  "url": "downloads/0.11.26/NPG_LiveBridge.dll",
+  "sha256": "56487b8dca4f25895ad39e38a9f9411e29a4542eedd698ab65ed36c60c7cf151",
+  "size": 11918848
  },
  "history": [
+  {
+   "version": "0.11.26",
+   "label": "0.11.26 Beta",
+   "date": "2026-12-18",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.38 (enthält 2.37): Begrüßung beim ersten Start – Sprache, Ansicht (Standard, Kommandeur, Streamer, Minimal, optional Boons der eigenen Gruppe) und Design in vier Schritten; jede Wahl wirkt sofort; jederzeit überspringbar, wieder aufrufbar unter Info und Support › „Einrichtung erneut starten“.",
+    "Addon: Vorlage Kommandeur – dein Fenster bleibt beim Schaden, die Boon-Tabelle für den ganzen Squad kommt in ein zweites, angedocktes Fenster.",
+    "Addon: Optionen neu geordnet – links „Dieses Fenster“ (mit Fensterwahl) und „Alle Fenster“, oben Reiter; Waifumania- und Fairy-Einstellungen erscheinen nur beim jeweiligen Design. Die Suche findet jede Einstellung.",
+    "Addon: Neue Seite „Info und Support“ mit Spendenlink, YouTube, Twitch und Homepage.",
+    "SWTOR: Neues Overlay „Gruppe“ – Meter für die ganze Gruppe (bis zu 3 Fenster, je wählbar DPS, Boss-DPS, HPS, DTPS oder Bedrohung), Balken in Rollenfarbe, eigene Zeile hervorgehoben; gleiche Zahlen wie „Abend auswerten“."
+   ],
+   "notes_en": [
+    "Add-on 2.38 (includes 2.37): Welcome on first start – language, view (Default, Commander, Streamer, Minimal, optionally boons of your own subgroup) and design in four steps; every choice applies instantly; skip at any time, open again under Info and support › “Run setup again”.",
+    "Add-on: Commander preset – your window stays on damage, the boon table for the whole squad goes into a second, docked window.",
+    "Add-on: Options reorganised – “This window” (with window selection) and “All windows” on the left, tabs at the top; Waifumania and Fairy settings only appear with that design. The search finds every setting.",
+    "Add-on: New “Info and support” page with donation link, YouTube, Twitch and homepage.",
+    "SWTOR: New “Group” overlay – meter for the whole group (up to 3 windows, each showing DPS, boss DPS, HPS, DTPS or threat), bars in role colours, your own line highlighted; same numbers as “Analyze evening”."
+   ]
+  },
   {
    "version": "0.11.25",
    "label": "0.11.25 Beta",
@@ -871,5 +895,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T18:58:32"
+ "updated": "2026-12-18T17:45:17"
 }
