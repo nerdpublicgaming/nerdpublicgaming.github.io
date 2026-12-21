@@ -1,45 +1,49 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.26",
-   "label": "0.11.26 Beta",
-   "date": "2026-12-18",
+   "version": "0.11.27",
+   "label": "0.11.27 Beta",
+   "date": "2026-12-21",
    "notes": [
-    "Addon 2.38 (enthält 2.37): Begrüßung beim ersten Start – Sprache, Ansicht (Standard, Kommandeur, Streamer, Minimal, optional Boons der eigenen Gruppe) und Design in vier Schritten; jede Wahl wirkt sofort; jederzeit überspringbar, wieder aufrufbar unter Info und Support › „Einrichtung erneut starten“.",
-    "Addon: Vorlage Kommandeur – dein Fenster bleibt beim Schaden, die Boon-Tabelle für den ganzen Squad kommt in ein zweites, angedocktes Fenster.",
-    "Addon: Optionen neu geordnet – links „Dieses Fenster“ (mit Fensterwahl) und „Alle Fenster“, oben Reiter; Waifumania- und Fairy-Einstellungen erscheinen nur beim jeweiligen Design. Die Suche findet jede Einstellung.",
-    "Addon: Neue Seite „Info und Support“ mit Spendenlink, YouTube, Twitch und Homepage.",
-    "SWTOR: Neues Overlay „Gruppe“ – Meter für die ganze Gruppe (bis zu 3 Fenster, je wählbar DPS, Boss-DPS, HPS, DTPS oder Bedrohung), Balken in Rollenfarbe, eigene Zeile hervorgehoben; gleiche Zahlen wie „Abend auswerten“."
+    "Addon 2.39: Höhe automatisch – pro Fenster wählbar, ob das Fenster fest bleibt oder mit seinen Zeilen nach oben (Unterkante bleibt stehen, z. B. über der Skillleiste) bzw. nach unten wächst; mit Obergrenze „Höchstens“. Fenster › Fensterkörper › Höhe."
    ],
    "notes_en": [
-    "Add-on 2.38 (includes 2.37): Welcome on first start – language, view (Default, Commander, Streamer, Minimal, optionally boons of your own subgroup) and design in four steps; every choice applies instantly; skip at any time, open again under Info and support › “Run setup again”.",
-    "Add-on: Commander preset – your window stays on damage, the boon table for the whole squad goes into a second, docked window.",
-    "Add-on: Options reorganised – “This window” (with window selection) and “All windows” on the left, tabs at the top; Waifumania and Fairy settings only appear with that design. The search finds every setting.",
-    "Add-on: New “Info and support” page with donation link, YouTube, Twitch and homepage.",
-    "SWTOR: New “Group” overlay – meter for the whole group (up to 3 windows, each showing DPS, boss DPS, HPS, DTPS or threat), bars in role colours, your own line highlighted; same numbers as “Analyze evening”."
+    "Add-on 2.39: Automatic height – choose per window whether it keeps a fixed size or grows with its rows upwards (bottom edge stays put, e.g. above the skill bar) or downwards; optional “At most” limit. Window › Window body › Height."
    ],
    "runtime": 2,
-   "src": "0f6b1baa906f5abcab5bca91bb804a7291ba3af3bb107b500e8b128e509259ba",
+   "src": "b183f2483f692aba520f264003aae70c9cd2303c4a3de86539b79499bfe73045",
    "app": {
-    "url": "downloads/0.11.26/app-0.11.26.zip",
-    "sha256": "94f5b1e038b5463f362e684c445e82dd98d26c6faf710e3865c447d1f44d9264",
-    "size": 12805216,
-    "sig": "2366ba7edc5d548616743bfbba33916c1236d31e9280bb7bc7ac3c43ac4fe6434006067e8859c82707dd12c88e1db0bdce8f27747d3382fe36d435c52a73430b"
+    "url": "downloads/0.11.27/app-0.11.27.zip",
+    "sha256": "5ac457f6526ca99a668f8d0c50d3847ca941b5a028b7e3a0b573806c004919ad",
+    "size": 12809654,
+    "sig": "f4205ede229882ee5ab73085b62896ed7d0f03c194506d4c8aa9519f00a15bc167c63e0dd2b99fe2aa0f5e8242854a33e4da902d444aae8fb3a7c2d7ca335909"
    },
    "full": {
-    "url": "downloads/0.11.26/NPG-Log-Analyzer-0.11.26.zip",
-    "sha256": "6aefd56281d4b6406134dabf6c0508c4a5a236be8cc60aeba8a0515178efb8a1",
-    "size": 35516427
+    "url": "downloads/0.11.27/NPG-Log-Analyzer-0.11.27.zip",
+    "sha256": "4d12ce9f14ba4bae1c75513cb6c2d6138bd519d049725b027fd12d90310c24ca",
+    "size": 35524636
    }
   }
  },
  "addon": {
-  "version": "2.38",
-  "url": "downloads/0.11.26/NPG_LiveBridge.dll",
-  "sha256": "56487b8dca4f25895ad39e38a9f9411e29a4542eedd698ab65ed36c60c7cf151",
-  "size": 11918848
+  "version": "2.39",
+  "url": "downloads/0.11.27/NPG_LiveBridge.dll",
+  "sha256": "08cf491f887e8d495fea4d41f4f5eceb4370cb53f97e1a36bc3446ddebed8e09",
+  "size": 11925504
  },
  "history": [
+  {
+   "version": "0.11.27",
+   "label": "0.11.27 Beta",
+   "date": "2026-12-21",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.39: Höhe automatisch – pro Fenster wählbar, ob das Fenster fest bleibt oder mit seinen Zeilen nach oben (Unterkante bleibt stehen, z. B. über der Skillleiste) bzw. nach unten wächst; mit Obergrenze „Höchstens“. Fenster › Fensterkörper › Höhe."
+   ],
+   "notes_en": [
+    "Add-on 2.39: Automatic height – choose per window whether it keeps a fixed size or grows with its rows upwards (bottom edge stays put, e.g. above the skill bar) or downwards; optional “At most” limit. Window › Window body › Height."
+   ]
+  },
   {
    "version": "0.11.26",
    "label": "0.11.26 Beta",
@@ -895,5 +899,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T17:45:17"
+ "updated": "2026-12-21T18:32:29"
 }
