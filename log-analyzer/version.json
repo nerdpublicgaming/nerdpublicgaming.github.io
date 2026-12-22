@@ -1,37 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.27",
-   "label": "0.11.27 Beta",
-   "date": "2026-12-21",
+   "version": "0.11.28",
+   "label": "0.11.28 Beta",
+   "date": "2026-12-22",
    "notes": [
-    "Addon 2.39: Höhe automatisch – pro Fenster wählbar, ob das Fenster fest bleibt oder mit seinen Zeilen nach oben (Unterkante bleibt stehen, z. B. über der Skillleiste) bzw. nach unten wächst; mit Obergrenze „Höchstens“. Fenster › Fensterkörper › Höhe."
+    "Addon 2.39.1: Behoben – Fenster mit „wächst nach oben“ (und daran angedockte Fenster) rutschten nach einem Spielneustart nach unten, wenn das Fenster beim Beenden klein war (z. B. nach dem Kampf).",
+    "Live-Meter im Programm: kein falscher Hinweis „Neue NPG Live Bridge verfügbar“ bei Addon-Versionen mit dritter Stelle (z. B. 2.39.1)."
    ],
    "notes_en": [
-    "Add-on 2.39: Automatic height – choose per window whether it keeps a fixed size or grows with its rows upwards (bottom edge stays put, e.g. above the skill bar) or downwards; optional “At most” limit. Window › Window body › Height."
+    "Add-on 2.39.1: Fixed – windows set to “grow upwards” (and windows docked to them) moved down after restarting the game if the window was small when you quit (e.g. after a fight).",
+    "Live meter in the program: no more false “New NPG Live Bridge available” notice for add-on versions with a third digit (e.g. 2.39.1)."
    ],
    "runtime": 2,
-   "src": "b183f2483f692aba520f264003aae70c9cd2303c4a3de86539b79499bfe73045",
+   "src": "0d5816168691eb30003e551529d55dee986562a83ae83b48cbc0ba604e8c1589",
    "app": {
-    "url": "downloads/0.11.27/app-0.11.27.zip",
-    "sha256": "5ac457f6526ca99a668f8d0c50d3847ca941b5a028b7e3a0b573806c004919ad",
-    "size": 12809654,
-    "sig": "f4205ede229882ee5ab73085b62896ed7d0f03c194506d4c8aa9519f00a15bc167c63e0dd2b99fe2aa0f5e8242854a33e4da902d444aae8fb3a7c2d7ca335909"
+    "url": "downloads/0.11.28/app-0.11.28.zip",
+    "sha256": "940d76384c785b9a283891f7594bd5ca33fa6547d994e1dc3df13a1e5a7bab60",
+    "size": 12810129,
+    "sig": "fb244990d6bbb1d93f0480c0d598e4c22c2425c4fe30679ed35e0a8fe24a1cb3170a76d4260a180b5291b65792393100e7678ff7f887c02d6184a6ac7043ea09"
    },
    "full": {
-    "url": "downloads/0.11.27/NPG-Log-Analyzer-0.11.27.zip",
-    "sha256": "4d12ce9f14ba4bae1c75513cb6c2d6138bd519d049725b027fd12d90310c24ca",
-    "size": 35524636
+    "url": "downloads/0.11.28/NPG-Log-Analyzer-0.11.28.zip",
+    "sha256": "4755be6950fed3736829661c36788349a6b4a80c8b7da71fbfb04a3af88771a0",
+    "size": 35525391
    }
   }
  },
  "addon": {
-  "version": "2.39",
-  "url": "downloads/0.11.27/NPG_LiveBridge.dll",
-  "sha256": "08cf491f887e8d495fea4d41f4f5eceb4370cb53f97e1a36bc3446ddebed8e09",
+  "version": "2.39.1",
+  "url": "downloads/0.11.28/NPG_LiveBridge.dll",
+  "sha256": "9617b69ce2ac03a16eb7fcca643ed024c618a6f11ad92d7b817272935376db13",
   "size": 11925504
  },
  "history": [
+  {
+   "version": "0.11.28",
+   "label": "0.11.28 Beta",
+   "date": "2026-12-22",
+   "channel": "beta",
+   "notes": [
+    "Addon 2.39.1: Behoben – Fenster mit „wächst nach oben“ (und daran angedockte Fenster) rutschten nach einem Spielneustart nach unten, wenn das Fenster beim Beenden klein war (z. B. nach dem Kampf).",
+    "Live-Meter im Programm: kein falscher Hinweis „Neue NPG Live Bridge verfügbar“ bei Addon-Versionen mit dritter Stelle (z. B. 2.39.1)."
+   ],
+   "notes_en": [
+    "Add-on 2.39.1: Fixed – windows set to “grow upwards” (and windows docked to them) moved down after restarting the game if the window was small when you quit (e.g. after a fight).",
+    "Live meter in the program: no more false “New NPG Live Bridge available” notice for add-on versions with a third digit (e.g. 2.39.1)."
+   ]
+  },
   {
    "version": "0.11.27",
    "label": "0.11.27 Beta",
@@ -899,5 +915,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T18:32:29"
+ "updated": "2026-12-22T21:09:27"
 }
