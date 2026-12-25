@@ -4,7 +4,7 @@
 Aufruf (im Hauptordner der Seite):  python scripts/build-guides.py
 Texte ändern: in content/fraktale/<name>.json bearbeiten und das Skript neu starten.
 Neuen Guide einer Kategorie zuordnen: Namen unten in CATS eintragen.
-Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, datenschutz.html, insta.html, sc-logs/index.html
+Das Skript aktualisiert außerdem das Menü in index.html, impressum.html, datenschutz.html, insta.html, sc-logs/index.html, klassen/*.html
 und log-analyzer/index.html und erzeugt kill-zeiten.html (liest data/kill-zeiten.json – die schreibt der NPG Log Analyzer)
 sowie loa-kill-zeiten.html für Lost Ark (liest data/loa-kill-zeiten.json, ebenfalls vom NPG Log Analyzer).
 Lost-Ark-Guides (ab 06.12.2026): content/lost-ark/<name>.json -> lost-ark/<name>.html + lost-ark/index.html; neue Guides oben in LOA_GUIDES eintragen.
@@ -35,6 +35,9 @@ CATS = [
      "guides": ["wing-1-spirit-vale", "wing-2-salvation-pass", "wing-3-stronghold-of-the-faithful", "wing-4-bastion-of-the-penitent",
                 "wing-5-hall-of-chains", "wing-6-mythwright-gambit", "wing-7-key-of-ahdashim", "wing-8-mount-balrior"]},
 ]
+# Klassen-Guides (ab 25.12.2026): fertige Seiten unter klassen/<name>.html, hier wird dort nur das Menü aktuell gehalten
+KLASSEN = [("waechter", "Wächter"), ("krieger", "Krieger"), ("wiedergaenger", "Wiedergänger"), ("ingenieur", "Ingenieur"), ("waldlaeufer", "Waldläufer"),
+           ("dieb", "Dieb"), ("elementarmagier", "Elementarmagier"), ("mesmer", "Mesmer"), ("nekromant", "Nekromant")]
 CAT_OF = {g: c for c in CATS for g in c["guides"]}
 ABOUT = {"cm": "Für alle, die den Normal Mode kennen: Jeder Guide beginnt mit dem, was im Challenge Mode neu ist, danach kommen alle Mechaniken im Detail und Klassentipps.",
          "raids": "Ein Guide pro Wing: zu jedem Boss erst das Wichtigste, dann die Details zum Nachschlagen – bei Bossen mit Challenge Mode zusätzlich, was im CM neu ist. Am Ende Klassen, Rollen und Klassentipps."}
@@ -72,6 +75,8 @@ def header(prefix, active=""):
         links = "".join(f'<a href="{prefix}{c["key"]}/{s}.html"{cur if s == active else ""}>{e(NAME(s))}</a>' for s in c["guides"])
         if not links: links = '<span class="dd-empty">kommt bald</span>'
         groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}{c["key"]}/index.html">{e(c["name"])}</a>{links}</div>'
+    links = "".join(f'<a href="{prefix}klassen/{k}.html"{cur if active == "klasse-" + k else ""}>{n}</a>' for k, n in KLASSEN)
+    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a>{links}</div>'
     return f'''<header class="nav">
   <a class="brand" href="{prefix}index.html" aria-label="NerdPublic Gaming – Start">
     <img src="{prefix}assets/logo-round.png" alt="" width="44" height="44">
@@ -641,6 +646,13 @@ def sync_headers():
         t = open(p, encoding="utf-8").read()
         t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: header(prefix, act), t, count=1, flags=re.S)
         if t2 != t: open(p, "w", encoding="utf-8").write(t2)
+    kd = os.path.join(ROOT, "klassen")   # Klassen-Guides: nur das Menü
+    for f in sorted(os.listdir(kd)) if os.path.isdir(kd) else []:
+        if not f.endswith(".html"): continue
+        k = f[:-5]; act = "klassen" if k == "index" else "klasse-" + k
+        t = open(os.path.join(kd, f), encoding="utf-8").read()
+        t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: header("../", act), t, count=1, flags=re.S)
+        if t2 != t: open(os.path.join(kd, f), "w", encoding="utf-8").write(t2)
 
 if __name__ == "__main__":
     meta = {re.sub(r"(-cm)?\.pdf$", "", x["pdf"].split("/")[-1]): x for x in json.load(open(os.path.join(ROOT, "data", "guides.json"), encoding="utf-8"))}

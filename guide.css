@@ -165,8 +165,8 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .lock-link .lk{width:14px;height:14px;fill:currentColor;opacity:.85}
 
 /* Menü mit Kategorien */
-.dd-menu{min-width:min(92vw,560px)}
-.dd-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px}
+.dd-menu{min-width:min(92vw,760px)}
+.dd-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 10px}
 .dd-group{display:flex;flex-direction:column}
 .dd-group .dd-head{margin:6px 0 2px;padding:6px 12px;font:700 15px var(--head);color:var(--gold);border-bottom:1px solid rgba(227,183,90,.25);border-radius:0}
 .dd-group .dd-head:hover{background:rgba(227,183,90,.12)}
@@ -254,3 +254,10 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .kz-r-t{color:#7e140f}.kz-r-h{color:#2f6b2f}.kz-r-b{color:#1e4f8a}.kz-r-d{color:var(--brown2)}
 /* Lost-Ark-Menü: nur zwei Einträge – schmal */
 @media(min-width:701px){.dd-loa .dd-menu{min-width:240px}}
+
+/* GW2-Menü mit vier Spalten (Klassen & Builds, ab 25.12.2026): mittig unter der Kopfzeile, damit links nichts abgeschnitten wird */
+@media(min-width:701px){
+  .dd:not(.dd-loa){position:static}
+  .dd:not(.dd-loa) .dd-menu{left:50%;right:auto;top:100%;transform:translateX(-50%);width:min(96vw,980px);min-width:0}
+}
+@media(max-width:700px){#ddMenu .dd-group:last-child{order:-1}}

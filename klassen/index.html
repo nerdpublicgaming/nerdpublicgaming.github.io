@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klassen-Ranking – GW2 – NerdPublic Gaming</title>
+<meta name="description" content="Guild Wars 2 Klassen-Ranking: alle aktuellen Raid-Builds nach Benchmark-DPS, mit deutschen Build-Guides.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="klassen.css">
+</head>
+<body class="guide-page" data-lang="de">
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="NerdPublic Gaming – Start">
+    <img src="../assets/logo-round.png" alt="" width="44" height="44">
+    <span>NerdPublic <b>Gaming</b></span>
+  </a>
+  <nav class="links" aria-label="Hauptmenü">
+    <a href="../index.html#stream">Stream</a>
+    <a href="../index.html#videos">Videos</a>
+    <a href="../index.html#clips">Clips</a>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenu">Guild Wars 2 <span aria-hidden="true">▾</span></button>
+      <div class="dd-menu" id="ddMenu">
+        <a class="dd-all" href="../guides/index.html">Guides</a>
+        <a class="dd-all" href="../kill-zeiten.html">Unsere Kill-Zeiten</a>
+        <div class="dd-groups"><div class="dd-group"><a class="dd-head" href="../fraktale/index.html">Fraktale</a><a href="../fraktale/nightmare.html">Nightmare CM</a><a href="../fraktale/shattered-observatory.html">Shattered Observatory CM</a><a href="../fraktale/sunqua-peak.html">Sunqua Peak CM</a><a href="../fraktale/silent-surf.html">Silent Surf CM</a><a href="../fraktale/lonely-tower.html">Lonely Tower CM</a><a href="../fraktale/kinfall.html">Kinfall CM</a></div><div class="dd-group"><a class="dd-head" href="../strikes/index.html">Strikes</a><a href="../strikes/aetherblade-hideout.html">Ätherklingen-Versteck CM</a><a href="../strikes/xunlai-jade-junkyard.html">Xunlai Jade Junkyard CM</a><a href="../strikes/kaineng-overlook.html">Kaineng Overlook CM</a><a href="../strikes/harvest-temple.html">Harvest Temple CM</a><a href="../strikes/old-lions-court.html">Old Lion’s Court CM</a><a href="../strikes/cosmic-observatory.html">Cosmic Observatory CM</a><a href="../strikes/temple-of-febe.html">Temple of Febe CM</a></div><div class="dd-group"><a class="dd-head" href="../raids/index.html">Raids</a><a href="../raids/wing-1-spirit-vale.html">Wing 1 · Spirit Vale</a><a href="../raids/wing-2-salvation-pass.html">Wing 2 · Salvation Pass</a><a href="../raids/wing-3-stronghold-of-the-faithful.html">Wing 3 · Stronghold of the Faithful</a><a href="../raids/wing-4-bastion-of-the-penitent.html">Wing 4 · Bastion of the Penitent</a><a href="../raids/wing-5-hall-of-chains.html">Wing 5 · Hall of Chains</a><a href="../raids/wing-6-mythwright-gambit.html">Wing 6 · Mythwright Gambit</a><a href="../raids/wing-7-key-of-ahdashim.html">Wing 7 · Key of Ahdashim</a><a href="../raids/wing-8-mount-balrior.html">Wing 8 · Mount Balrior</a></div><div class="dd-group"><a class="dd-head" href="../klassen/index.html" aria-current="page">Klassen &amp; Builds</a><a href="../klassen/waechter.html">Wächter</a><a href="../klassen/krieger.html">Krieger</a><a href="../klassen/wiedergaenger.html">Wiedergänger</a><a href="../klassen/ingenieur.html">Ingenieur</a><a href="../klassen/waldlaeufer.html">Waldläufer</a><a href="../klassen/dieb.html">Dieb</a><a href="../klassen/elementarmagier.html">Elementarmagier</a><a href="../klassen/mesmer.html">Mesmer</a><a href="../klassen/nekromant.html">Nekromant</a></div></div>
+      </div>
+    </div>
+    <div class="dd dd-loa">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="ddMenuLoa">Lost Ark <span aria-hidden="true">▾</span></button>
+      <div class="dd-menu" id="ddMenuLoa">
+        <a class="dd-all" href="../lost-ark/index.html">Lost-Ark-Guides</a>
+        <a class="dd-all" href="../loa-kill-zeiten.html">Unsere Raid-Zeiten</a>
+        <div class="dd-group"><a class="dd-head" href="../lost-ark/index.html">Raids</a><a href="../lost-ark/serca.html">Shadow Raid · Serca</a><a href="../lost-ark/belgardin.html">Shadow Raid · Belgardin</a><a href="../lost-ark/horizon-cathedral.html">Abyssal Dungeon · Horizon Cathedral</a></div>
+      </div>
+    </div>
+    <a href="../log-analyzer/index.html"><span class="nav-long">NPG </span>Log Analyzer</a>
+    <a class="lock-link" href="../sc-logs/index.html"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/></svg>SC-Logs</a>
+    <a href="../insta.html"><span class="nav-long">Phils </span>Insta<span class="nav-long"> inc. Dog-Pics!</span></a>
+    <a href="../index.html#about">Über mich</a>
+    <a class="support-link" href="https://streamelements.com/nerdpublicgaming/tip" target="_blank" rel="noopener" title="Unterstütze mich gerne! (StreamElements)"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.9 4.5 6.6 4.5c2.1 0 3.9 1.2 5.4 3.1 1.5-1.9 3.3-3.1 5.4-3.1 3.7 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg><span class="nav-long">Unterstütze mich gerne!</span><span class="nav-short">Unterstützen</span></a>
+  </nav>
+</header>
+<main>
+<div class="crumbs band crumbs-l"><div class="lang-sw" role="group" aria-label="Sprache / Language"><button type="button" data-lang="de">DE</button><button type="button" data-lang="en">EN</button></div><a href="../index.html">Start</a> › <a href="../guides/index.html">GW2 Guides</a> › <span><span class="l-de">Klassen-Ranking</span><span class="l-en">Class ranking</span></span></div>
+<section class="g-hero band"><div class="g-hero-in">
+  <p class="kick">Guild Wars 2 · <span class="l-de">Klassen &amp; Builds</span><span class="l-en">Classes &amp; builds</span></p>
+  <h1><span class="l-de">Klassen-Ranking</span><span class="l-en">Class ranking</span></h1>
+  <p class="sub"><span class="l-de">Alle aktuellen Raid-Builds nach Benchmark-Schaden am Golem – von oben nach unten. Ein Klick auf einen Build öffnet unseren Guide mit Ausrüstung, Opener und Rotation.</span><span class="l-en">All current raid builds ranked by golem benchmark damage, top to bottom. Click a build to open our guide with gear, opener and rotation.</span></p>
+  <ul class="chips"><li><span class="l-de">Balance-Patch 10.11.2026</span><span class="l-en">Balance patch Nov 10, 2026</span></li><li>68 Builds</li><li>Benchmarks: Snow Crows</li></ul>
+</div></section>
+<section class="band">
+  <div class="k-sub" role="group" aria-label="Rolle filtern">
+    <button type="button" aria-pressed="true" data-f="all"><span class="l-de">Alle</span><span class="l-en">All</span><span class="n">68</span></button>
+    <button type="button" aria-pressed="false" data-f="power">Power DPS<span class="n">25</span></button>
+    <button type="button" aria-pressed="false" data-f="condi">Condi DPS<span class="n">23</span></button>
+    <button type="button" aria-pressed="false" data-f="boon">Boon DPS (Alac/Quick)<span class="n">20</span></button>
+    <button type="button" aria-pressed="false" data-f="heal">Support<span class="n">0</span></button>
+  </div>
+  <div class="k-filt">
+    <div class="k-prof" role="group" aria-label="Klasse filtern">
+      <button type="button" aria-pressed="true" data-p="all"><span class="l-de">Alle Klassen</span><span class="l-en">All classes</span></button>
+      <button type="button" aria-pressed="false" data-p="Guardian" style="--pc:#72c1d9"><img src="../assets/klassen/prof_Guardian.png" alt=""><span class="l-de">Wächter</span><span class="l-en">Guardian</span></button><button type="button" aria-pressed="false" data-p="Warrior" style="--pc:#ffd166"><img src="../assets/klassen/prof_Warrior.png" alt=""><span class="l-de">Krieger</span><span class="l-en">Warrior</span></button><button type="button" aria-pressed="false" data-p="Engineer" style="--pc:#d09c59"><img src="../assets/klassen/prof_Engineer.png" alt=""><span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></button><button type="button" aria-pressed="false" data-p="Ranger" style="--pc:#8cdc82"><img src="../assets/klassen/prof_Ranger.png" alt=""><span class="l-de">Waldläufer</span><span class="l-en">Ranger</span></button><button type="button" aria-pressed="false" data-p="Thief" style="--pc:#c08f95"><img src="../assets/klassen/prof_Thief.png" alt=""><span class="l-de">Dieb</span><span class="l-en">Thief</span></button><button type="button" aria-pressed="false" data-p="Elementalist" style="--pc:#f68a87"><img src="../assets/klassen/prof_Elementalist.png" alt=""><span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></button><button type="button" aria-pressed="false" data-p="Mesmer" style="--pc:#b679d5"><img src="../assets/klassen/prof_Mesmer.png" alt="">Mesmer</button><button type="button" aria-pressed="false" data-p="Necromancer" style="--pc:#52a76f"><img src="../assets/klassen/prof_Necromancer.png" alt=""><span class="l-de">Nekromant</span><span class="l-en">Necromancer</span></button><button type="button" aria-pressed="false" data-p="Revenant" style="--pc:#d16e5a"><img src="../assets/klassen/prof_Revenant.png" alt=""><span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></button>
+    </div>
+    <div class="k-sel">
+      <label>Build / Spec<select id="fspec"><option value="all" data-de="Alle Specs" data-en="All specs">Alle Specs</option><option value="Amalgam" data-prof="Engineer">Amalgam</option><option value="Antiquary" data-prof="Thief">Antiquary</option><option value="Berserker" data-prof="Warrior">Berserker</option><option value="Bladesworn" data-prof="Warrior">Bladesworn</option><option value="Chronomancer" data-prof="Mesmer">Chronomancer</option><option value="Conduit" data-prof="Revenant">Conduit</option><option value="Deadeye" data-prof="Thief">Deadeye</option><option value="Dragonhunter" data-prof="Guardian">Dragonhunter</option><option value="Evoker" data-prof="Elementalist">Evoker</option><option value="Harbinger" data-prof="Necromancer">Harbinger</option><option value="Luminary" data-prof="Guardian">Luminary</option><option value="Mechanist" data-prof="Engineer">Mechanist</option><option value="Paragon" data-prof="Warrior">Paragon</option><option value="Renegade" data-prof="Revenant">Renegade</option><option value="Ritualist" data-prof="Necromancer">Ritualist</option><option value="Scourge" data-prof="Necromancer">Scourge</option><option value="Soulbeast" data-prof="Ranger">Soulbeast</option><option value="Tempest" data-prof="Elementalist">Tempest</option><option value="Untamed" data-prof="Ranger">Untamed</option><option value="Virtuoso" data-prof="Mesmer">Virtuoso</option><option value="Weaver" data-prof="Elementalist">Weaver</option><option value="Willbender" data-prof="Guardian">Willbender</option></select></label>
+      <label><span class="l-de">Schwierigkeit</span><span class="l-en">Difficulty</span><select id="fdiff"><option value="all" data-de="Alle" data-en="All">Alle</option><option value="easy" data-de="●● leicht (1–2)" data-en="●● easy (1–2)">●● leicht (1–2)</option><option value="mid" data-de="●●● mittel (3)" data-en="●●● medium (3)">●●● mittel (3)</option><option value="hard" data-de="●●●● schwer (4–5)" data-en="●●●● hard (4–5)">●●●● schwer (4–5)</option></select></label>
+      <label><span class="l-de">Sortieren</span><span class="l-en">Sort</span><select id="fsort"><option value="dps" data-de="DPS: höchster zuerst" data-en="DPS: highest first">DPS: höchster zuerst</option><option value="dpsa" data-de="DPS: niedrigster zuerst" data-en="DPS: lowest first">DPS: niedrigster zuerst</option><option value="prof" data-de="Klasse (A–Z)" data-en="Class (A–Z)">Klasse (A–Z)</option><option value="name" data-de="Build-Name (A–Z)" data-en="Build name (A–Z)">Build-Name (A–Z)</option><option value="diffa" data-de="Schwierigkeit: leicht zuerst" data-en="Difficulty: easiest first">Schwierigkeit: leicht zuerst</option></select></label>
+      <span class="k-count" id="fcount"></span>
+    </div>
+  </div>
+  <p class="meta" id="emptyheal" hidden><span class="l-de">Heal-Builds haben bei Snow Crows keinen Benchmark – sie bekommen eine eigene Liste ohne DPS-Wert.</span><span class="l-en">Heal builds have no benchmark on Snow Crows – they get their own list without a DPS value.</span></p>
+  <ol class="rk" id="rk"><li class="has" data-href="power-willbender.html" data-cat="power" data-prof="Guardian" data-spec="Willbender" data-dps="45218" data-name="Power Willbender" data-nen="Power Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="hard" style="--pc:#72c1d9">
+  <span class="pos">1</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-willbender.html">Power Willbender</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:100.0%"></i></span></span>
+  <span class="dps">45.218<small><span class="l-de">Platz 1</span><span class="l-en">Rank 1</span></small></span></li>
+<li class="has" data-href="condi-antiquary-dagger.html" data-cat="condi" data-prof="Thief" data-spec="Antiquary" data-dps="45092" data-name="Condi Antiquary" data-nen="Condi Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">2</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-antiquary-dagger.html">Condi Antiquary</a><small><span class="l-de">Dolch+Dolch</span><span class="l-en">Dagger &amp; Dagger</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:99.7%"></i></span></span>
+  <span class="dps">45.092<small>−126</small></span></li>
+<li class="has" data-href="condi-weaver-pistol.html" data-cat="condi" data-prof="Elementalist" data-spec="Weaver" data-dps="44858" data-name="Condi Weaver" data-nen="Condi Weaver" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="mid" style="--pc:#f68a87">
+  <span class="pos">3</span><img src="../assets/klassen/spec56.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-weaver-pistol.html">Condi Weaver</a><small><span class="l-de">Pistole+Dolch</span><span class="l-en">Pistol &amp; Dagger</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:99.2%"></i></span></span>
+  <span class="dps">44.858<small>−360</small></span></li>
+<li class="has" data-href="condi-berserker.html" data-cat="condi" data-prof="Warrior" data-spec="Berserker" data-dps="44810" data-name="Condi Berserker" data-nen="Condi Berserker" data-pde="Krieger" data-pen="Warrior" data-diff="hard" style="--pc:#ffd166">
+  <span class="pos">4</span><img src="../assets/klassen/spec18.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-berserker.html">Condi Berserker</a><small><span class="l-de">Langbogen / Schwert+Fackel</span><span class="l-en">Longbow / Sword &amp; Torch</span> · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span class="dl"><span class="l-de">sehr schwer</span><span class="l-en">very hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:99.1%"></i></span></span>
+  <span class="dps">44.810<small>−408</small></span></li>
+<li class="has" data-href="power-deadeye-rifle-m7.html" data-cat="power" data-prof="Thief" data-spec="Deadeye" data-dps="44637" data-name="Power Deadeye" data-nen="Power Deadeye" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">5</span><img src="../assets/klassen/spec58.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-deadeye-rifle-m7.html">Power Deadeye</a><small><span class="l-de">Gewehr / Dolch+Dolch</span><span class="l-en">Rifle / Dagger &amp; Dagger</span> · M7 · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:98.7%"></i></span></span>
+  <span class="dps">44.637<small>−581</small></span></li>
+<li class="has" data-href="condi-willbender.html" data-cat="condi" data-prof="Guardian" data-spec="Willbender" data-dps="44558" data-name="Condi Willbender" data-nen="Condi Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="mid" style="--pc:#72c1d9">
+  <span class="pos">6</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-willbender.html">Condi Willbender</a><small><span class="l-de">Pistole+Fackel / Pistole</span><span class="l-en">Pistol &amp; Torch / Pistol</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:98.5%"></i></span></span>
+  <span class="dps">44.558<small>−660</small></span></li>
+<li class="has" data-href="condi-antiquary-spear.html" data-cat="condi" data-prof="Thief" data-spec="Antiquary" data-dps="44315" data-name="Condi Antiquary" data-nen="Condi Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">7</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-antiquary-spear.html">Condi Antiquary</a><small><span class="l-de">Speer</span><span class="l-en">Spear</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:98.0%"></i></span></span>
+  <span class="dps">44.315<small>−903</small></span></li>
+<li data-href="condi-renegade-spear.html" data-cat="condi" data-prof="Revenant" data-spec="Renegade" data-dps="44234" data-name="Condi Renegade" data-nen="Condi Renegade" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">8</span><img src="../assets/klassen/spec63.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-renegade-spear.html">Condi Renegade</a><small><span class="l-de">Speer / Streitkolben+Axt</span><span class="l-en">Spear / Mace &amp; Axe</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.8%"></i></span></span>
+  <span class="dps">44.234<small>−984</small></span></li>
+<li class="has" data-href="condi-evoker.html" data-cat="condi" data-prof="Elementalist" data-spec="Evoker" data-dps="44093" data-name="Condi Evoker" data-nen="Condi Evoker" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="mid" style="--pc:#f68a87">
+  <span class="pos">9</span><img src="../assets/klassen/spec80.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-evoker.html">Condi Evoker</a><small><span class="l-de">Zepter+Fokus</span><span class="l-en">Scepter &amp; Focus</span> · Specialized Elements · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.5%"></i></span></span>
+  <span class="dps">44.093<small>−1.125</small></span></li>
+<li class="has" data-href="power-chronomancer-greatsword.html" data-cat="power" data-prof="Mesmer" data-spec="Chronomancer" data-dps="44057" data-name="Power Chronomancer" data-nen="Power Chronomancer" data-pde="Mesmer" data-pen="Mesmer" data-diff="easy" style="--pc:#b679d5">
+  <span class="pos">10</span><img src="../assets/klassen/spec40.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-chronomancer-greatsword.html">Power Chronomancer</a><small><span class="l-de">Großschwert / Dolch+Schwert</span><span class="l-en">Greatsword / Dagger &amp; Sword</span> · Mesmer</small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.4%"></i></span></span>
+  <span class="dps">44.057<small>−1.161</small></span></li>
+<li class="has" data-href="power-chronomancer-spear.html" data-cat="power" data-prof="Mesmer" data-spec="Chronomancer" data-dps="44024" data-name="Power Chronomancer" data-nen="Power Chronomancer" data-pde="Mesmer" data-pen="Mesmer" data-diff="mid" style="--pc:#b679d5">
+  <span class="pos">11</span><img src="../assets/klassen/spec40.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-chronomancer-spear.html">Power Chronomancer</a><small><span class="l-de">Speer / Dolch+Schwert</span><span class="l-en">Spear / Dagger &amp; Sword</span> · Mesmer</small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.4%"></i></span></span>
+  <span class="dps">44.024<small>−1.194</small></span></li>
+<li class="has" data-href="power-antiquary-spear.html" data-cat="power" data-prof="Thief" data-spec="Antiquary" data-dps="43933" data-name="Power Antiquary" data-nen="Power Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">12</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-antiquary-spear.html">Power Antiquary</a><small><span class="l-de">Speer / Axt+Pistole</span><span class="l-en">Spear / Axe &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span class="dl"><span class="l-de">sehr schwer</span><span class="l-en">very hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.2%"></i></span></span>
+  <span class="dps">43.933<small>−1.285</small></span></li>
+<li data-href="power-conduit-greatsword.html" data-cat="power" data-prof="Revenant" data-spec="Conduit" data-dps="43912" data-name="Power Conduit" data-nen="Power Conduit" data-pde="Wiedergänger" data-pen="Revenant" data-diff="hard" style="--pc:#d16e5a" class="has">
+  <span class="pos">13</span><img src="../assets/klassen/spec79.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-conduit-greatsword.html">Power Conduit</a><small><span class="l-de">Großschwert / Schwert+Schwert</span><span class="l-en">Greatsword / Sword &amp; Sword</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:97.1%"></i></span></span>
+  <span class="dps">43.912<small>−1.306</small></span></li>
+<li class="has" data-href="condi-antiquary-scepter.html" data-cat="condi" data-prof="Thief" data-spec="Antiquary" data-dps="43782" data-name="Condi Antiquary" data-nen="Condi Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="easy" style="--pc:#c08f95">
+  <span class="pos">14</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-antiquary-scepter.html">Condi Antiquary</a><small><span class="l-de">Zepter+Dolch</span><span class="l-en">Scepter &amp; Dagger</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:96.8%"></i></span></span>
+  <span class="dps">43.782<small>−1.436</small></span></li>
+<li class="has" data-href="power-antiquary-staff-dagger.html" data-cat="power" data-prof="Thief" data-spec="Antiquary" data-dps="43455" data-name="Power Antiquary" data-nen="Power Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">15</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-antiquary-staff-dagger.html">Power Antiquary</a><small><span class="l-de">Stab / Dolch+Pistole</span><span class="l-en">Staff / Dagger &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:96.1%"></i></span></span>
+  <span class="dps">43.455<small>−1.763</small></span></li>
+<li class="has" data-href="power-dragonhunter-virtues-spear.html" data-cat="power" data-prof="Guardian" data-spec="Dragonhunter" data-dps="43335" data-name="Power Dragonhunter" data-nen="Power Dragonhunter" data-pde="Wächter" data-pen="Guardian" data-diff="easy" style="--pc:#72c1d9">
+  <span class="pos">16</span><img src="../assets/klassen/spec27.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-dragonhunter-virtues-spear.html">Power Dragonhunter</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:95.8%"></i></span></span>
+  <span class="dps">43.335<small>−1.883</small></span></li>
+<li class="has" data-href="power-soulbeast-hammer-axe.html" data-cat="power" data-prof="Ranger" data-spec="Soulbeast" data-dps="43079" data-name="Power Soulbeast" data-nen="Power Soulbeast" data-pde="Waldläufer" data-pen="Ranger" data-diff="easy" style="--pc:#8cdc82">
+  <span class="pos">17</span><img src="../assets/klassen/spec55.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-soulbeast-hammer-axe.html">Power Soulbeast</a><small><span class="l-de">Hammer / Axt+Axt</span><span class="l-en">Hammer / Axe &amp; Axe</span> · <span class="l-de">Waldläufer</span><span class="l-en">Ranger</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:95.3%"></i></span></span>
+  <span class="dps">43.079<small>−2.139</small></span></li>
+<li data-href="condi-renegade-shortbow.html" data-cat="condi" data-prof="Revenant" data-spec="Renegade" data-dps="43050" data-name="Condi Renegade" data-nen="Condi Renegade" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">18</span><img src="../assets/klassen/spec63.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-renegade-shortbow.html">Condi Renegade</a><small><span class="l-de">Kurzbogen / Streitkolben+Axt</span><span class="l-en">Shortbow / Mace &amp; Axe</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:95.2%"></i></span></span>
+  <span class="dps">43.050<small>−2.168</small></span></li>
+<li data-href="condi-renegade-spear-shortbow.html" data-cat="condi" data-prof="Revenant" data-spec="Renegade" data-dps="43045" data-name="Condi Renegade" data-nen="Condi Renegade" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">19</span><img src="../assets/klassen/spec63.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-renegade-spear-shortbow.html">Condi Renegade</a><small><span class="l-de">Speer / Kurzbogen</span><span class="l-en">Spear / Shortbow</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:95.2%"></i></span></span>
+  <span class="dps">43.045<small>−2.173</small></span></li>
+<li class="has" data-href="power-antiquary-sword.html" data-cat="power" data-prof="Thief" data-spec="Antiquary" data-dps="42874" data-name="Power Antiquary" data-nen="Power Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">20</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-antiquary-sword.html">Power Antiquary</a><small><span class="l-de">Schwert+Pistole</span><span class="l-en">Sword &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.8%"></i></span></span>
+  <span class="dps">42.874<small>−2.344</small></span></li>
+<li class="has" data-href="condi-harbinger.html" data-cat="condi" data-prof="Necromancer" data-spec="Harbinger" data-dps="42847" data-name="Condi Harbinger" data-nen="Condi Harbinger" data-pde="Nekromant" data-pen="Necromancer" data-diff="easy" style="--pc:#52a76f">
+  <span class="pos">21</span><img src="../assets/klassen/spec64.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-harbinger.html">Condi Harbinger</a><small><span class="l-de">Pistole+Fackel / Zepter+Dolch</span><span class="l-en">Pistol &amp; Torch / Scepter &amp; Dagger</span> · <span class="l-de">Nekromant</span><span class="l-en">Necromancer</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.8%"></i></span></span>
+  <span class="dps">42.847<small>−2.371</small></span></li>
+<li class="has" data-href="power-tempest-sword.html" data-cat="power" data-prof="Elementalist" data-spec="Tempest" data-dps="42805" data-name="Power Tempest" data-nen="Power Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="easy" style="--pc:#f68a87">
+  <span class="pos">22</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-tempest-sword.html">Power Tempest</a><small><span class="l-de">Schwert+Dolch</span><span class="l-en">Sword &amp; Dagger</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.7%"></i></span></span>
+  <span class="dps">42.805<small>−2.413</small></span></li>
+<li class="has" data-href="power-harbinger.html" data-cat="power" data-prof="Necromancer" data-spec="Harbinger" data-dps="42763" data-name="Power Harbinger" data-nen="Power Harbinger" data-pde="Nekromant" data-pen="Necromancer" data-diff="easy" style="--pc:#52a76f">
+  <span class="pos">23</span><img src="../assets/klassen/spec64.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-harbinger.html">Power Harbinger</a><small><span class="l-de">Großschwert / Speer</span><span class="l-en">Greatsword / Spear</span> · <span class="l-de">Nekromant</span><span class="l-en">Necromancer</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.6%"></i></span></span>
+  <span class="dps">42.763<small>−2.455</small></span></li>
+<li class="has" data-href="condi-amalgam-three-kits.html" data-cat="condi" data-prof="Engineer" data-spec="Amalgam" data-dps="42722" data-name="Condi Amalgam" data-nen="Condi Amalgam" data-pde="Ingenieur" data-pen="Engineer" data-diff="hard" style="--pc:#d09c59">
+  <span class="pos">24</span><img src="../assets/klassen/spec75.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-amalgam-three-kits.html">Condi Amalgam</a><small><span class="l-de">Speer</span><span class="l-en">Spear</span> · Three Kits · <span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.5%"></i></span></span>
+  <span class="dps">42.722<small>−2.496</small></span></li>
+<li class="has" data-href="condi-chronomancer.html" data-cat="condi" data-prof="Mesmer" data-spec="Chronomancer" data-dps="42666" data-name="Condi Chronomancer" data-nen="Condi Chronomancer" data-pde="Mesmer" data-pen="Mesmer" data-diff="mid" style="--pc:#b679d5">
+  <span class="pos">25</span><img src="../assets/klassen/spec40.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-chronomancer.html">Condi Chronomancer</a><small><span class="l-de">Stab / Zepter+Pistole</span><span class="l-en">Staff / Scepter &amp; Pistol</span> · Mesmer</small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.4%"></i></span></span>
+  <span class="dps">42.666<small>−2.552</small></span></li>
+<li class="has" data-href="power-antiquary-rifle.html" data-cat="power" data-prof="Thief" data-spec="Antiquary" data-dps="42645" data-name="Power Antiquary" data-nen="Power Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">26</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-antiquary-rifle.html">Power Antiquary</a><small><span class="l-de">Gewehr</span><span class="l-en">Rifle</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:94.3%"></i></span></span>
+  <span class="dps">42.645<small>−2.573</small></span></li>
+<li class="has" data-href="power-weaver-sword.html" data-cat="power" data-prof="Elementalist" data-spec="Weaver" data-dps="42474" data-name="Power Weaver" data-nen="Power Weaver" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="easy" style="--pc:#f68a87">
+  <span class="pos">27</span><img src="../assets/klassen/spec56.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-weaver-sword.html">Power Weaver</a><small><span class="l-de">Schwert+Dolch</span><span class="l-en">Sword &amp; Dagger</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.9%"></i></span></span>
+  <span class="dps">42.474<small>−2.744</small></span></li>
+<li class="has" data-href="power-luminary-spear.html" data-cat="power" data-prof="Guardian" data-spec="Luminary" data-dps="42362" data-name="Power Luminary" data-nen="Power Luminary" data-pde="Wächter" data-pen="Guardian" data-diff="mid" style="--pc:#72c1d9">
+  <span class="pos">28</span><img src="../assets/klassen/spec81.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-luminary-spear.html">Power Luminary</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.7%"></i></span></span>
+  <span class="dps">42.362<small>−2.856</small></span></li>
+<li class="has" data-href="condi-bladesworn-longbow.html" data-cat="condi" data-prof="Warrior" data-spec="Bladesworn" data-dps="42325" data-name="Condi Bladesworn" data-nen="Condi Bladesworn" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">29</span><img src="../assets/klassen/spec68.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-bladesworn-longbow.html">Condi Bladesworn</a><small><span class="l-de">Langbogen</span><span class="l-en">Longbow</span> · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.6%"></i></span></span>
+  <span class="dps">42.325<small>−2.893</small></span></li>
+<li data-href="power-conduit-staff.html" data-cat="power" data-prof="Revenant" data-spec="Conduit" data-dps="42279" data-name="Power Conduit" data-nen="Power Conduit" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">30</span><img src="../assets/klassen/spec79.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-conduit-staff.html">Power Conduit</a><small><span class="l-de">Stab / Schwert+Schwert</span><span class="l-en">Staff / Sword &amp; Sword</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.5%"></i></span></span>
+  <span class="dps">42.279<small>−2.939</small></span></li>
+<li class="has" data-href="condi-paragon.html" data-cat="condi" data-prof="Warrior" data-spec="Paragon" data-dps="42262" data-name="Condi Paragon" data-nen="Condi Paragon" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">31</span><img src="../assets/klassen/spec74.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-paragon.html">Condi Paragon</a><small><span class="l-de">Langbogen / Schwert+Schwert</span><span class="l-en">Longbow / Sword &amp; Sword</span> · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.5%"></i></span></span>
+  <span class="dps">42.262<small>−2.956</small></span></li>
+<li class="has" data-href="power-virtuoso.html" data-cat="power" data-prof="Mesmer" data-spec="Virtuoso" data-dps="42241" data-name="Power Virtuoso" data-nen="Power Virtuoso" data-pde="Mesmer" data-pen="Mesmer" data-diff="easy" style="--pc:#b679d5">
+  <span class="pos">32</span><img src="../assets/klassen/spec66.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-virtuoso.html">Power Virtuoso</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · Mesmer</small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.4%"></i></span></span>
+  <span class="dps">42.241<small>−2.977</small></span></li>
+<li class="has" data-href="inferno-tempest-dagger.html" data-cat="condi" data-prof="Elementalist" data-spec="Tempest" data-dps="42204" data-name="Condi Tempest" data-nen="Condi Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="easy" style="--pc:#f68a87">
+  <span class="pos">33</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="inferno-tempest-dagger.html">Condi Tempest</a><small><span class="l-de">Zepter+Dolch</span><span class="l-en">Scepter &amp; Dagger</span> · Inferno · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.3%"></i></span></span>
+  <span class="dps">42.204<small>−3.014</small></span></li>
+<li class="has" data-href="power-soulbeast-hammer-sword.html" data-cat="power" data-prof="Ranger" data-spec="Soulbeast" data-dps="42183" data-name="Power Soulbeast" data-nen="Power Soulbeast" data-pde="Waldläufer" data-pen="Ranger" data-diff="easy" style="--pc:#8cdc82">
+  <span class="pos">34</span><img src="../assets/klassen/spec55.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-soulbeast-hammer-sword.html">Power Soulbeast</a><small><span class="l-de">Hammer / Schwert+Axt</span><span class="l-en">Hammer / Sword &amp; Axe</span> · <span class="l-de">Waldläufer</span><span class="l-en">Ranger</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.3%"></i></span></span>
+  <span class="dps">42.183<small>−3.035</small></span></li>
+<li class="has" data-href="condi-amalgam-steamshrieker.html" data-cat="condi" data-prof="Engineer" data-spec="Amalgam" data-dps="42176" data-name="Condi Amalgam" data-nen="Condi Amalgam" data-pde="Ingenieur" data-pen="Engineer" data-diff="hard" style="--pc:#d09c59">
+  <span class="pos">35</span><img src="../assets/klassen/spec75.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-amalgam-steamshrieker.html">Condi Amalgam</a><small><span class="l-de">Speer</span><span class="l-en">Spear</span> · Steamshrieker · <span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.3%"></i></span></span>
+  <span class="dps">42.176<small>−3.042</small></span></li>
+<li class="has" data-href="power-bladesworn-sword.html" data-cat="power" data-prof="Warrior" data-spec="Bladesworn" data-dps="42103" data-name="Power Bladesworn" data-nen="Power Bladesworn" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">36</span><img src="../assets/klassen/spec68.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-bladesworn-sword.html">Power Bladesworn</a><small><span class="l-de">Schwert+Pistole</span><span class="l-en">Sword &amp; Pistol</span> · Fierce as Fire · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.1%"></i></span></span>
+  <span class="dps">42.103<small>−3.115</small></span></li>
+<li class="has" data-href="power-berserker-whirl.html" data-cat="power" data-prof="Warrior" data-spec="Berserker" data-dps="42102" data-name="Power Berserker" data-nen="Power Berserker" data-pde="Krieger" data-pen="Warrior" data-diff="hard" style="--pc:#ffd166">
+  <span class="pos">37</span><img src="../assets/klassen/spec18.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-berserker-whirl.html">Power Berserker</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · Whirlpain · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:93.1%"></i></span></span>
+  <span class="dps">42.102<small>−3.116</small></span></li>
+<li class="has" data-href="power-amalgam-double-helix.html" data-cat="power" data-prof="Engineer" data-spec="Amalgam" data-dps="42006" data-name="Power Amalgam" data-nen="Power Amalgam" data-pde="Ingenieur" data-pen="Engineer" data-diff="easy" style="--pc:#d09c59">
+  <span class="pos">38</span><img src="../assets/klassen/spec75.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-amalgam-double-helix.html">Power Amalgam</a><small>Hammer · Double Helix · <span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:92.9%"></i></span></span>
+  <span class="dps">42.006<small>−3.212</small></span></li>
+<li data-href="condi-conduit-mistfire.html" data-cat="condi" data-prof="Revenant" data-spec="Conduit" data-dps="41804" data-name="Condi Conduit" data-nen="Condi Conduit" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">39</span><img src="../assets/klassen/spec79.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-conduit-mistfire.html">Condi Conduit</a><small><span class="l-de">Speer / Streitkolben+Axt</span><span class="l-en">Spear / Mace &amp; Axe</span> · Mistfire · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:92.4%"></i></span></span>
+  <span class="dps">41.804<small>−3.414</small></span></li>
+<li class="has" data-href="inferno-tempest-fire.html" data-cat="condi" data-prof="Elementalist" data-spec="Tempest" data-dps="41790" data-name="Condi Tempest" data-nen="Condi Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="easy" style="--pc:#f68a87">
+  <span class="pos">40</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="inferno-tempest-fire.html">Condi Tempest</a><small><span class="l-de">Zepter+Fokus</span><span class="l-en">Scepter &amp; Focus</span> · Inferno · Fire Only · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">sehr leicht</span><span class="l-en">very easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:92.4%"></i></span></span>
+  <span class="dps">41.790<small>−3.428</small></span></li>
+<li class="has" data-href="condi-tempest.html" data-cat="condi" data-prof="Elementalist" data-spec="Tempest" data-dps="41542" data-name="Condi Tempest" data-nen="Condi Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="hard" style="--pc:#f68a87">
+  <span class="pos">41</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-tempest.html">Condi Tempest</a><small><span class="l-de">Pistole+Kriegshorn</span><span class="l-en">Pistol &amp; Warhorn</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.9%"></i></span></span>
+  <span class="dps">41.542<small>−3.676</small></span></li>
+<li class="has" data-href="power-berserker-axe.html" data-cat="power" data-prof="Warrior" data-spec="Berserker" data-dps="41500" data-name="Power Berserker" data-nen="Power Berserker" data-pde="Krieger" data-pen="Warrior" data-diff="easy" style="--pc:#ffd166">
+  <span class="pos">42</span><img src="../assets/klassen/spec18.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-berserker-axe.html">Power Berserker</a><small><span class="l-de">Axt+Axt / Streitkolben</span><span class="l-en">Axe &amp; Axe / Mace</span> · Discipline · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.8%"></i></span></span>
+  <span class="dps">41.500<small>−3.718</small></span></li>
+<li class="has" data-href="power-bladesworn-axe.html" data-cat="power" data-prof="Warrior" data-spec="Bladesworn" data-dps="41408" data-name="Power Bladesworn" data-nen="Power Bladesworn" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">43</span><img src="../assets/klassen/spec68.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-bladesworn-axe.html">Power Bladesworn</a><small><span class="l-de">Axt+Pistole</span><span class="l-en">Axe &amp; Pistol</span> · Fierce as Fire · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.6%"></i></span></span>
+  <span class="dps">41.408<small>−3.810</small></span></li>
+<li class="has" data-href="power-berserker-tactics.html" data-cat="power" data-prof="Warrior" data-spec="Berserker" data-dps="41379" data-name="Power Berserker" data-nen="Power Berserker" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">44</span><img src="../assets/klassen/spec18.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-berserker-tactics.html">Power Berserker</a><small><span class="l-de">Speer / Großschwert</span><span class="l-en">Spear / Greatsword</span> · Tactics · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.5%"></i></span></span>
+  <span class="dps">41.379<small>−3.839</small></span></li>
+<li class="has" data-href="condi-virtuoso.html" data-cat="condi" data-prof="Mesmer" data-spec="Virtuoso" data-dps="41238" data-name="Condi Virtuoso" data-nen="Condi Virtuoso" data-pde="Mesmer" data-pen="Mesmer" data-diff="easy" style="--pc:#b679d5">
+  <span class="pos">45</span><img src="../assets/klassen/spec66.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-virtuoso.html">Condi Virtuoso</a><small><span class="l-de">Dolch+Schwert / Pistole</span><span class="l-en">Dagger &amp; Sword / Pistol</span> · Mesmer</small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">sehr leicht</span><span class="l-en">very easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.2%"></i></span></span>
+  <span class="dps">41.238<small>−3.980</small></span></li>
+<li class="has" data-href="condi-alac-evoker.html" data-cat="boon" data-prof="Elementalist" data-spec="Evoker" data-dps="41201" data-name="Condi Alac Evoker" data-nen="Condi Alac Evoker" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="hard" style="--pc:#f68a87">
+  <span class="pos">46</span><img src="../assets/klassen/spec80.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-alac-evoker.html">Condi Alac Evoker</a><small><span class="l-de">Pistole+Dolch</span><span class="l-en">Pistol &amp; Dagger</span> · Elemental Balance · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span class="dl"><span class="l-de">sehr schwer</span><span class="l-en">very hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:91.1%"></i></span></span>
+  <span class="dps">41.201<small>−4.017</small></span></li>
+<li class="has" data-href="power-ritualist.html" data-cat="power" data-prof="Necromancer" data-spec="Ritualist" data-dps="41017" data-name="Power Ritualist" data-nen="Power Ritualist" data-pde="Nekromant" data-pen="Necromancer" data-diff="easy" style="--pc:#52a76f">
+  <span class="pos">47</span><img src="../assets/klassen/spec76.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-ritualist.html">Power Ritualist</a><small><span class="l-de">Großschwert / Speer</span><span class="l-en">Greatsword / Spear</span> · <span class="l-de">Nekromant</span><span class="l-en">Necromancer</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:90.7%"></i></span></span>
+  <span class="dps">41.017<small>−4.201</small></span></li>
+<li class="has" data-href="condi-weaver-scepter.html" data-cat="condi" data-prof="Elementalist" data-spec="Weaver" data-dps="40725" data-name="Condi Weaver" data-nen="Condi Weaver" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="mid" style="--pc:#f68a87">
+  <span class="pos">48</span><img src="../assets/klassen/spec56.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-weaver-scepter.html">Condi Weaver</a><small><span class="l-de">Zepter+Kriegshorn</span><span class="l-en">Scepter &amp; Warhorn</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:90.1%"></i></span></span>
+  <span class="dps">40.725<small>−4.493</small></span></li>
+<li class="has" data-href="power-mechanist-rifle.html" data-cat="power" data-prof="Engineer" data-spec="Mechanist" data-dps="40375" data-name="Power Mechanist" data-nen="Power Mechanist" data-pde="Ingenieur" data-pen="Engineer" data-diff="easy" style="--pc:#d09c59">
+  <span class="pos">49</span><img src="../assets/klassen/spec70.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-mechanist-rifle.html">Power Mechanist</a><small><span class="l-de">Gewehr</span><span class="l-en">Rifle</span> · <span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></small><span class="meta-row"><span class="r r-power">Power</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:89.3%"></i></span></span>
+  <span class="dps">40.375<small>−4.843</small></span></li>
+<li class="has" data-href="inferno-tempest-staff.html" data-cat="condi" data-prof="Elementalist" data-spec="Tempest" data-dps="40231" data-name="Condi Tempest" data-nen="Condi Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="mid" style="--pc:#f68a87">
+  <span class="pos">50</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="inferno-tempest-staff.html">Condi Tempest</a><small><span class="l-de">Stab</span><span class="l-en">Staff</span> · Inferno · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:89.0%"></i></span></span>
+  <span class="dps">40.231<small>−4.987</small></span></li>
+<li class="has" data-href="condi-quick-evoker.html" data-cat="boon" data-prof="Elementalist" data-spec="Evoker" data-dps="40204" data-name="Condi Quick Evoker" data-nen="Condi Quick Evoker" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="mid" style="--pc:#f68a87">
+  <span class="pos">51</span><img src="../assets/klassen/spec80.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-quick-evoker.html">Condi Quick Evoker</a><small><span class="l-de">Zepter+Fokus</span><span class="l-en">Scepter &amp; Focus</span> · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-quick">Quickness</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:88.9%"></i></span></span>
+  <span class="dps">40.204<small>−5.014</small></span></li>
+<li class="has" data-href="condi-alac-willbender-torch.html" data-cat="boon" data-prof="Guardian" data-spec="Willbender" data-dps="39580" data-name="Condi Alac Willbender" data-nen="Condi Alac Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="mid" style="--pc:#72c1d9">
+  <span class="pos">52</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-alac-willbender-torch.html">Condi Alac Willbender</a><small><span class="l-de">Pistole+Pistole / Fackel</span><span class="l-en">Pistol &amp; Pistol / Torch</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:87.5%"></i></span></span>
+  <span class="dps">39.580<small>−5.638</small></span></li>
+<li class="has" data-href="condi-alac-antiquary-spear.html" data-cat="boon" data-prof="Thief" data-spec="Antiquary" data-dps="39527" data-name="Condi Alac Antiquary" data-nen="Condi Alac Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">53</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-alac-antiquary-spear.html">Condi Alac Antiquary</a><small><span class="l-de">Speer</span><span class="l-en">Spear</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:87.4%"></i></span></span>
+  <span class="dps">39.527<small>−5.691</small></span></li>
+<li class="has" data-href="power-quick-deadeye-rifle-dagger.html" data-cat="boon" data-prof="Thief" data-spec="Deadeye" data-dps="39289" data-name="Power Quick Deadeye" data-nen="Power Quick Deadeye" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">54</span><img src="../assets/klassen/spec58.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-quick-deadeye-rifle-dagger.html">Power Quick Deadeye</a><small><span class="l-de">Gewehr / Dolch+Pistole</span><span class="l-en">Rifle / Dagger &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-quick">Quickness</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:86.9%"></i></span></span>
+  <span class="dps">39.289<small>−5.929</small></span></li>
+<li class="has" data-href="power-alac-antiquary-spear.html" data-cat="boon" data-prof="Thief" data-spec="Antiquary" data-dps="38234" data-name="Power Alac Antiquary" data-nen="Power Alac Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="hard" style="--pc:#c08f95">
+  <span class="pos">55</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-antiquary-spear.html">Power Alac Antiquary</a><small><span class="l-de">Speer / Axt+Pistole</span><span class="l-en">Spear / Axe &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span class="dl"><span class="l-de">sehr schwer</span><span class="l-en">very hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:84.6%"></i></span></span>
+  <span class="dps">38.234<small>−6.984</small></span></li>
+<li class="has" data-href="power-alac-willbender-spear.html" data-cat="boon" data-prof="Guardian" data-spec="Willbender" data-dps="38078" data-name="Power Alac Willbender" data-nen="Power Alac Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="hard" style="--pc:#72c1d9">
+  <span class="pos">56</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-willbender-spear.html">Power Alac Willbender</a><small><span class="l-de">Großschwert / Speer</span><span class="l-en">Greatsword / Spear</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><span class="dl"><span class="l-de">schwer</span><span class="l-en">hard</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:84.2%"></i></span></span>
+  <span class="dps">38.078<small>−7.140</small></span></li>
+<li class="has" data-href="power-alac-antiquary-sword.html" data-cat="boon" data-prof="Thief" data-spec="Antiquary" data-dps="37099" data-name="Power Alac Antiquary" data-nen="Power Alac Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">57</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-antiquary-sword.html">Power Alac Antiquary</a><small><span class="l-de">Schwert+Pistole</span><span class="l-en">Sword &amp; Pistol</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:82.0%"></i></span></span>
+  <span class="dps">37.099<small>−8.119</small></span></li>
+<li class="has" data-href="power-alac-antiquary-rifle.html" data-cat="boon" data-prof="Thief" data-spec="Antiquary" data-dps="36733" data-name="Power Alac Antiquary" data-nen="Power Alac Antiquary" data-pde="Dieb" data-pen="Thief" data-diff="mid" style="--pc:#c08f95">
+  <span class="pos">58</span><img src="../assets/klassen/spec77.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-antiquary-rifle.html">Power Alac Antiquary</a><small><span class="l-de">Gewehr</span><span class="l-en">Rifle</span> · <span class="l-de">Dieb</span><span class="l-en">Thief</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:81.2%"></i></span></span>
+  <span class="dps">36.733<small>−8.485</small></span></li>
+<li data-href="power-quick-conduit.html" data-cat="boon" data-prof="Revenant" data-spec="Conduit" data-dps="36586" data-name="Power Quick Conduit" data-nen="Power Quick Conduit" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">59</span><img src="../assets/klassen/spec79.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-quick-conduit.html">Power Quick Conduit</a><small><span class="l-de">Stab / Schwert+Schwert</span><span class="l-en">Staff / Sword &amp; Sword</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-quick">Quickness</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:80.9%"></i></span></span>
+  <span class="dps">36.586<small>−8.632</small></span></li>
+<li class="has" data-href="power-quick-untamed.html" data-cat="boon" data-prof="Ranger" data-spec="Untamed" data-dps="36496" data-name="Power Quick Untamed" data-nen="Power Quick Untamed" data-pde="Waldläufer" data-pen="Ranger" data-diff="mid" style="--pc:#8cdc82">
+  <span class="pos">60</span><img src="../assets/klassen/spec72.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-quick-untamed.html">Power Quick Untamed</a><small><span class="l-de">Hammer / Schwert+Axt</span><span class="l-en">Hammer / Sword &amp; Axe</span> · <span class="l-de">Waldläufer</span><span class="l-en">Ranger</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-quick">Quickness</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:80.7%"></i></span></span>
+  <span class="dps">36.496<small>−8.722</small></span></li>
+<li class="has" data-href="inferno-alac-tempest.html" data-cat="boon" data-prof="Elementalist" data-spec="Tempest" data-dps="36017" data-name="Condi Alac Tempest" data-nen="Condi Alac Tempest" data-pde="Elementarmagier" data-pen="Elementalist" data-diff="easy" style="--pc:#f68a87">
+  <span class="pos">61</span><img src="../assets/klassen/spec48.png" alt="" width="36" height="36">
+  <span class="nm"><a href="inferno-alac-tempest.html">Condi Alac Tempest</a><small><span class="l-de">Zepter+Fokus</span><span class="l-en">Scepter &amp; Focus</span> · Inferno · Fire Only · <span class="l-de">Elementarmagier</span><span class="l-en">Elementalist</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">sehr leicht</span><span class="l-en">very easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:79.7%"></i></span></span>
+  <span class="dps">36.017<small>−9.201</small></span></li>
+<li class="has" data-href="power-alac-willbender-sword.html" data-cat="boon" data-prof="Guardian" data-spec="Willbender" data-dps="35963" data-name="Power Alac Willbender" data-nen="Power Alac Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="mid" style="--pc:#72c1d9">
+  <span class="pos">62</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-willbender-sword.html">Power Alac Willbender</a><small><span class="l-de">Großschwert / Schwert+Schwert</span><span class="l-en">Greatsword / Sword &amp; Sword</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:79.5%"></i></span></span>
+  <span class="dps">35.963<small>−9.255</small></span></li>
+<li data-href="condi-quick-conduit.html" data-cat="boon" data-prof="Revenant" data-spec="Conduit" data-dps="35198" data-name="Condi Quick Conduit" data-nen="Condi Quick Conduit" data-pde="Wiedergänger" data-pen="Revenant" data-diff="mid" style="--pc:#d16e5a" class="has">
+  <span class="pos">63</span><img src="../assets/klassen/spec79.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-quick-conduit.html">Condi Quick Conduit</a><small><span class="l-de">Speer / Streitkolben+Axt</span><span class="l-en">Spear / Mace &amp; Axe</span> · <span class="l-de">Wiedergänger</span><span class="l-en">Revenant</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-quick">Quickness</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:77.8%"></i></span></span>
+  <span class="dps">35.198<small>−10.020</small></span></li>
+<li class="has" data-href="power-alac-bladesworn-mine.html" data-cat="boon" data-prof="Warrior" data-spec="Bladesworn" data-dps="35180" data-name="Power Alac Bladesworn" data-nen="Power Alac Bladesworn" data-pde="Krieger" data-pen="Warrior" data-diff="mid" style="--pc:#ffd166">
+  <span class="pos">64</span><img src="../assets/klassen/spec68.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-bladesworn-mine.html">Power Alac Bladesworn</a><small><span class="l-de">Schwert+Pistole</span><span class="l-en">Sword &amp; Pistol</span> · Dragonspike Mine · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">mittel</span><span class="l-en">medium</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:77.8%"></i></span></span>
+  <span class="dps">35.180<small>−10.038</small></span></li>
+<li class="has" data-href="condi-alac-willbender-axe.html" data-cat="boon" data-prof="Guardian" data-spec="Willbender" data-dps="34501" data-name="Condi Alac Willbender" data-nen="Condi Alac Willbender" data-pde="Wächter" data-pen="Guardian" data-diff="easy" style="--pc:#72c1d9">
+  <span class="pos">65</span><img src="../assets/klassen/spec65.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-alac-willbender-axe.html">Condi Alac Willbender</a><small><span class="l-de">Pistole+Pistole / Axt+Fackel</span><span class="l-en">Pistol &amp; Pistol / Axe &amp; Torch</span> · <span class="l-de">Wächter</span><span class="l-en">Guardian</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:76.3%"></i></span></span>
+  <span class="dps">34.501<small>−10.717</small></span></li>
+<li class="has" data-href="power-alac-bladesworn-signet.html" data-cat="boon" data-prof="Warrior" data-spec="Bladesworn" data-dps="34238" data-name="Power Alac Bladesworn" data-nen="Power Alac Bladesworn" data-pde="Krieger" data-pen="Warrior" data-diff="easy" style="--pc:#ffd166">
+  <span class="pos">66</span><img src="../assets/klassen/spec68.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-bladesworn-signet.html">Power Alac Bladesworn</a><small><span class="l-de">Schwert+Pistole</span><span class="l-en">Sword &amp; Pistol</span> · Signet · <span class="l-de">Krieger</span><span class="l-en">Warrior</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:75.7%"></i></span></span>
+  <span class="dps">34.238<small>−10.980</small></span></li>
+<li class="has" data-href="power-alac-mechanist-rifle.html" data-cat="boon" data-prof="Engineer" data-spec="Mechanist" data-dps="32951" data-name="Power Alac Mechanist" data-nen="Power Alac Mechanist" data-pde="Ingenieur" data-pen="Engineer" data-diff="easy" style="--pc:#d09c59">
+  <span class="pos">67</span><img src="../assets/klassen/spec70.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-alac-mechanist-rifle.html">Power Alac Mechanist</a><small><span class="l-de">Gewehr</span><span class="l-en">Rifle</span> · <span class="l-de">Ingenieur</span><span class="l-en">Engineer</span></small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:72.9%"></i></span></span>
+  <span class="dps">32.951<small>−12.267</small></span></li>
+<li class="has" data-href="power-boon-chronomancer-focus.html" data-cat="boon" data-prof="Mesmer" data-spec="Chronomancer" data-dps="32761" data-name="Power Boon Chronomancer" data-nen="Power Boon Chronomancer" data-pde="Mesmer" data-pen="Mesmer" data-diff="easy" style="--pc:#b679d5">
+  <span class="pos">68</span><img src="../assets/klassen/spec40.png" alt="" width="36" height="36">
+  <span class="nm"><a href="power-boon-chronomancer-focus.html">Power Boon Chronomancer</a><small><span class="l-de">Großschwert / Dolch+Fokus</span><span class="l-en">Greatsword / Dagger &amp; Focus</span> · Mesmer</small><span class="meta-row"><span class="r r-power">Power</span><span class="r r-boon">Quick / Alac</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:72.5%"></i></span></span>
+  <span class="dps">32.761<small>−12.457</small></span></li>
+<li class="has" data-href="condi-alac-scourge.html" data-cat="boon" data-prof="Necromancer" data-spec="Scourge" data-dps="32464" data-name="Condi Alac Scourge" data-nen="Condi Alac Scourge" data-pde="Nekromant" data-pen="Necromancer" data-diff="easy" style="--pc:#52a76f">
+  <span class="pos">69</span><img src="../assets/klassen/spec60.png" alt="" width="36" height="36">
+  <span class="nm"><a href="condi-alac-scourge.html">Condi Alac Scourge</a><small><span class="l-de">Zepter+Fackel / Pistole</span><span class="l-en">Scepter &amp; Torch / Pistol</span> · <span class="l-de">Nekromant</span><span class="l-en">Necromancer</span></small><span class="meta-row"><span class="r r-condi">Condi</span><span class="r r-alac">Alacrity</span> <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><span class="dl"><span class="l-de">leicht</span><span class="l-en">easy</span></span></span> </span></span>
+  <span class="barwrap"><span class="bar"><i style="width:71.8%"></i></span></span>
+  <span class="dps">32.464<small>−12.754</small></span></li></ol>
+  <p class="fine srcs"><span class="l-de">Benchmark-Werte: maximaler Golem-DPS laut <a href="https://snowcrows.com/benchmarks" rel="noopener">Snow Crows</a>, nur Messungen nach dem Balance-Patch vom 10.11.2026 (Datum laut dps.report-Log). Der Golem zeigt das Potenzial eines Builds – im echten Raid zählen auch Mechaniken, Boons und Uptime.</span><span class="l-en">Benchmark values: max golem DPS from <a href="https://snowcrows.com/benchmarks" rel="noopener">Snow Crows</a>, only measurements after the Nov 10, 2026 balance patch (date from the dps.report log). The golem shows a build&#39;s potential – in a real raid, mechanics, boons and uptime matter too.</span></p>
+</section>
+</main>
+<footer class="foot band">
+  <p>© <span class="year">2026</span> NerdPublic Gaming · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+  <p class="fine">Guild Wars 2 ist eine Marke von ArenaNet, LLC. Diese Seite ist ein Fanprojekt und steht in keiner Verbindung zu ArenaNet oder NCSOFT.</p>
+</footer>
+<script src="../nav.js"></script>
+<script type="application/json" id="tips">{}</script><div id="tt" class="tt" role="tooltip" hidden></div>
+<script>
+{const TIPS=JSON.parse(document.getElementById('tips').textContent),tt=document.getElementById('tt'),touch=matchMedia('(hover: none)').matches;
+let lang='de';try{lang=localStorage.getItem('npg-lang')||'de'}catch(e){}
+function setLang(l){lang=l;document.body.dataset.lang=l;document.documentElement.lang=l;
+  document.querySelectorAll('.lang-sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  document.querySelectorAll('[data-de]').forEach(el=>{el.textContent=el.dataset[l]});
+  document.querySelectorAll('a.wk').forEach(a=>{const t=TIPS[a.dataset.tt];if(t)a.href=t['w'+l]});
+  try{localStorage.setItem('npg-lang',l)}catch(e){}hide();}
+document.querySelectorAll('.lang-sw button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let cur=null;
+function show(a){const t=TIPS[a.dataset.tt];if(!t)return;cur=a;
+  tt.innerHTML=touch?'<div class="tt-top"><a class="tt-w" href="'+t['w'+lang]+'" target="_blank" rel="noopener">'+(lang==='de'?'Im Wiki öffnen →':'Open in wiki →')+'</a><button type="button" class="tt-x" aria-label="Schließen">×</button></div>'+t[lang]
+    :t[lang]+'<small class="tt-h">'+(lang==='de'?'Klick: Wiki öffnen':'Click: open wiki')+'</small>';
+  const cx=tt.querySelector('.tt-x');if(cx)cx.addEventListener('click',hide);
+  tt.hidden=false;if(touch){tt.classList.add('sheet');tt.scrollTop=0;return}const r=a.getBoundingClientRect(),w=tt.offsetWidth,h=tt.offsetHeight;
+  let x=Math.min(Math.max(8,r.left+r.width/2-w/2),innerWidth-w-8),y=r.top-h-10;if(y<70)y=r.bottom+10;
+  tt.style.left=x+'px';tt.style.top=(y+scrollY)+'px';}
+function hide(){tt.hidden=true;cur=null}
+document.querySelectorAll('a.wk').forEach(a=>{
+  if(!touch){a.addEventListener('mouseenter',()=>show(a));a.addEventListener('mouseleave',hide);a.addEventListener('focus',()=>show(a));a.addEventListener('blur',hide);}
+  else a.addEventListener('click',ev=>{if(cur!==a){ev.preventDefault();show(a)}});});
+if(touch)document.addEventListener('click',ev=>{if(!ev.target.closest('a.wk,#tt'))hide()});
+addEventListener('scroll',()=>{if(!touch)hide()},{passive:true});
+setLang(lang);}
+</script><script>
+{const list=document.getElementById('rk'),items=[...list.children],st={cat:'all',prof:'all',spec:'all',sort:'dps',diff:'all'};
+const roleB=document.querySelectorAll('.k-sub button'),profB=document.querySelectorAll('.k-prof button'),
+ spec=document.getElementById('fspec'),sort=document.getElementById('fsort'),fdiff=document.getElementById('fdiff'),cnt=document.getElementById('fcount'),eh=document.getElementById('emptyheal');
+const de=(a,b)=>a.localeCompare(b,'de');
+function run(){
+  roleB.forEach(b=>{b.setAttribute('aria-pressed',b.dataset.f===st.cat);const k=b.querySelector('.n');
+    if(k)k.textContent=items.filter(l=>(b.dataset.f==='all'||l.dataset.cat===b.dataset.f)&&(st.prof==='all'||l.dataset.prof===st.prof)&&(st.spec==='all'||l.dataset.spec===st.spec)&&(st.diff==='all'||l.dataset.diff===st.diff)).length;});
+  profB.forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===st.prof));
+  [...spec.options].forEach(o=>{o.hidden=o.value!=='all'&&st.prof!=='all'&&o.dataset.prof!==st.prof});
+  if(spec.selectedOptions[0].hidden){spec.value='all';st.spec='all'}
+  const s={dps:(a,b)=>b.dataset.dps-a.dataset.dps,dpsa:(a,b)=>a.dataset.dps-b.dataset.dps,
+    prof:(a,b)=>{const k=document.body.dataset.lang==='en'?'pen':'pde';return de(a.dataset[k],b.dataset[k])||b.dataset.dps-a.dataset.dps},
+    name:(a,b)=>de(a.dataset[document.body.dataset.lang==='en'?'nen':'name'],b.dataset[document.body.dataset.lang==='en'?'nen':'name'])||b.dataset.dps-a.dataset.dps,
+    diffa:(a,b)=>a.querySelectorAll('.dots i.on').length-b.querySelectorAll('.dots i.on').length||b.dataset.dps-a.dataset.dps}[st.sort];
+  items.sort(s).forEach(l=>list.appendChild(l));
+  let n=0;items.forEach(l=>{const ok=(st.cat==='all'||l.dataset.cat===st.cat)&&(st.prof==='all'||l.dataset.prof===st.prof)&&(st.spec==='all'||l.dataset.spec===st.spec)&&(st.diff==='all'||l.dataset.diff===st.diff);
+    l.hidden=!ok;if(ok)l.querySelector('.pos').textContent=++n;});
+  cnt.textContent=n+(n===1?' Build':' Builds');eh.hidden=!(st.cat==='heal');}
+roleB.forEach(b=>b.addEventListener('click',()=>{st.cat=b.dataset.f;run()}));
+profB.forEach(b=>b.addEventListener('click',()=>{st.prof=b.dataset.p;st.spec='all';spec.value='all';run()}));
+spec.addEventListener('change',()=>{st.spec=spec.value;if(st.spec!=='all'){st.prof=spec.selectedOptions[0].dataset.prof}run()});
+sort.addEventListener('change',()=>{st.sort=sort.value;run()});
+fdiff.addEventListener('change',()=>{st.diff=fdiff.value;run()});
+items.forEach(l=>{if(l.dataset.href)l.addEventListener('click',ev=>{if(ev.target.tagName!=='A')location.href=l.dataset.href})});
+run();}
+</script>
+</body>
+</html>
