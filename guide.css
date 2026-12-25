@@ -178,8 +178,7 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .cat-intro{margin:-10px 0 18px;color:var(--muted)}
 .empty-cat{padding:22px;color:var(--brown);font-style:italic;max-width:520px}
 /* langer Menüname „Phils Insta inc. Dog-Pics!“ – auf schmaleren Bildschirmen nur „Insta“ */
-@media(max-width:1499px){.nav-long{display:none}}
-@media(min-width:701px) and (max-width:1100px){.links a,.dd-btn{padding-inline:8px}.nav{gap:12px}}
+@media(max-width:1759px){.nav-long{display:none}}
 
 /* ---------- Raid-Guides (ein Guide pro Wing, mehrere Bosse) ---------- */
 @media(min-width:901px){.timeline.n{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
@@ -216,11 +215,15 @@ figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
 .links .support-link{display:inline-flex;align-items:center;gap:6px;color:var(--gold)}
 .links .support-link .lk{fill:#e0464a}
 .links .support-link:hover{color:#fff}
-@media(max-width:1499px){.nav-short{display:inline}}
+@media(max-width:1759px){.nav-short{display:inline}}
 /* Menü passt mit "Unterstützen" in jede Breite */
-@media(min-width:1171px) and (max-width:1499px){.links a,.dd-btn{padding-inline:9px}}
-@media(min-width:701px) and (max-width:1170px){.links a,.dd-btn{padding-inline:6px;font-size:14px}.support-link .nav-short{display:none}}
-@media(min-width:701px) and (max-width:940px){.brand span{display:none}.nav{gap:8px}}
+.brand,.brand img{flex:none}
+@media(min-width:701px) and (max-width:1499px){.nav{padding-inline:16px}.links a,.dd-btn{padding-inline:9px}}
+@media(min-width:701px) and (max-width:1339px){.nav{gap:12px}.links{gap:2px}.links a,.dd-btn{padding-inline:7px;font-size:14px}}
+@media(min-width:701px) and (max-width:1199px){.nav .brand span{display:none}}
+@media(min-width:701px) and (max-width:959px){.nav{gap:6px;padding-inline:10px}.links{gap:0}.links a,.dd-btn{padding-inline:5px;font-size:13px}}
+@media(min-width:701px) and (max-width:1019px){.links .support-link .nav-short{display:none}}
+@media(min-width:701px) and (max-width:799px){.brand img{width:36px;height:36px}.links a,.dd-btn{padding-inline:3px;font-size:12px}.links .lock-link{gap:3px}}
 .links .support-link .lk{width:14px;height:14px;flex:none}
 
 /* Kill-Zeiten (kill-zeiten.html, Daten aus data/kill-zeiten.json vom NPG Log Analyzer) */
