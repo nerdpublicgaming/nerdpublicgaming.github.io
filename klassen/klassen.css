@@ -151,7 +151,7 @@ h3.brush-s{font:700 20px var(--head);color:var(--gold);margin:0 0 12px;text-tran
 .k-sel label{display:flex;flex-direction:column;gap:4px;font:700 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 .k-sel select{font:500 16px var(--body);color:var(--text);background:var(--ink2);border:1px solid rgba(227,183,90,.35);padding:9px 12px;min-height:44px;min-width:200px}
 .k-count{margin-left:auto;color:var(--muted);font-size:14px;align-self:center}
-@media (max-width:700px){.k-prof button span{display:none}.k-sel select{min-width:0;width:100%}.k-sel label{flex:1 1 140px}}
+@media (max-width:700px){.k-prof button{padding:6px 10px}.k-sel select{min-width:0;width:100%}.k-sel label{flex:1 1 140px}}
 
 /* Sprache */
 body[data-lang="de"] .l-en,body[data-lang="en"] .l-de{display:none!important}
@@ -284,3 +284,30 @@ h1 .var{font-size:.5em;color:var(--gold);vertical-align:middle}
 /* Ingenieur: kleines Kit-Symbol am Skill */
 .sk img.kt{position:absolute;top:29px;right:9px;width:22px;height:22px;border:1px solid var(--gold);box-shadow:0 0 0 1px var(--ink)}
 .steps.wahl .step h4::before{content:"";width:12px;height:12px;margin:3px 8px 0;transform:rotate(45deg);border-radius:0}
+/* Einsteiger-Kasten, Heiler im Ranking, Glossar (26.12.2026) */
+.sb-b{padding-bottom:0}
+.sb{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sb li{display:flex;flex-direction:column;gap:8px;padding:16px;background:var(--ink2);border:1px solid rgba(227,183,90,.25);border-top:3px solid var(--pc)}
+.sb p{margin:0;font-size:15px;line-height:1.45}
+.sb .sb-k{display:flex;align-items:center;gap:8px;color:var(--pc);font-weight:600}
+.sb-k img{width:26px;height:26px}
+.sb h3{margin:0;font:700 20px var(--head)}.sb h3 a{color:var(--text)}
+.sb .sb-m{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:var(--muted);font-size:13px}
+.sb-s{align-self:flex-start;padding:6px 0;color:var(--gold);font-size:15px}
+.rk li[data-cat="heal"]{grid-template-columns:40px minmax(0,1fr) minmax(120px,42%) 92px}.rk li[data-cat="heal"] .pos{display:none}
+/* Link zur Klassenseite */
+.kp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:12px 16px;background:var(--ink2);border:1px solid rgba(227,183,90,.25);border-left:4px solid var(--pc)}
+.kp img{width:36px;height:36px}.kp p{margin:0 auto 0 0;font-size:15px;color:var(--muted)}.kp p b{display:block;font:700 18px var(--head);color:var(--text)}
+.kp a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);font-size:15px}
+.kp .kp-g{padding:0 18px;background:var(--gold);color:var(--ink);font:700 15px var(--head);text-decoration:none}.kp .kp-g:hover{background:var(--yellow)}
+@media(max-width:700px){.kp p{flex:1 1 200px}.kp .kp-g{flex:1 1 100%;justify-content:center}}
+.rk .nm a.kl-l{font-weight:400;color:inherit;text-decoration:underline;text-underline-offset:3px}.rk .nm a.kl-l:hover{color:var(--gold)}
+.sb-k a{color:inherit}
+.rk .htx{font-size:14px;line-height:1.4;color:var(--muted)}.rk .hb{font-size:14px;color:var(--gold)}.alt-s{font-size:12px;color:var(--muted)}
+.gear-n{max-width:80ch;margin:0 0 18px;padding:12px 16px;background:rgba(227,183,90,.12);border:1px solid rgba(227,183,90,.4)}
+.gl-h{margin:10px 0 0}
+.gls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gl{scroll-margin-top:90px}.gl h2{margin:0;font:700 26px var(--head);color:var(--gold)}.gl p{margin:10px 0 0;font-size:17px;line-height:1.5}.gl .gl-n{margin-top:2px;font-size:14px;color:var(--muted)}.gl .gl-t{color:var(--muted);font-size:16px}.gl-e{margin:24px 0 0}
+@media(max-width:700px){.rk li[data-cat="heal"]{grid-template-columns:32px minmax(0,1fr) 78px}}
+@media(max-width:900px){.sb{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sb,.gls{grid-template-columns:minmax(0,1fr)}}

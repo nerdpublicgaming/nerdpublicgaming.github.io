@@ -68,6 +68,17 @@ def webify(h):
     h = h.replace("Dann reicht diese Seite.", "Dann reicht der erste Abschnitt.")
     return h
 
+# Englische Menütexte (nur auf Seiten mit Sprachschalter, also klassen/*.html)
+MENU_EN = {"Klassen &amp; Builds": "Classes &amp; builds", "Klassentinder": "Class test", "Glossar": "Glossary", "Unsere Kill-Zeiten": "Our kill times",
+           "Lost-Ark-Guides": "Lost Ark guides", "Unsere Raid-Zeiten": "Our raid times", "Über mich": "About me", "Unterstützen": "Support me",
+           "Unterstütze mich gerne!": "Support me", "Phils ": "Phil’s ", "kommt bald": "coming soon", "Ätherklingen-Versteck CM": "Aetherblade Hideout CM",
+           "Wächter": "Guardian", "Krieger": "Warrior", "Wiedergänger": "Revenant", "Ingenieur": "Engineer", "Waldläufer": "Ranger", "Dieb": "Thief",
+           "Elementarmagier": "Elementalist", "Nekromant": "Necromancer", "Impressum": "Legal notice", "Datenschutz": "Privacy", "Fraktale": "Fractals"}
+
+def bilingual(h):
+    """Deutsche Texte in Menü und Fußzeile um die englische Fassung ergänzen."""
+    return re.sub(r">([^<>]+)<", lambda m: f'><span class="l-de">{m[1]}</span><span class="l-en">{MENU_EN[m[1]]}</span><' if m[1] in MENU_EN else m[0], h)
+
 def header(prefix, active=""):
     cur = ' aria-current="page"'
     groups = ""
@@ -76,7 +87,7 @@ def header(prefix, active=""):
         if not links: links = '<span class="dd-empty">kommt bald</span>'
         groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}{c["key"]}/index.html">{e(c["name"])}</a>{links}</div>'
     links = "".join(f'<a href="{prefix}klassen/{k}.html"{cur if active == "klasse-" + k else ""}>{n}</a>' for k, n in KLASSEN)
-    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a><a href="{prefix}klassen/klassentinder.html"{cur if active == "klasse-klassentinder" else ""}>Klassentinder</a>{links}</div>'
+    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a><a href="{prefix}klassen/klassentinder.html"{cur if active == "klasse-klassentinder" else ""}>Klassentinder</a><a href="{prefix}klassen/glossar.html"{cur if active == "klasse-glossar" else ""}>Glossar</a>{links}</div>'
     return f'''<header class="nav">
   <a class="brand" href="{prefix}index.html" aria-label="NerdPublic Gaming – Start">
     <img src="{prefix}assets/logo-round.png" alt="" width="44" height="44">
@@ -119,6 +130,9 @@ def footer(prefix, fine=FINE_GW2):
   <p class="fine">{fine}</p>
 </footer>
 <script src="{prefix}nav.js"></script>'''
+
+FINE_EN = "Guild Wars 2 is a trademark of ArenaNet, LLC. This site is a fan project and is not affiliated with ArenaNet or NCSOFT."
+FOOT_KLASSEN = bilingual(footer("../").split("\n<script")[0]).replace(FINE_GW2, f'<span class="l-de">{FINE_GW2}</span><span class="l-en">{FINE_EN}</span>')
 
 def page(title, desc, prefix, body, active="", fine=FINE_GW2):
     return f'''<!DOCTYPE html>
@@ -651,7 +665,8 @@ def sync_headers():
         if not f.endswith(".html"): continue
         k = f[:-5]; act = "klassen" if k == "index" else "klasse-" + k
         t = open(os.path.join(kd, f), encoding="utf-8").read()
-        t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: header("../", act), t, count=1, flags=re.S)
+        t2 = re.sub(r'<header class="nav">.*?</header>', lambda m: bilingual(header("../", act)), t, count=1, flags=re.S)
+        t2 = re.sub(r'<footer class="foot band">.*?</footer>', lambda m: FOOT_KLASSEN, t2, count=1, flags=re.S)
         if t2 != t: open(os.path.join(kd, f), "w", encoding="utf-8").write(t2)
 
 if __name__ == "__main__":
