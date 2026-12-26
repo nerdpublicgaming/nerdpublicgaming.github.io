@@ -10,8 +10,10 @@ sowie loa-kill-zeiten.html für Lost Ark (liest data/loa-kill-zeiten.json, ebenf
 Lost-Ark-Guides (ab 06.12.2026): content/lost-ark/<name>.json -> lost-ark/<name>.html + lost-ark/index.html; neue Guides oben in LOA_GUIDES eintragen.
 Optionale Felder im Lost-Ark-JSON (ab 08.12.2026): "kind" (Art, Standard „Shadow Raid“, z. B. „Abyssal Dungeon“) und
 "modes" (Schwierigkeiten für die Seitenbeschreibung, Standard „Normal und Hard“).
+Versionsnummern (ab 26.12.2026): Zum Schluss hängt das Skript an jede eigene .css- und .js-Datei „?v=…“ (aus dem Inhalt berechnet).
+Ändert sich eine Datei, ändert sich die Nummer und Besucher bekommen sofort den neuen Stand. Nach jeder Änderung an .css/.js also dieses Skript starten.
 """
-import json, html, os, re
+import json, html, os, re, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "fraktale")
@@ -69,7 +71,7 @@ def webify(h):
     return h
 
 # Englische Menütexte (nur auf Seiten mit Sprachschalter, also klassen/*.html)
-MENU_EN = {"Klassen &amp; Builds": "Classes &amp; builds", "Klassentinder": "Class test", "Glossar": "Glossary", "Unsere Kill-Zeiten": "Our kill times",
+MENU_EN = {"Klassen &amp; Builds": "Classes &amp; builds", "Klassentinder": "Class test", "Rotationstrainer": "Rotation trainer", "Glossar": "Glossary", "Unsere Kill-Zeiten": "Our kill times",
            "Lost-Ark-Guides": "Lost Ark guides", "Unsere Raid-Zeiten": "Our raid times", "Über mich": "About me", "Unterstützen": "Support me",
            "Unterstütze mich gerne!": "Support me", "Phils ": "Phil’s ", "kommt bald": "coming soon", "Ätherklingen-Versteck CM": "Aetherblade Hideout CM",
            "Wächter": "Guardian", "Krieger": "Warrior", "Wiedergänger": "Revenant", "Ingenieur": "Engineer", "Waldläufer": "Ranger", "Dieb": "Thief",
@@ -87,7 +89,7 @@ def header(prefix, active=""):
         if not links: links = '<span class="dd-empty">kommt bald</span>'
         groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}{c["key"]}/index.html">{e(c["name"])}</a>{links}</div>'
     links = "".join(f'<a href="{prefix}klassen/{k}.html"{cur if active == "klasse-" + k else ""}>{n}</a>' for k, n in KLASSEN)
-    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a><a href="{prefix}klassen/klassentinder.html"{cur if active == "klasse-klassentinder" else ""}>Klassentinder</a><a href="{prefix}klassen/glossar.html"{cur if active == "klasse-glossar" else ""}>Glossar</a>{links}</div>'
+    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a><a href="{prefix}klassen/klassentinder.html"{cur if active == "klasse-klassentinder" else ""}>Klassentinder</a><a href="{prefix}klassen/rotationstrainer.html"{cur if active == "klasse-rotationstrainer" else ""}>Rotationstrainer</a><a href="{prefix}klassen/glossar.html"{cur if active == "klasse-glossar" else ""}>Glossar</a>{links}</div>'
     return f'''<header class="nav">
   <a class="brand" href="{prefix}index.html" aria-label="NerdPublic Gaming – Start">
     <img src="{prefix}assets/logo-round.png" alt="" width="44" height="44">
@@ -669,6 +671,25 @@ def sync_headers():
         t2 = re.sub(r'<footer class="foot band">.*?</footer>', lambda m: FOOT_KLASSEN, t2, count=1, flags=re.S)
         if t2 != t: open(os.path.join(kd, f), "w", encoding="utf-8").write(t2)
 
+def versionen():
+    """An alle eigenen .css- und .js-Dateien in den HTML-Seiten eine Versionsnummer hängen (Kurz-Prüfsumme des Inhalts)."""
+    pruef = {}
+    def v(datei):
+        if datei not in pruef:
+            pruef[datei] = hashlib.md5(open(datei, "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:8] if os.path.isfile(datei) else ""
+        return pruef[datei]
+    for ordner, unter, dateien in os.walk(ROOT):
+        unter[:] = [u for u in unter if not u.startswith(".")]
+        for f in dateien:
+            if not f.endswith(".html"): continue
+            p = os.path.join(ordner, f)
+            t = open(p, encoding="utf-8", newline="").read()
+            def neu(m):
+                x = v(os.path.normpath(os.path.join(ordner, m[2])))
+                return f'{m[1]}{m[2]}?v={x}"' if x else m[0]
+            t2 = re.sub(r'(<(?:link rel="stylesheet" href|script src)=")((?!https?:|//)[^"?]+\.(?:css|js))(?:\?v=\w+)?"', neu, t)
+            if t2 != t: open(p, "w", encoding="utf-8", newline="").write(t2)
+
 if __name__ == "__main__":
     meta = {re.sub(r"(-cm)?\.pdf$", "", x["pdf"].split("/")[-1]): x for x in json.load(open(os.path.join(ROOT, "data", "guides.json"), encoding="utf-8"))}
     by_cat = {c["key"]: [] for c in CATS}
@@ -707,4 +728,5 @@ if __name__ == "__main__":
         open(os.path.join(ROOT, "lost-ark", g["slug"] + ".html"), "w", encoding="utf-8").write(loa_raid_html(g, prev, nxt))
     open(os.path.join(ROOT, "lost-ark", "index.html"), "w", encoding="utf-8").write(loa_hub(loa))
     sync_headers()
+    versionen()
     print("OK:", ", ".join(f'{c["name"]} {len(by_cat[c["key"]])}' for c in CATS), f"+ Übersichten, Kill-Zeiten (GW2), Lost Ark ({len(loa)} Guides + Raid-Zeiten), Menü aktualisiert")
