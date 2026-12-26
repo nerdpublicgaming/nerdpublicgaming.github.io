@@ -1,39 +1,53 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.28",
-   "label": "0.11.28 Beta",
-   "date": "2026-12-22",
+   "version": "0.11.29",
+   "label": "0.11.29 Beta",
+   "date": "2026-12-26",
    "notes": [
-    "Addon 2.39.1: Behoben – Fenster mit „wächst nach oben“ (und daran angedockte Fenster) rutschten nach einem Spielneustart nach unten, wenn das Fenster beim Beenden klein war (z. B. nach dem Kampf).",
-    "Live-Meter im Programm: kein falscher Hinweis „Neue NPG Live Bridge verfügbar“ bei Addon-Versionen mit dritter Stelle (z. B. 2.39.1)."
+    "Kill-Prognose: Das Programm lernt das Boss-Leben aus deinen Elite-Insights-Logs (auch CM/LM und nach Balance-Patches) und gibt es ans Ingame-Addon weiter.",
+    "Programm-Update kleiner: Das Ingame-Addon kommt nur noch über Nexus."
    ],
    "notes_en": [
-    "Add-on 2.39.1: Fixed – windows set to “grow upwards” (and windows docked to them) moved down after restarting the game if the window was small when you quit (e.g. after a fight).",
-    "Live meter in the program: no more false “New NPG Live Bridge available” notice for add-on versions with a third digit (e.g. 2.39.1)."
+    "Kill prediction: the program learns boss health from your Elite Insights logs (including CM/LM and after balance patches) and passes it on to the in-game add-on.",
+    "Smaller program update: the in-game add-on now comes only through Nexus."
    ],
    "runtime": 2,
-   "src": "0d5816168691eb30003e551529d55dee986562a83ae83b48cbc0ba604e8c1589",
+   "src": "44503b49fdef441dcabd1da41f020af9436500b1c404919e984bf33792b025b9",
    "app": {
-    "url": "downloads/0.11.28/app-0.11.28.zip",
-    "sha256": "940d76384c785b9a283891f7594bd5ca33fa6547d994e1dc3df13a1e5a7bab60",
-    "size": 12810129,
-    "sig": "fb244990d6bbb1d93f0480c0d598e4c22c2425c4fe30679ed35e0a8fe24a1cb3170a76d4260a180b5291b65792393100e7678ff7f887c02d6184a6ac7043ea09"
+    "url": "downloads/0.11.29/app-0.11.29.zip",
+    "sha256": "9f8bfb9543264688beb4345feac2f17b79497f2428adb706006806254eb6d48e",
+    "size": 4178369,
+    "sig": "3b89345d2f92dc0d3e70e4fff4f3cecaae9a0668ac7a89c85af431e25d536571b8bea20b3b8ede49e45f65972a08fe7634cffc84794cccbaa7675be4542abe0a"
    },
    "full": {
-    "url": "downloads/0.11.28/NPG-Log-Analyzer-0.11.28.zip",
-    "sha256": "4755be6950fed3736829661c36788349a6b4a80c8b7da71fbfb04a3af88771a0",
-    "size": 35525391
+    "url": "downloads/0.11.29/NPG-Log-Analyzer-0.11.29.zip",
+    "sha256": "26b3810051b193deb9422c61fcba44b6fa4ef29efa8ef70cd34f7100c87fd912",
+    "size": 26893291
    }
   }
  },
  "addon": {
   "version": "2.39.1",
-  "url": "downloads/0.11.28/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.29/NPG_LiveBridge.dll",
   "sha256": "9617b69ce2ac03a16eb7fcca643ed024c618a6f11ad92d7b817272935376db13",
   "size": 11925504
  },
  "history": [
+  {
+   "version": "0.11.29",
+   "label": "0.11.29 Beta",
+   "date": "2026-12-26",
+   "channel": "beta",
+   "notes": [
+    "Kill-Prognose: Das Programm lernt das Boss-Leben aus deinen Elite-Insights-Logs (auch CM/LM und nach Balance-Patches) und gibt es ans Ingame-Addon weiter.",
+    "Programm-Update kleiner: Das Ingame-Addon kommt nur noch über Nexus."
+   ],
+   "notes_en": [
+    "Kill prediction: the program learns boss health from your Elite Insights logs (including CM/LM and after balance patches) and passes it on to the in-game add-on.",
+    "Smaller program update: the in-game add-on now comes only through Nexus."
+   ]
+  },
   {
    "version": "0.11.28",
    "label": "0.11.28 Beta",
@@ -915,5 +929,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T21:09:27"
+ "updated": "2026-12-26T19:21:10"
 }
