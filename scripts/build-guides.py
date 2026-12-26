@@ -76,7 +76,7 @@ def header(prefix, active=""):
         if not links: links = '<span class="dd-empty">kommt bald</span>'
         groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}{c["key"]}/index.html">{e(c["name"])}</a>{links}</div>'
     links = "".join(f'<a href="{prefix}klassen/{k}.html"{cur if active == "klasse-" + k else ""}>{n}</a>' for k, n in KLASSEN)
-    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a>{links}</div>'
+    groups += f'<div class="dd-group"><a class="dd-head" href="{prefix}klassen/index.html"{cur if active == "klassen" else ""}>Klassen &amp; Builds</a><a href="{prefix}klassen/klassentinder.html"{cur if active == "klasse-klassentinder" else ""}>Klassentinder</a>{links}</div>'
     return f'''<header class="nav">
   <a class="brand" href="{prefix}index.html" aria-label="NerdPublic Gaming – Start">
     <img src="{prefix}assets/logo-round.png" alt="" width="44" height="44">

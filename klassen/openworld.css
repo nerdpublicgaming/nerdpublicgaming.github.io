@@ -1,0 +1,19 @@
+/* Core- und Open-World-Guides (ab 26.12.2026), ergänzt klassen.css */
+.g-hero h1.oh{display:flex;align-items:center;gap:16px}.oh img{width:clamp(48px,7vw,76px);height:auto}
+.spde{margin:0 0 8px;color:var(--muted)}.glance .gz{font-size:15px}
+.b-hero .g-actions{margin-top:20px}.b-hero .fine{margin:12px 0 0}
+.los{border-color:var(--gold);margin:22px 0 18px;font-size:18px}.los p{margin:0}
+.k-card a.ii{display:inline-block;vertical-align:-6px;margin-right:5px}.k-card a.ii img,.ab a.ii img,.sub a.ii img{width:24px;height:24px}
+.ab{list-style:none;counter-reset:s;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.ab li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;background:var(--parch);color:var(--brown);font-size:17px;line-height:1.65}
+.ab li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font:800 18px var(--head);box-shadow:0 0 0 2px var(--gold2)}
+.ab a.ii{display:inline-block;vertical-align:-6px;margin-right:5px}.ab .kn-n{color:var(--red2)}
+.drei{margin-bottom:16px}.drei li{margin-bottom:8px}.h2b{margin-top:18px!important}
+.alles{font-size:18px;margin:4px 0}.alles b{color:var(--gold)}
+.frei{align-self:center;padding:8px 12px;border:1px dashed var(--gold2);color:var(--muted);font-size:14px}
+@media(max-width:700px){.pc2{grid-template-columns:minmax(0,1fr)}.ab li{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:12px;font-size:16px}.ab li::before{width:34px;height:34px;font-size:16px}}
+@media(max-width:480px){.g-hero h1.oh{font-size:29px;gap:12px}}
+@media(max-width:560px){.slots{grid-template-columns:minmax(0,1fr)}}
+
+.bc p{margin:0;font-size:15px}.q{padding-block:24px}.ow-in{max-width:76ch;margin:0 0 20px;font-size:17px}.bl+.ow-in{margin:22px 0 0}
+.neu-hier{margin:0;padding:12px 16px;background:rgba(227,183,90,.12);border:1px solid rgba(227,183,90,.4);max-width:80ch}
