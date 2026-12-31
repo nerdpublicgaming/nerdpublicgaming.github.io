@@ -1,39 +1,77 @@
 {
  "channels": {
   "beta": {
-   "version": "0.11.29",
-   "label": "0.11.29 Beta",
-   "date": "2026-12-26",
+   "version": "0.11.30",
+   "label": "0.11.30 Beta",
+   "date": "2026-12-31",
    "notes": [
-    "Kill-Prognose: Das Programm lernt das Boss-Leben aus deinen Elite-Insights-Logs (auch CM/LM und nach Balance-Patches) und gibt es ans Ingame-Addon weiter.",
-    "Programm-Update kleiner: Das Ingame-Addon kommt nur noch über Nexus."
+    "🎆 Großes Neujahrs-Update! Danke, dass ihr dabei seid, und einen guten Rutsch.",
+    "Neu: Combat Replay in 3D. Hinter jedem Spieler durch den Kampf laufen, mit Schadenszahlen, Skill-Leiste und Minikarte. Clips speichern geht auch dort, bei Toden mit einem Klick. 3D-Technik: GW2 Combat Replayer von Franneck94 (MIT-Lizenz), angepasst.",
+    "Neu: Boss-Karten mit Bildern bei Bosse, Fraktal-CMs, Vorbereitung, Heute, Abend auswerten und im Wochenbericht. Die Bilder kommen nach und nach aus dem GW2-Wiki.",
+    "Neu: Seite „Spieler & Abzeichen“ mit Boss-Tabelle nach Flügeln. Dazu Noten, Kills und Top-100-Platz von GW2 Wingman, auch für fremde Accounts (ganzen Account ins Suchfeld).",
+    "Neu: zweites Aussehen „Schlicht: Schwarz und Orange“ (Einstellungen → Grundlagen → Aussehen).",
+    "Mehr Übersicht: Abend auswerten und einzelne Bosse in Reitern statt langer Seiten, neue Startseite, Vorbereitung in 3 Schritten, kürzerer Wochenbericht, weniger Menü-Einträge.",
+    "Schneller ans Ziel: Suche mit Strg + K, Zurück-Knopf (auch Maustaste und Alt + Pfeil links), Bosse und Spieler sind an vielen Stellen anklickbar.",
+    "Behoben: Im Streamer-Modus stand im gespeicherten Replay-Clip beim Fokus noch der echte Name."
    ],
    "notes_en": [
-    "Kill prediction: the program learns boss health from your Elite Insights logs (including CM/LM and after balance patches) and passes it on to the in-game add-on.",
-    "Smaller program update: the in-game add-on now comes only through Nexus."
+    "🎆 Big New Year update! Thanks for being here, and have a great start into the new year.",
+    "New: combat replay in 3D. Follow any player through the fight, with damage numbers, skill bar and minimap. You can save clips there too, for deaths with a single click. 3D technology: GW2 Combat Replayer by Franneck94 (MIT license), adapted.",
+    "New: boss cards with images on Bosses, Fractal CMs, Preparation, Today, Analyze evening and in the weekly report. The images load one after another from the GW2 Wiki.",
+    "New: “Players & badges” page with a boss table by wing. Plus grades, kills and top 100 rank from GW2 Wingman, also for other accounts (type the full account into the search box).",
+    "New: second look “Plain: black and orange” (Settings → Basics → Look).",
+    "Better overview: Analyze evening and single bosses in tabs instead of long pages, new start page, preparation in 3 steps, shorter weekly report, fewer menu entries.",
+    "Faster navigation: search with Ctrl + K, back button (also mouse button and Alt + left arrow), bosses and players are clickable in many places.",
+    "Fixed: in streamer mode the saved replay clip still showed the real name next to the focus."
    ],
    "runtime": 2,
-   "src": "44503b49fdef441dcabd1da41f020af9436500b1c404919e984bf33792b025b9",
+   "src": "3a673d9b2a0d44a9b29517e960aceb09e44a44dbcbb1398ad82d76c6c2ce961d",
    "app": {
-    "url": "downloads/0.11.29/app-0.11.29.zip",
-    "sha256": "9f8bfb9543264688beb4345feac2f17b79497f2428adb706006806254eb6d48e",
-    "size": 4178369,
-    "sig": "3b89345d2f92dc0d3e70e4fff4f3cecaae9a0668ac7a89c85af431e25d536571b8bea20b3b8ede49e45f65972a08fe7634cffc84794cccbaa7675be4542abe0a"
+    "url": "downloads/0.11.30/app-0.11.30.zip",
+    "sha256": "a0e8f85c259c1f0917ab1c17d6b39b232b80681c5129cb9ec21411b68e4df2ff",
+    "size": 6902518,
+    "sig": "5d12894548602aacaeb2bca53657b1c10147eb234abb75c7592254d4338992923c02eacc12d3e1ed21c394fc9e78b43a3d1b78b23d41eb44fc2a7e4f1147820f"
    },
    "full": {
-    "url": "downloads/0.11.29/NPG-Log-Analyzer-0.11.29.zip",
-    "sha256": "26b3810051b193deb9422c61fcba44b6fa4ef29efa8ef70cd34f7100c87fd912",
-    "size": 26893291
+    "url": "downloads/0.11.30/NPG-Log-Analyzer-0.11.30.zip",
+    "sha256": "e0cfc45978c27997e1169a7d60bbe32076e7b110a0ed18b8a96e950c7e57e5e8",
+    "size": 29618933
    }
   }
  },
  "addon": {
   "version": "2.39.1",
-  "url": "downloads/0.11.29/NPG_LiveBridge.dll",
+  "url": "downloads/0.11.30/NPG_LiveBridge.dll",
   "sha256": "9617b69ce2ac03a16eb7fcca643ed024c618a6f11ad92d7b817272935376db13",
   "size": 11925504
  },
  "history": [
+  {
+   "version": "0.11.30",
+   "label": "0.11.30 Beta",
+   "date": "2026-12-31",
+   "channel": "beta",
+   "notes": [
+    "🎆 Großes Neujahrs-Update! Danke, dass ihr dabei seid, und einen guten Rutsch.",
+    "Neu: Combat Replay in 3D. Hinter jedem Spieler durch den Kampf laufen, mit Schadenszahlen, Skill-Leiste und Minikarte. Clips speichern geht auch dort, bei Toden mit einem Klick. 3D-Technik: GW2 Combat Replayer von Franneck94 (MIT-Lizenz), angepasst.",
+    "Neu: Boss-Karten mit Bildern bei Bosse, Fraktal-CMs, Vorbereitung, Heute, Abend auswerten und im Wochenbericht. Die Bilder kommen nach und nach aus dem GW2-Wiki.",
+    "Neu: Seite „Spieler & Abzeichen“ mit Boss-Tabelle nach Flügeln. Dazu Noten, Kills und Top-100-Platz von GW2 Wingman, auch für fremde Accounts (ganzen Account ins Suchfeld).",
+    "Neu: zweites Aussehen „Schlicht: Schwarz und Orange“ (Einstellungen → Grundlagen → Aussehen).",
+    "Mehr Übersicht: Abend auswerten und einzelne Bosse in Reitern statt langer Seiten, neue Startseite, Vorbereitung in 3 Schritten, kürzerer Wochenbericht, weniger Menü-Einträge.",
+    "Schneller ans Ziel: Suche mit Strg + K, Zurück-Knopf (auch Maustaste und Alt + Pfeil links), Bosse und Spieler sind an vielen Stellen anklickbar.",
+    "Behoben: Im Streamer-Modus stand im gespeicherten Replay-Clip beim Fokus noch der echte Name."
+   ],
+   "notes_en": [
+    "🎆 Big New Year update! Thanks for being here, and have a great start into the new year.",
+    "New: combat replay in 3D. Follow any player through the fight, with damage numbers, skill bar and minimap. You can save clips there too, for deaths with a single click. 3D technology: GW2 Combat Replayer by Franneck94 (MIT license), adapted.",
+    "New: boss cards with images on Bosses, Fractal CMs, Preparation, Today, Analyze evening and in the weekly report. The images load one after another from the GW2 Wiki.",
+    "New: “Players & badges” page with a boss table by wing. Plus grades, kills and top 100 rank from GW2 Wingman, also for other accounts (type the full account into the search box).",
+    "New: second look “Plain: black and orange” (Settings → Basics → Look).",
+    "Better overview: Analyze evening and single bosses in tabs instead of long pages, new start page, preparation in 3 steps, shorter weekly report, fewer menu entries.",
+    "Faster navigation: search with Ctrl + K, back button (also mouse button and Alt + left arrow), bosses and players are clickable in many places.",
+    "Fixed: in streamer mode the saved replay clip still showed the real name next to the focus."
+   ]
+  },
   {
    "version": "0.11.29",
    "label": "0.11.29 Beta",
@@ -929,5 +967,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T19:21:10"
+ "updated": "2026-12-31T20:55:32"
 }
