@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-30T20:19:17.019Z",
+  "updated": "2027-01-01T10:49:39.648Z",
   "live": {
     "isLive": false,
     "lastSeen": "2026-12-19T01:41:08.445Z"
   },
   "videos": [
+    {
+      "id": "tT7S9ZEorow",
+      "title": "Jahresrückblick 2026: Mein Stream-Jahr war komplett WILD 😂",
+      "published": "2027-01-01T08:23:11+00:00",
+      "views": 8,
+      "thumb": "data/thumbs/yt-tT7S9ZEorow.jpg"
+    },
     {
       "id": "fRt3pJxUbOA",
       "title": "test",
@@ -16,7 +23,7 @@
       "id": "fi0Fcd7zzmw",
       "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Building addons and Software for MM",
       "published": "2026-12-06T00:01:02+00:00",
-      "views": 11,
+      "views": 12,
       "thumb": "data/thumbs/yt-fi0Fcd7zzmw.jpg"
     },
     {
@@ -51,15 +58,8 @@
       "id": "Lz7jGb75cb8",
       "title": "Das BESTE Addon für Guild Wars 2! Pie UI Tutorial",
       "published": "2026-10-17T15:20:30+00:00",
-      "views": 239,
+      "views": 240,
       "thumb": "data/thumbs/yt-Lz7jGb75cb8.jpg"
-    },
-    {
-      "id": "N8H4KxIxZJc",
-      "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Interface bauen und Achievement Hunt!",
-      "published": "2026-10-10T19:43:55+00:00",
-      "views": 59,
-      "thumb": "data/thumbs/yt-N8H4KxIxZJc.jpg"
     }
   ],
   "clips": [
@@ -67,7 +67,7 @@
       "id": "GrossHorriblePheasantChocolateRain-yJQVTQFVKAvNl8e7",
       "url": "https://www.twitch.tv/nerdpublicgaming/clip/GrossHorriblePheasantChocolateRain-yJQVTQFVKAvNl8e7",
       "title": "DROPS! [ger/eng] [SC]-Supremecommanders!  Fraktale & mein eigenes GW2-Addon 🔧 | DE/EN | !discord",
-      "views": 12,
+      "views": 13,
       "created": "2026-12-11T19:41:17Z",
       "duration": 30,
       "creator": "nerdpublicgaming",
