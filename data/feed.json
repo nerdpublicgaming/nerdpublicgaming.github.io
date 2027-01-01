@@ -1,15 +1,36 @@
 {
-  "updated": "2027-01-01T12:32:23.796Z",
+  "updated": "2027-01-01T18:46:12.695Z",
   "live": {
     "isLive": false,
     "lastSeen": "2026-12-19T01:41:08.445Z"
   },
   "videos": [
     {
+      "id": "WfI7QpXX93s",
+      "title": "GW2 Addon: See Your Fight Live | NPG Live Bridge",
+      "published": "2027-01-01T16:53:36+00:00",
+      "views": 4,
+      "thumb": "data/thumbs/yt-WfI7QpXX93s.jpg"
+    },
+    {
+      "id": "wBczM3BqZrU",
+      "title": "GW2 Addon: Alles live im Kampf | NPG Live Bridge",
+      "published": "2027-01-01T16:53:04+00:00",
+      "views": 3,
+      "thumb": "data/thumbs/yt-wBczM3BqZrU.jpg"
+    },
+    {
+      "id": "qb1OKsyYUjE",
+      "title": "GW2 Logs auswerten: Dein Raid in 3D | NPG Log Analyzer",
+      "published": "2027-01-01T15:12:07+00:00",
+      "views": 4,
+      "thumb": "data/thumbs/yt-qb1OKsyYUjE.jpg"
+    },
+    {
       "id": "tT7S9ZEorow",
       "title": "Jahresrückblick 2026: Mein Stream-Jahr war komplett WILD 😂",
       "published": "2027-01-01T08:23:11+00:00",
-      "views": 12,
+      "views": 31,
       "thumb": "data/thumbs/yt-tT7S9ZEorow.jpg"
     },
     {
@@ -39,27 +60,6 @@
       "published": "2026-11-27T19:09:38+00:00",
       "views": 16,
       "thumb": "data/thumbs/yt-bknXmkaqCLk.jpg"
-    },
-    {
-      "id": "wkM2IC_H8p8",
-      "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Endless Summer Farm und Dailys!",
-      "published": "2026-11-01T07:38:23+00:00",
-      "views": 54,
-      "thumb": "data/thumbs/yt-wkM2IC_H8p8.jpg"
-    },
-    {
-      "id": "7jwQBjsGSK4",
-      "title": "[ger/eng] [SC]-Supremecommanders!  No Caps, Just Progress 👑 | Raiding :D!",
-      "published": "2026-10-25T01:51:59+00:00",
-      "views": 140,
-      "thumb": "data/thumbs/yt-7jwQBjsGSK4.jpg"
-    },
-    {
-      "id": "Lz7jGb75cb8",
-      "title": "Das BESTE Addon für Guild Wars 2! Pie UI Tutorial",
-      "published": "2026-10-17T15:20:30+00:00",
-      "views": 241,
-      "thumb": "data/thumbs/yt-Lz7jGb75cb8.jpg"
     }
   ],
   "clips": [
